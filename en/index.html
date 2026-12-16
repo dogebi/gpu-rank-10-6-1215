@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme-default="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPU ranking TOP 10, part 1 — 10th to 6th by running large models (WeChat Channels teardown)</title>
+<meta name="description" content="Teardown of 治愈退休君&#x27;s 4:21 vertical Chinese video: GPUs ranked 10th to 6th for running large models — RTX 5090, DGX Spark (GB10), RTX PRO 6000, Ascend 910C, H100 — with on-screen figures, prices, layout notes and rea-video decomposition.">
+<meta name="theme-color" content="#f6f5fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0b14" media="(prefers-color-scheme: dark)">
+<script>(function(){try{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;}catch(e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<link rel="alternate" hreflang="ko" href="https://dogebi.github.io/gpu-rank-10-6-1215/">
+<link rel="alternate" hreflang="en" href="https://dogebi.github.io/gpu-rank-10-6-1215/en/">
+<link rel="alternate" hreflang="zh" href="https://dogebi.github.io/gpu-rank-10-6-1215/zh/">
+<link rel="alternate" hreflang="ja" href="https://dogebi.github.io/gpu-rank-10-6-1215/ja/">
+<link rel="alternate" hreflang="x-default" href="https://dogebi.github.io/gpu-rank-10-6-1215/">
+</head><body>
+<div class="topbar"><div class="wrap"><span>VIDEO TEARDOWN · WECHAT CHANNELS / 2026.12.16</span><span class="right"><button class="themebtn" type="button" data-theme-toggle aria-label="Toggle dark mode"><span class="moon" aria-hidden="true"></span><span class="sun" aria-hidden="true"></span></button><span class="langs"><a href="../">KO</a><a class="on" href="../en/">EN</a><a href="../zh/">中文</a><a href="../ja/">日本語</a></span></span></div></div>
+<header class="wrap"><div class="hero"><div>
+<p class="kicker">VIDEO TEARDOWN · WECHAT CHANNELS</p>
+<h1>Not gaming —<br>ranked for large models<br><em>GPU TOP 10 · 10th–6th</em></h1>
+<p class="lede">One 4:21 vertical video. Chinese-language channel 治愈退休君 ranks GPUs 10th to 6th by their ability to run large models (VRAM, bandwidth, compute), taking each product apart on screen. The RTX 5090 price surge, GB10&#x27;s 273 GB/s, H100&#x27;s 3.35 TB/s, Meta&#x27;s 16,000+ H100s — every number and credit comes straight from the on-screen cards and the outro source list.</p>
+</div><dl class="hero-meta">
+<dt>Source</dt><dd>治愈退休君<br>微信视频号 · 2026-12-15</dd>
+<dt>Published</dt><dd>2026-12-15 · 4:21 · 720×1280</dd>
+<dt>Subject</dt><dd>WeChat Channels · 治愈退休君 · GPU TOP 10 part 1 (10th–6th)</dd>
+</dl></div></header>
+<div class="wrap"><div class="shell"><aside class="toc">
+<div class="toc-title">Contents</div>
+<a href="#s1">At a glance</a>
+<a href="#s2">Ranking criteria</a>
+<a href="#s3">Products 10th–6th</a>
+<a href="#s4">Bandwidth and price</a>
+<a href="#s5">Screen layout</a>
+<a href="#s6">Caveats</a>
+<a href="#s7">Specs · decomposition</a>
+<a href="#s8">Source</a>
+</aside><main>
+<section id="s1"><h2><span class="num">01</span>At a glance</h2>
+<p>A 4:21 vertical video built from repeating parts: a gold-lit 3D exploded hardware render on a near-black stage, &#x27;第 N 名 + product name&#x27; top-left, large Chinese captions at the bottom, and numeric cards in between. Its lead line is &#x27;一张 RTX 5090，5 个月从 2 万涨到 5 万，可按跑大模型的能力排，它只能排第十&#x27; — this episode covers 10th through 6th and leaves 1st–5th as a teaser for the next one.</p>
+<div class="kpis">
+<div class="kpi"><span class="v">4:21</span><span class="k">running time · 720×1280 24 fps</span></div>
+<div class="kpi"><span class="v">10→6</span><span class="k">ranks covered · 5 products</span></div>
+<div class="kpi"><span class="v">1.8 TB/s</span><span class="k">RTX 5090 memory bandwidth</span></div>
+<div class="kpi"><span class="v">16,000+</span><span class="k">H100 GPUs — Meta&#x27;s Llama 3.1 training run</span></div>
+</div>
+<p class="small">Figures come from the on-screen cards, the outro source list, ffprobe and rea-video measurements.</p>
+<figure class="cover-shot"><img src="../assets/frames/f01.jpg" alt="Opening — RTX 5090 and the five-month price chart (¥50,000)" width="540" height="960"><figcaption><b>00:04</b> Opening — RTX 5090 and the five-month price chart (¥50,000)</figcaption></figure>
+</section>
+<section id="s2"><h2><span class="num">02</span>Ranking criteria</h2>
+<p>The video states outright that this is &#x27;not an agency list, my own ranking&#x27; (我自己的排法 · 不是机构榜单). Three axes: 01 how much VRAM (显存多大) — enough to hold a 70B-parameter model at roughly 70 GB after compression; 02 how fast the VRAM moves data (显存多快) — bytes per second drive tokens per second (吐字快不快); 03 compute (算力) — for training and serving many users at once.</p>
+<ul><li>01 显存多大 — &#x27;700 亿参数 ≈ 70 GB（压缩后）&#x27;</li><li>02 显存多快 — &#x27;每秒搬多少数据 → 吐字快不快&#x27;</li><li>03 算力 — &#x27;训练模型、同时接很多人&#x27;</li></ul>
+<p>It also splits the market in two — cards an individual can buy (个人能买的卡) versus cards in a machine room (机房里的卡) — and compares both on the same axes. The description adds &#x27;排名看的不是打游戏，是显存、带宽和能不能多卡连起来&#x27;: not a gaming ranking.</p>
+<div class="vgrid"><figure><img src="../assets/frames/f03.jpg" alt="Criteria — 01 VRAM size / 02 VRAM speed" width="540" height="960"><figcaption><b>00:34</b> Criteria — 01 VRAM size / 02 VRAM speed</figcaption></figure><figure><img src="../assets/frames/f04.jpg" alt="All three criteria plus the two market groups" width="540" height="960"><figcaption><b>00:50</b> All three criteria plus the two market groups</figcaption></figure></div>
+</section>
+<section id="s3"><h2><span class="num">03</span>Products 10th–6th</h2>
+<p>Each product uses the same template: a header with maker and one-line descriptor, a gold exploded render with 01/02 callouts, bottom captions, and numeric cards.</p>
+<div class="tablewrap"><table><thead><tr><th>Rank</th><th>Product</th><th>Maker · one-line description</th><th>Figures and lines shown on screen</th></tr></thead><tbody><tr><td>10</td><td>RTX 5090</td><td>NVIDIA · consumer graphics card</td><td>VRAM 32 GB · 1.8 TB/s · domestic unofficial-channel quote ¥50,000 over 5 months (快科技 2026-12-08) · &#x27;还经常买不到&#x27;</td></tr><tr><td>9</td><td>DGX Spark (GB10)</td><td>NVIDIA · the chip inside is called GB10</td><td>Memory 128 GB shared by CPU/GPU · 273 GB/s vs RTX 5090 1.8 TB/s · &#x27;适合 试模型 / 不适合 很多人一起用&#x27; · &#x27;装得下，但吐字慢&#x27;</td></tr><tr><td>8</td><td>RTX PRO 6000</td><td>NVIDIA · same chip as the 5090</td><td>&#x27;电路板正反两面都贴满了&#x27; · launch ≈$8,000 → August 2026 list $16,000 (Wccftech 2026-08-12)</td></tr><tr><td>7</td><td>Ascend 910C (昇腾 910C)</td><td>Huawei · server accelerator module</td><td>01 chip × 2 — two dies in one package · &#x27;买不到英伟达高端卡的公司常用&#x27; · price 华为未公开</td></tr><tr><td>6</td><td>H100</td><td>NVIDIA · data-centre card</td><td>3.35 TB/s vs RTX 5090 1.8 TB/s · Meta trained its largest Llama 3.1 on 16,000+ H100s · &#x27;上一代 · 租卡平台上最常见&#x27; · new card $25k–31k (IntuitionLabs 2026-12-03)</td></tr></tbody></table></div>
+<p class="small">Chinese lines are quoted as they appear on the cards and captions; source dates are the ones printed on each card.</p>
+<div class="vstrip"><figure><img src="../assets/frames/f05.jpg" alt="10th RTX 5090 — exploded view, 32 GB / 1.8 TB labels" width="540" height="960"><figcaption><b>01:00</b> 10th RTX 5090 — exploded view, 32 GB / 1.8 TB labels</figcaption></figure><figure><img src="../assets/frames/f07.jpg" alt="9th DGX Spark — 128 GB shared by CPU and GPU" width="540" height="960"><figcaption><b>01:40</b> 9th DGX Spark — 128 GB shared by CPU and GPU</figcaption></figure><figure><img src="../assets/frames/f09.jpg" alt="8th RTX PRO 6000 — same chip as the 5090" width="540" height="960"><figcaption><b>02:20</b> 8th RTX PRO 6000 — same chip as the 5090</figcaption></figure><figure><img src="../assets/frames/f11.jpg" alt="7th Ascend 910C — two dies in one package" width="540" height="960"><figcaption><b>02:58</b> 7th Ascend 910C — two dies in one package</figcaption></figure><figure><img src="../assets/frames/f13.jpg" alt="6th H100 — Meta, 16,000+ units" width="540" height="960"><figcaption><b>03:35</b> 6th H100 — Meta, 16,000+ units</figcaption></figure></div>
+</section>
+<section id="s4"><h2><span class="num">04</span>Bandwidth and price</h2>
+<p>The axis the video keeps returning to is bytes per second (显存多快). One card puts DGX Spark 273 GB/s, RTX 5090 1.8 TB/s and H100 3.35 TB/s side by side, noting the H100 is &#x27;上一代 · 租卡平台上最常见&#x27; (previous generation, most common on rental platforms).</p>
+<div class="tablewrap"><table class="plain"><tbody><tr><td>RTX 5090</td><td>Domestic unofficial-channel quote ¥50,000 — ¥20,000 to ¥50,000 in five months (快科技 2026-12-08)</td></tr><tr><td>RTX PRO 6000</td><td>Launch ≈$8,000 → official listing $16,000 in August 2026 (Wccftech 2026-08-12)</td></tr><tr><td>H100</td><td>New card, third-party quote $25k–31k (IntuitionLabs 2026-12-03)</td></tr><tr><td>Ascend 910C</td><td>华为未公开 — Huawei has not published a price (on-screen card)</td></tr></tbody></table></div>
+<figure><img src="../assets/svg/en/bandwidth.svg" alt="Bandwidth and price" width="1600" height="900"><figcaption><b>Chart</b> Bandwidth and price</figcaption></figure>
+<p class="small">Prices come from different sources and dates; treat the list as quotes from the video, not a single comparison table.</p>
+</section>
+<section id="s5"><h2><span class="num">05</span>Screen layout</h2>
+<p>A gold and copper-toned 3D exploded render floats over a near-black stage, parts separated vertically like glass plates, with 01/02 callout labels and leader lines on key components. Top-left carries the rank, product name and one-line descriptor; large Chinese captions sit bottom centre; numeric cards appear in between.</p>
+<ul><li>Opening — RTX 5090 render plus &#x27;国内非官方渠道报价 · 5个月 ¥50,000&#x27; card with a rise curve</li><li>Criteria — three item cards (显存多大 · 显存多快 · 算力) and the two market groups</li><li>Product shot — gold exploded render with 01/02 labels, leader lines and the 第 N 名 header</li><li>Numeric cards — 273 GB vs 1.8 TB bar chart, $8,000→$16,000, 3.35 TB vs 1.8 TB, 16,000+ units, $25k–31k</li><li>Outro — 前五名 5→1 question-mark teaser, then 显卡 TOP 10 · 上集 and the source list</li></ul>
+<p>rea-video cuts the video into 12 shots (21.8 s average), mostly static camera with dissolves. The motion comes from the exploded-view animation, metallic highlights and cards appearing. In the outro the creator states &#x27;画面里的显卡是 AI 生成的示意图，不是实拍&#x27; — the hardware graphics are AI-generated illustrations, not photographs.</p>
+<div class="vstrip"><figure><img src="../assets/frames/f08.jpg" alt="9th DGX Spark — 273 GB vs 1.8 TB card" width="540" height="960"><figcaption><b>02:00</b> 9th DGX Spark — 273 GB vs 1.8 TB card</figcaption></figure><figure><img src="../assets/frames/f10.jpg" alt="8th RTX PRO 6000 — $8,000 → $16,000 card" width="540" height="960"><figcaption><b>02:40</b> 8th RTX PRO 6000 — $8,000 → $16,000 card</figcaption></figure><figure><img src="../assets/frames/f14.jpg" alt="Top-five teaser — 5 to 1 with question marks" width="540" height="960"><figcaption><b>03:58</b> Top-five teaser — 5 to 1 with question marks</figcaption></figure><figure><img src="../assets/frames/f15.jpg" alt="Outro — source list and the AI-illustration disclaimer" width="540" height="960"><figcaption><b>04:16</b> Outro — source list and the AI-illustration disclaimer</figcaption></figure></div>
+</section>
+<section id="s6"><h2><span class="num">06</span>Caveats</h2>
+<p>This is a personal ranking, not an institutional benchmark; the video says so itself and also notes the hardware graphics are AI-generated illustrations.</p>
+<ul><li>Self-declared ranking — outro: &#x27;排名是我自己的排法，不是机构榜单&#x27;</li><li>AI illustrations — &#x27;画面里的显卡是 AI 生成的示意图，不是实拍&#x27;</li><li>Mixed price contexts — domestic unofficial quote, official listing and third-party quotes sit side by side, each with its own date</li><li>Public sources only — Ascend 910C is discussed &#x27;按公开资料&#x27;, its price listed as 华为未公开</li><li>Part 1 of a series — ranks 1–5 are only a &#x27;下集揭晓前五&#x27; teaser</li><li>Automated estimate limits — rea-video&#x27;s production mix is inferred from pixel statistics (no VLM, confidence 0.76); its 3D/code labels do not map one-to-one onto the creator&#x27;s own &#x27;AI illustration&#x27; statement</li></ul>
+</section>
+<section id="s7"><h2><span class="num">07</span>Specs · decomposition</h2>
+<div class="tablewrap"><table class="plain"><tbody><tr><td>Length</td><td>261.4 s (4:21)</td></tr><tr><td>Resolution · fps</td><td>720×1280 (9:16) · 24 fps</td></tr><tr><td>Codec · bitrate</td><td>H.264 ~210 kbps + AAC ~59 kbps stereo 48 kHz</td></tr><tr><td>File size</td><td>8.9 MB (8,909,582 bytes)</td></tr><tr><td>Published</td><td>2026-12-15 09:41 · WeChat Channels · 治愈退休君</td></tr><tr><td>Captions</td><td>Chinese subtitles burned into the picture (no separate track)</td></tr><tr><td>Source link</td><td>weixin.qq.com/sph/A7OK0neKUF</td></tr><tr><td>Resolver label</td><td>&#x27;1080p&#x27; on the share-link resolver — the actual file is 720×1280</td></tr></tbody></table></div>
+<p>rea-video decompose (--no-stems --no-asr --no-ocr --no-packaging): 12 shots (21.8 s average), mixed production — code/template render 97% (11 shots, 252.4 s) + 3D render 3% (1 shot, 9.0 s), confidence 0.761. Voice 57% (female-leaning, ~267 Hz), music present at ~132.5 BPM, 34 unconfirmed SFX candidates.</p>
+<figure><img src="../assets/svg/en/mix.svg" alt="Specs · decomposition" width="1600" height="900"><figcaption><b>Chart</b> Specs · decomposition</figcaption></figure>
+<div class="tablewrap"><table><thead><tr><th>#</th><th>Span</th><th>Length</th><th>Estimate (confidence)</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:09</td><td>9.0s</td><td>3D render 57% (low)</td></tr><tr><td>02</td><td>00:09–01:24</td><td>75.2s</td><td>code render 82%</td></tr><tr><td>03</td><td>01:24–01:28</td><td>4.0s</td><td>code render 80%</td></tr><tr><td>04</td><td>01:28–02:10</td><td>42.0s</td><td>code render 73%</td></tr><tr><td>05</td><td>02:10–02:46</td><td>36.0s</td><td>code render 89%</td></tr><tr><td>06</td><td>02:46–02:55</td><td>9.3s</td><td>code render 50% (low)</td></tr><tr><td>07</td><td>02:55–03:14</td><td>18.8s</td><td>code render 76%</td></tr><tr><td>08</td><td>03:14–03:22</td><td>8.3s</td><td>code render 66%</td></tr><tr><td>09</td><td>03:22–03:52</td><td>29.7s</td><td>code render 68%</td></tr><tr><td>10</td><td>03:52–04:08</td><td>16.0s</td><td>code render 79%</td></tr><tr><td>11</td><td>04:08–04:15</td><td>6.9s</td><td>code render 85%</td></tr><tr><td>12</td><td>04:15–04:21</td><td>6.2s</td><td>code render 63%</td></tr></tbody></table></div>
+</section>
+<section id="s8"><h2><span class="num">08</span>Source</h2>
+<p>Rights in the video and its graphics belong to 治愈退休君. This page is a teardown quoting figures and frames and so does not host the mp4. It will be removed on request.</p>
+<h3>资料出处 listed in the video&#x27;s outro</h3>
+<ul><li>英伟达官网 (RTX 5090、DGX Spark)</li><li>快科技 2026-12-07、12-08 (via 新浪科技)</li><li>Hardware Busters 2026-10-02</li><li>Wccftech 2026-08-12</li><li>新浪财经 2026-04-09 · 华为云 · Tom&#x27;s Hardware</li><li>Meta 官方博客 · IntuitionLabs 2026-12-03</li><li>Tom&#x27;s Hardware 2026-08-21 · Thunder Compute 2026-12</li></ul>
+<p>Analysis: WeChat Channels share-link resolver (public API) · ffprobe · rea-video decompose · on-screen cards and the outro source list.</p>
+<p><a href="https://weixin.qq.com/sph/A7OK0neKUF" target="_blank" rel="noopener">Original video (WeChat Channels)</a></p>
+</section>
+<p class="small" style="padding-bottom:40px">Rights in the video and frames belong to the channel 治愈退休君. This teardown quotes them and does not host the mp4.</p>
+</main></div></div>
+<footer><div class="wrap">
+<div>Source: 治愈退休君 · WeChat Channels, 2026-12-15<br>영상 해부 · 정리 dogebi</div><div>Analysis: ffmpeg · rea-video<br>2026.12.16</div>
+</div></footer>
+<script>window.LANG="en";</script>
+<script src="../theme.js" defer></script>
+<script>
+document.documentElement.style.scrollBehavior="auto";
+const links=[...document.querySelectorAll("aside.toc a")];
+const secs=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id));}),{rootMargin:"-15% 0px -70% 0px"});
+secs.forEach(s=>obs.observe(s));
+</script></body></html>

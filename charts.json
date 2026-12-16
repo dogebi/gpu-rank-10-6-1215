@@ -1,0 +1,36 @@
+{
+  "tag": "GPU TOP 10 · WEIXIN CHANNELS",
+  "charts": [
+    {
+      "id": "bandwidth",
+      "type": "bars",
+      "title": { "ko": "초당 데이터 이동량", "en": "Memory bandwidth, side by side", "zh": "显存每秒能搬多少", "ja": "メモリ帯域を並べる" },
+      "sub": { "ko": "영상 화면에 나온 수치 그대로 — DGX Spark · RTX 5090 · H100", "en": "Exact figures shown on screen — DGX Spark · RTX 5090 · H100", "zh": "画面中的原始数值 — DGX Spark · RTX 5090 · H100", "ja": "画面に出た数値そのまま — DGX Spark · RTX 5090 · H100" },
+      "rows": [
+        { "label": "DGX Spark (GB10)", "value": 273, "display": "273", "unit": "GB/s", "color": "blue" },
+        { "label": "RTX 5090", "value": 1800, "display": "1,800", "unit": "GB/s", "color": "amber" },
+        { "label": "H100", "value": 3350, "display": "3,350", "unit": "GB/s", "color": "teal" }
+      ],
+      "scale": 3900,
+      "y0": 350,
+      "step": 150,
+      "value_size": 40,
+      "foot": { "ko": "화면 표기: DGX Spark 273 GB vs RTX 5090 1.8 TB · H100 3.35 TB vs RTX 5090 1.8 TB", "en": "On screen: DGX Spark 273 GB vs RTX 5090 1.8 TB · H100 3.35 TB vs RTX 5090 1.8 TB", "zh": "画面原文：DGX Spark 273 GB 对 RTX 5090 1.8 TB；H100 3.35 TB 对 RTX 5090 1.8 TB", "ja": "画面表記：DGX Spark 273 GB 対 RTX 5090 1.8 TB・H100 3.35 TB 対 RTX 5090 1.8 TB" }
+    },
+    {
+      "id": "mix",
+      "type": "bars",
+      "title": { "ko": "제작 방식 추정", "en": "Estimated production mix", "zh": "制作方式估算", "ja": "制作手法の推定" },
+      "sub": { "ko": "rea-video decompose · 12개 샷 · 261.4초", "en": "rea-video decompose · 12 shots · 261.4 s", "zh": "rea-video decompose · 12 个镜头 · 261.4 秒", "ja": "rea-video decompose · 12 ショット · 261.4 秒" },
+      "rows": [
+        { "label": { "ko": "코드 / 템플릿 렌더 (11샷)", "en": "Code / template render (11 shots)", "zh": "代码 / 模板渲染（11 镜）", "ja": "コード / テンプレート（11 ショット）" }, "value": 97, "display": "97", "unit": "%", "color": "teal" },
+        { "label": { "ko": "3D 렌더 (1샷)", "en": "3D render (1 shot)", "zh": "3D 渲染（1 镜）", "ja": "3D レンダー（1 ショット）" }, "value": 3, "display": "3", "unit": "%", "color": "amber" }
+      ],
+      "scale": 100,
+      "y0": 400,
+      "step": 165,
+      "value_size": 44,
+      "foot": { "ko": "픽셀 통계 기반 추정 · VLM 미사용 · confidence 0.761", "en": "Pixel-statistics estimate · no VLM · confidence 0.761", "zh": "基于像素统计的估算 · 未使用 VLM · confidence 0.761", "ja": "画素統計ベースの推定 · VLM 未使用 · confidence 0.761" }
+    }
+  ]
+}

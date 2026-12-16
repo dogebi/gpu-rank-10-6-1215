@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko" data-theme-default="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPU 랭킹 TOP 10 · 上편 — 대형 모델 기준 10위~6위 (视频号 해부)</title>
+<meta name="description" content="治愈退休君의 4분 21초 중국어 세로 영상 해부: 대형 모델(显存·带宽·算力) 기준 GPU 10~6위 — RTX 5090, DGX Spark(GB10), RTX PRO 6000, 昇腾 910C, H100 — 의 수치·가격·화면 구성과 rea-video 분해 결과.">
+<meta name="theme-color" content="#f6f5fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0b14" media="(prefers-color-scheme: dark)">
+<script>(function(){try{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;}catch(e){}})();</script>
+<link rel="stylesheet" href="styles.css">
+<link rel="alternate" hreflang="ko" href="https://dogebi.github.io/gpu-rank-10-6-1215/">
+<link rel="alternate" hreflang="en" href="https://dogebi.github.io/gpu-rank-10-6-1215/en/">
+<link rel="alternate" hreflang="zh" href="https://dogebi.github.io/gpu-rank-10-6-1215/zh/">
+<link rel="alternate" hreflang="ja" href="https://dogebi.github.io/gpu-rank-10-6-1215/ja/">
+<link rel="alternate" hreflang="x-default" href="https://dogebi.github.io/gpu-rank-10-6-1215/">
+</head><body>
+<div class="topbar"><div class="wrap"><span>영상 해부 노트 · 微信视频号 / 2026.12.16</span><span class="right"><button class="themebtn" type="button" data-theme-toggle aria-label="Toggle dark mode"><span class="moon" aria-hidden="true"></span><span class="sun" aria-hidden="true"></span></button><span class="langs"><a class="on" href="">KO</a><a href="en/">EN</a><a href="zh/">中文</a><a href="ja/">日本語</a></span></span></div></div>
+<header class="wrap"><div class="hero"><div>
+<p class="kicker">영상 해부 노트 · 微信视频号</p>
+<h1>게임이 아니라<br>대형 모델로 줄 세운<br><em>显卡 TOP 10 · 10–6위</em></h1>
+<p class="lede">4분 21초 세로 영상 하나. 중국어 채널 治愈退休君이 대형 모델을 돌리는 능력(显存·带宽·算力) 기준으로 GPU 10위부터 6위까지 다섯 제품을 한 대씩 분해해서 보여준다. RTX 5090의 가격 급등, GB10의 273 GB/s, H100의 3.35 TB/s, Meta가 밝힌 16,000+ 장의 H100 — 수치와 출처는 모두 영상 화면과 아웃트로 목록에 적힌 그대로다.</p>
+</div><dl class="hero-meta">
+<dt>원본</dt><dd>治愈退休君<br>微信视频号 · 2026-12-15</dd>
+<dt>공개</dt><dd>2026-12-15 · 4:21 · 720×1280</dd>
+<dt>대상</dt><dd>微信视频号 · 治愈退休君 · GPU TOP 10 上편 (10–6위)</dd>
+</dl></div></header>
+<div class="wrap"><div class="shell"><aside class="toc">
+<div class="toc-title">목차</div>
+<a href="#s1">한눈에</a>
+<a href="#s2">순위 기준</a>
+<a href="#s3">10~6위 5개 제품</a>
+<a href="#s4">대역폭과 가격</a>
+<a href="#s5">화면 구성</a>
+<a href="#s6">한계</a>
+<a href="#s7">스펙 · 분해</a>
+<a href="#s8">출처</a>
+</aside><main>
+<section id="s1"><h2><span class="num">01</span>한눈에</h2>
+<p>어두운 무대에 금색으로 빛나는 3D 분해도, 상단 왼쪽의 &#x27;第 N 名 + 제품명&#x27;, 하단 큰 자막, 그리고 수치 카드가 반복되는 4분 21초 영상이다. 중국어로 &#x27;一张 RTX 5090，5 个月从 2 万涨到 5 万，可按跑大模型的能力排，它只能排第十&#x27;이라고 말하면서, 이번 편에서 10위부터 6위까지 소개하고 1~5위는 다음 편 예고로 남긴다.</p>
+<div class="kpis">
+<div class="kpi"><span class="v">4:21</span><span class="k">영상 길이 · 720×1280 24fps</span></div>
+<div class="kpi"><span class="v">10→6위</span><span class="k">이번 편 순위 · 5개 제품</span></div>
+<div class="kpi"><span class="v">1.8 TB/s</span><span class="k">RTX 5090 메모리 대역폭</span></div>
+<div class="kpi"><span class="v">16,000+</span><span class="k">H100 — Meta Llama 3.1 학습 규모</span></div>
+</div>
+<p class="small">수치는 영상 화면·아웃트로 출처 목록과 ffprobe·rea-video 측정값 기준입니다.</p>
+<figure class="cover-shot"><img src="assets/frames/f01.jpg" alt="오프닝 — RTX 5090과 5개월 가격 추이 카드(¥50,000)" width="540" height="960"><figcaption><b>00:04</b> 오프닝 — RTX 5090과 5개월 가격 추이 카드(¥50,000)</figcaption></figure>
+</section>
+<section id="s2"><h2><span class="num">02</span>순위 기준</h2>
+<p>영상은 스스로 &#x27;기관 순위가 아니라 내 방식(我自己的排法 · 不是机构榜单)&#x27;이라고 밝힌다. 기준은 세 가지다. ① 显存多大 — 700억 파라미터 모델이 양자화 후 약 70 GB를 차지하니, 그걸 담을 수 있는가. ② 显存多快 — 초당 데이터 이동량이 답변 생성 속도(吐字快不快)를 좌우한다. ③ 算力 — 모델 학습과 동시 사용자 처리를 받치는다.</p>
+<ul><li>01 显存多大 — &#x27;700 亿参数 ≈ 70 GB（压缩后）&#x27;를 담을 수 있는가</li><li>02 显存多快 — &#x27;每秒搬多少数据 → 吐字快不快&#x27;</li><li>03 算力 — &#x27;训练模型、同时接很多人&#x27;</li></ul>
+<p>시장도 둘로 나눈다. &#x27;个人能买的卡(개인이 살 수 있는 카드)&#x27;와 &#x27;机房里的卡(서버룸의 카드)&#x27;를 같은 축에서 비교한다. 설명란에도 &#x27;排名看的不是打游戏，是显存、带宽和能不能多卡连起来&#x27;라고 못박아 게임 성능 기준이 아님을 강조한다.</p>
+<div class="vgrid"><figure><img src="assets/frames/f03.jpg" alt="기준 설명 — 01 显存多大 / 02 显存多快" width="540" height="960"><figcaption><b>00:34</b> 기준 설명 — 01 显存多大 / 02 显存多快</figcaption></figure><figure><img src="assets/frames/f04.jpg" alt="기준 세 가지 완성 + 个人能买的卡 / 机房里的卡" width="540" height="960"><figcaption><b>00:50</b> 기준 세 가지 완성 + 个人能买的卡 / 机房里的卡</figcaption></figure></div>
+</section>
+<section id="s3"><h2><span class="num">03</span>10~6위 5개 제품</h2>
+<p>각 제품은 제조사·한 줄 성격이 적힌 헤더, 금색 분해도와 01/02 라벨, 하단 자막, 그리고 수치 카드의 같은 템플릿으로 차례로 소개된다.</p>
+<div class="tablewrap"><table><thead><tr><th>순위</th><th>제품</th><th>제조사 · 한 줄 소개</th><th>화면에 나온 수치와 문구</th></tr></thead><tbody><tr><td>10</td><td>RTX 5090</td><td>엔비디아 · 개인용 그래픽카드</td><td>显存 32 GB · 每秒 1.8 TB · 国内非官方渠道报价 ¥50,000 (5개월, 快科技 2026-12-08) · 还经常买不到</td></tr><tr><td>9</td><td>DGX Spark (GB10)</td><td>엔비디아 · 안의 칩 이름이 GB10</td><td>内存 128 GB CPU/GPU 共用 · 273 GB/s vs RTX 5090 1.8 TB/s · 适合 试模型 / 不适合 很多人一起用 · 装得下，但吐字慢</td></tr><tr><td>8</td><td>RTX PRO 6000</td><td>엔비디아 · 5090과 같은 칩</td><td>电路板正反两面都贴满了 · 首发价 ≈$8,000 → 2026년 8월 공식가 $16,000 (Wccftech 2026-08-12)</td></tr><tr><td>7</td><td>昇腾 910C</td><td>화웨이 · 서버에 들어가는 가속 모듈</td><td>01 芯片 × 2 — 두 칩을 한 패키지에 · 买不到英伟达高端卡的公司常用 · 가격 华为未公开</td></tr><tr><td>6</td><td>H100</td><td>엔비디아 · 데이터센터 카드</td><td>带宽 3.35 TB/s vs RTX 5090 1.8 TB/s · Meta Llama 3.1 최대 모델 16,000+ 张 H100 · 上一代 · 租卡平台上最常见 · 新卡 $25k–31k (IntuitionLabs 2026-12-03)</td></tr></tbody></table></div>
+<p class="small">영상 속 중국어 인용은 화면 자막·카드 그대로 옮겼습니다. 가격·수치의 출처 날짜는 카드에 표기된 값입니다.</p>
+<div class="vstrip"><figure><img src="assets/frames/f05.jpg" alt="10위 RTX 5090 — 분해도와 32 GB / 1.8 TB 라벨" width="540" height="960"><figcaption><b>01:00</b> 10위 RTX 5090 — 분해도와 32 GB / 1.8 TB 라벨</figcaption></figure><figure><img src="assets/frames/f07.jpg" alt="9위 DGX Spark — 128 GB CPU/GPU 공용" width="540" height="960"><figcaption><b>01:40</b> 9위 DGX Spark — 128 GB CPU/GPU 공용</figcaption></figure><figure><img src="assets/frames/f09.jpg" alt="8위 RTX PRO 6000 — 5090과 같은 칩" width="540" height="960"><figcaption><b>02:20</b> 8위 RTX PRO 6000 — 5090과 같은 칩</figcaption></figure><figure><img src="assets/frames/f11.jpg" alt="7위 昇腾 910C — 芯片 × 2" width="540" height="960"><figcaption><b>02:58</b> 7위 昇腾 910C — 芯片 × 2</figcaption></figure><figure><img src="assets/frames/f13.jpg" alt="6위 H100 — Meta 16,000+ 张" width="540" height="960"><figcaption><b>03:35</b> 6위 H100 — Meta 16,000+ 张</figcaption></figure></div>
+</section>
+<section id="s4"><h2><span class="num">04</span>대역폭과 가격</h2>
+<p>영상이 반복해서 강조하는 축은 &#x27;초당 데이터 이동량(显存多快)&#x27;이다. 같은 화면에서 DGX Spark 273 GB/s, RTX 5090 1.8 TB/s, H100 3.35 TB/s를 나란히 보여주고, H100은 &#x27;上一代 · 租卡平台上最常见&#x27;이라고 덧붙인다.</p>
+<div class="tablewrap"><table class="plain"><tbody><tr><td>RTX 5090</td><td>国内非官方渠道报价 ¥50,000 · 5개월 사이 2만→5만 위안 (快科技 2026-12-08)</td></tr><tr><td>RTX PRO 6000</td><td>首发价 ≈$8,000 → 2026년 8월 공식가 $16,000 (Wccftech 2026-08-12)</td></tr><tr><td>H100</td><td>新卡 第三方报价 $25k–31k (IntuitionLabs 2026-12-03)</td></tr><tr><td>昇腾 910C</td><td>华为未公开 (영상 카드 표기)</td></tr></tbody></table></div>
+<figure><img src="assets/svg/ko/bandwidth.svg" alt="대역폭과 가격" width="1600" height="900"><figcaption><b>차트</b> 대역폭과 가격</figcaption></figure>
+<p class="small">가격은 영상이 인용한 시점·경로별 값이며, 서로 다른 출처이므로 단순 비교표로 읽지 않는 편이 좋습니다.</p>
+</section>
+<section id="s5"><h2><span class="num">05</span>화면 구성</h2>
+<p>거의 검은 배경 위에 금색·구리색 금속 질감의 3D 부품 분해도를 띄운다. 부품은 유리 패널처럼 위아래로 떠 있고, 핵심 부품에 01/02 번호 라벨과 리더 라인이 붙는다. 상단 왼쪽에 순위·제품명·한 줄 설명, 하단 중앙에 큰 중국어 자막, 사이사이 수치 카드(가격·밴드위스 비교·큰 숫자)가 등장한다.</p>
+<ul><li>오프닝 — RTX 5090 렌더 + &#x27;国内非官方渠道报价 · 5个月 ¥50,000&#x27; 카드와 상승 곡선</li><li>기준 설명 — 3개 항목 카드(显存多大·显存多快·算力)와 个人能买的卡 / 机房里的卡 두 갈래</li><li>제품 소개 — 금색 분해도 + 01/02 라벨·리더 라인 + 상단 &#x27;第 N 名&#x27; 헤더</li><li>수치 카드 — 273 GB vs 1.8 TB 막대 비교, $8,000→$16,000, 3.35 TB vs 1.8 TB, 16,000+ 张, $25k–31k</li><li>아웃트로 — 前五名 5→1 물음표 티저, 이어서 显卡 TOP 10 · 上集 과 资料来源 목록</li></ul>
+<p>rea-video는 12개 샷(평균 21.8초)으로 잘랐고 대부분 정지 카메라 + 디졸브 전환이다. 카메라는 거의 고정이고, 움직임은 분해 애니메이션·금속 하이라이트·카드 등장이 만든다. 제작자는 아웃트로에 &#x27;画面里的显卡是 AI 生成的示意图，不是实拍&#x27;이라고 적어, 화면 속 제품 그래픽이 AI 생성 모식도임을 직접 밝힌다.</p>
+<div class="vstrip"><figure><img src="assets/frames/f08.jpg" alt="9위 DGX Spark — 273 GB vs 1.8 TB 비교 카드" width="540" height="960"><figcaption><b>02:00</b> 9위 DGX Spark — 273 GB vs 1.8 TB 비교 카드</figcaption></figure><figure><img src="assets/frames/f10.jpg" alt="8위 RTX PRO 6000 — $8,000 → $16,000 카드" width="540" height="960"><figcaption><b>02:40</b> 8위 RTX PRO 6000 — $8,000 → $16,000 카드</figcaption></figure><figure><img src="assets/frames/f14.jpg" alt="前五名 티저 — 5→1 물음표" width="540" height="960"><figcaption><b>03:58</b> 前五名 티저 — 5→1 물음표</figcaption></figure><figure><img src="assets/frames/f15.jpg" alt="아웃트로 — 资料来源 목록과 AI 생성 모식도 고지" width="540" height="960"><figcaption><b>04:16</b> 아웃트로 — 资料来源 목록과 AI 생성 모식도 고지</figcaption></figure></div>
+</section>
+<section id="s6"><h2><span class="num">06</span>한계</h2>
+<p>이 영상은 기관 벤치마크가 아니라 개인 채널의 자체 순위다. 영상 스스로 그 점을 밝히고, 그래픽도 AI 생성 모식도라고 적는다.</p>
+<ul><li>자체 순위 — 아웃트로에 &#x27;排名是我自己的排法，不是机构榜单&#x27;</li><li>AI 생성 모식도 — &#x27;画面里的显卡是 AI 生成的示意图，不是实拍&#x27;</li><li>가격 시점·경로 혼재 — 国内非官方渠道报价, 官方挂牌, 第三方报价가 섞여 있고 카드마다 수집 날짜가 다름</li><li>공개 자료 의존 — 昇腾 910C는 &#x27;按公开资料&#x27; 언급, 가격은 华为未公开</li><li>시리즈 상편 — 1~5위는 &#x27;下集揭晓前五&#x27; 예고만 있고 이번 편에 없음</li><li>자동 분석의 한계 — rea-video 제작 방식 비율은 픽셀 통계 기반 추정(VLM 미사용, confidence 0.76)이라 제작자가 밝힌 &#x27;AI 생성 모식도&#x27; 설명과 분류 체계가 다름</li></ul>
+</section>
+<section id="s7"><h2><span class="num">07</span>스펙 · 분해</h2>
+<div class="tablewrap"><table class="plain"><tbody><tr><td>길이</td><td>261.4초 (4:21)</td></tr><tr><td>해상도 · fps</td><td>720×1280 (9:16) · 24fps</td></tr><tr><td>코덱 · 비트레이트</td><td>H.264 약 210 kbps + AAC 약 59 kbps 스테레오 48 kHz</td></tr><tr><td>파일 크기</td><td>8.9 MB (8,909,582 bytes)</td></tr><tr><td>공개</td><td>2026-12-15 09:41 · 微信视频号 · 治愈退休君</td></tr><tr><td>자막</td><td>화면 내장 중국어 자막 (별도 자막 트랙 없음)</td></tr><tr><td>원본 링크</td><td>weixin.qq.com/sph/A7OK0neKUF</td></tr><tr><td>해석기 표기</td><td>&#x27;1080p&#x27;(공유링크 해석기 라벨) — 실제 파일은 720×1280</td></tr></tbody></table></div>
+<p>rea-video decompose(--no-stems --no-asr --no-ocr --no-packaging): 12개 샷(평균 21.8초), 제작 혼합 — 코드/템플릿 렌더 97%(11샷, 252.4초) + 3D 렌더 3%(1샷, 9.0초), confidence 0.761. 음성 57%(여성 성향 약 267 Hz), 음악 있음 약 132.5 BPM, 효과음 후보 34개(미확정).</p>
+<figure><img src="assets/svg/ko/mix.svg" alt="스펙 · 분해" width="1600" height="900"><figcaption><b>차트</b> 스펙 · 분해</figcaption></figure>
+<div class="tablewrap"><table><thead><tr><th>#</th><th>구간</th><th>길이</th><th>추정 (confidence)</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:09</td><td>9.0s</td><td>3D 렌더 57% (낮음)</td></tr><tr><td>02</td><td>00:09–01:24</td><td>75.2s</td><td>코드 렌더 82%</td></tr><tr><td>03</td><td>01:24–01:28</td><td>4.0s</td><td>코드 렌더 80%</td></tr><tr><td>04</td><td>01:28–02:10</td><td>42.0s</td><td>코드 렌더 73%</td></tr><tr><td>05</td><td>02:10–02:46</td><td>36.0s</td><td>코드 렌더 89%</td></tr><tr><td>06</td><td>02:46–02:55</td><td>9.3s</td><td>코드 렌더 50% (낮음)</td></tr><tr><td>07</td><td>02:55–03:14</td><td>18.8s</td><td>코드 렌더 76%</td></tr><tr><td>08</td><td>03:14–03:22</td><td>8.3s</td><td>코드 렌더 66%</td></tr><tr><td>09</td><td>03:22–03:52</td><td>29.7s</td><td>코드 렌더 68%</td></tr><tr><td>10</td><td>03:52–04:08</td><td>16.0s</td><td>코드 렌더 79%</td></tr><tr><td>11</td><td>04:08–04:15</td><td>6.9s</td><td>코드 렌더 85%</td></tr><tr><td>12</td><td>04:15–04:21</td><td>6.2s</td><td>코드 렌더 63%</td></tr></tbody></table></div>
+</section>
+<section id="s8"><h2><span class="num">08</span>출처</h2>
+<p>영상과 그래픽의 권리는 채널 治愈退休君에게 있다. 이 페이지는 수치와 화면을 인용한 해부 노트이며 원본 mp4를 호스팅하지 않는다. 권리자 요청 시 내린다.</p>
+<h3>영상 아웃트로에 적힌 资料出处</h3>
+<ul><li>英伟达官网 (RTX 5090、DGX Spark)</li><li>快科技 2026-12-07、12-08 (新浪科技转载)</li><li>Hardware Busters 2026-10-02</li><li>Wccftech 2026-08-12</li><li>新浪财经 2026-04-09 · 华为云 · Tom&#x27;s Hardware</li><li>Meta 官方博客 · IntuitionLabs 2026-12-03</li><li>Tom&#x27;s Hardware 2026-08-21 · Thunder Compute 2026-12</li></ul>
+<p>분석: 视频号 공유 링크 해석(공개 API) · ffprobe · rea-video decompose · 영상 화면과 아웃트로 출처 목록.</p>
+<p><a href="https://weixin.qq.com/sph/A7OK0neKUF" target="_blank" rel="noopener">원본 영상 (微信视频号)</a></p>
+</section>
+<p class="small" style="padding-bottom:40px">원본 영상과 화면의 권리는 채널 治愈退休君에게 있습니다. 인용 목적의 해부 노트이며 원본 mp4는 배포하지 않습니다.</p>
+</main></div></div>
+<footer><div class="wrap">
+<div>원본: 治愈退休君 · 微信视频号, 2026-12-15<br>영상 해부 · 정리 dogebi</div><div>분석: ffmpeg · rea-video<br>2026.12.16</div>
+</div></footer>
+<script>window.LANG="ko";</script>
+<script src="theme.js" defer></script>
+<script>
+document.documentElement.style.scrollBehavior="auto";
+const links=[...document.querySelectorAll("aside.toc a")];
+const secs=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id));}),{rootMargin:"-15% 0px -70% 0px"});
+secs.forEach(s=>obs.observe(s));
+</script></body></html>
