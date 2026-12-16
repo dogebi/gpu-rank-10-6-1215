@@ -442,8 +442,6 @@ def main():
         (out / "ranking.svg").write_text(ranking_svg(lang), encoding="utf-8")
         (out / "speed.svg").write_text(speed_svg(lang), encoding="utf-8")
         (out / "memory.svg").write_text(memory_svg(lang), encoding="utf-8")
-        for key in CHIP:
-            (out / f"card_rank{CARD_RANK[key]}.svg").write_text(card_svg(lang, key), encoding="utf-8")
         print("wrote svgs for", lang)
 
 

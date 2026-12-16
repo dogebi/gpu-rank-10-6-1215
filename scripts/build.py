@@ -7,7 +7,7 @@ DATE = "2026.12.16"
 SLUG = "gpu-rank-10-6-1215"
 BASE = f"https://dogebi.github.io/{SLUG}/"
 VIDEO = "https://weixin.qq.com/sph/A7OK0neKUF"
-VIDEO2 = "https://weixin.qq.com/sph/AzyfG8JwNG"
+VIDEO2 = "https://weixin.qq.com/sph/AHCsiZntwd"
 AUTHOR = "治愈退休君"
 
 T = {
@@ -57,7 +57,7 @@ T = {
      ["f11.jpg", "02:58", "7위 昇腾 910C — 芯片 × 2"],
      ["f13.jpg", "03:35", "6위 H100 — Meta 16,000+ 张"]]},
  "s3b": {"h": "2편 · 5~1위 다섯 제품",
-   "p": "2편(2026-12-16, 3:37, 1080×1920). 같은 템플릿으로 5위 昇腾 950DT, 4위 H200, 3위 AMD MI355X, 2위 B300, 1위 Rubin을 차례로 다룬다. 각 제품 카드를 고품질 SVG로 다시 그렸고, 아래 표에는 화면에 나온 숫자만 적었다.",
+   "p": "2편(2026-12-16, 3:37, 1080×1920). 같은 템플릿으로 5위 昇腾 950DT, 4위 H200, 3위 AMD MI355X, 2위 B300, 1위 Rubin을 차례로 다룬다. 각 제품 이미지는 영상에서 캡처한 실제 화면 스틸이며, 아래 표에는 화면에 나온 숫자만 적었다.",
    "th": ["순위", "제품", "제조사 · 한 줄 소개", "화면에 나온 수치와 문구"],
    "tr": [
      ["5", "昇腾 950DT", "화웨이 · 올해 4분기 출시 예정", "显存 144 GB (H100 80 GB) · 每秒能搬 4 TB (H100 3.35 TB) · 算力 不如 H100 · 高带宽显存(HBM) 华为自己做的 · 超节点 1024 张 950DT 连在一起"],
@@ -67,12 +67,12 @@ T = {
      ["1", "Rubin (Vera Rubin)", "엔비디아 · 정식명 Vera Rubin", "01 显存 288 GB · HBM4 · 02 每秒 22 TB (5090의 12배) · 2026 타임라인 1月投产 → 8月大批出货 → 10月底甲骨文云上线 (Thunder Compute 2026-12) · 零售 不卖 · 只跟大客户签合同 · 价格 没有公开"],
    ],
    "note": "2편 아웃트로의 '今年前五' 표(1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT)와 일치합니다. 950DT 超节点 카드는 1024 张을 표시하며 배율 숫자가 애니메이션으로 오르내려 배율은 적지 않았습니다. 950DT 가격은 카드에 없습니다.",
-   "cards": [
-     ["card_rank5.svg", "5위 昇腾 950DT — 144 GB · 4 TB/s · HBM 자체 제조"],
-     ["card_rank4.svg", "4위 H200 — 141 GB · 字节·腾讯 각 ≈1만张 · $30k–40k"],
-     ["card_rank3.svg", "3위 AMD MI355X — 288 GB · 云 $8.6/h · 短板은 소프트웨어"],
-     ["card_rank2.svg", "2위 B300 — 288 GB · 8 TB/s · ≈$53,800"],
-     ["card_rank1.svg", "1위 Rubin — 288 GB HBM4 · 22 TB/s (5090×12) · 비소매"]]},
+   "strip": [
+     ["p01.jpg", "00:28", "5위 昇腾 950DT — 화웨이 · 올해 4분기 출시 예정"],
+     ["p03.jpg", "01:10", "4위 H200 — 엔비디아 · H100과 같은 칩"],
+     ["p05.jpg", "01:40", "3위 AMD MI355X — 显存 288 GB · H200의 2배"],
+     ["p07.jpg", "02:22", "2위 B300 — 显存 288 GB · 每秒 8 TB"],
+     ["p09.jpg", "02:54", "1위 Rubin — 显存 288 GB HBM4 · 每秒 22 TB"]]},
  "s4": {"h": "대역폭·용량·가격",
    "p": "두 영상이 반복해서 강조하는 축은 '显存多快(초당 데이터 이동량)'와 '显存多大(용량)'다. 1편은 DGX Spark 273 GB/s · RTX 5090 1.8 TB/s · H100 3.35 TB/s를, 2편은 昇腾 950DT 4 TB/s · B300 8 TB/s · Rubin 22 TB/s(5090의 12배)를 놓는다. 용량은 950DT 144 GB · H200 141 GB · MI355X·B300·Rubin 288 GB이며, 70B 모델(압축 후 ≈70 GB)이 들어가는지를 기준선으로 삼는다.",
    "charts": ["speed", "memory"],
@@ -154,7 +154,7 @@ T = {
      ["파일 크기", "9.5 MB (9,476,473 bytes)"],
      ["공개", "2026-12-16 09:20 · 微信视频号 · 治愈退休君"],
      ["자막", "화면 내장 중국어 자막 (별도 자막 트랙 없음)"],
-     ["원본 링크", "weixin.qq.com/sph/AzyfG8JwNG"],
+     ["원본 링크", "weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG (동일)"],
      ["해석기 표기", "'1080p' — 실제 파일 1080×1920"],
    ],
    "p2": "rea-video decompose(--no-stems --no-asr --no-ocr --no-packaging): 13개 샷(평균 16.6초), 제작 혼합 — 코드/템플릿 렌더 82%(10샷, 177.5초) + 3D 렌더 15%(2샷, 32.3초) + 정지 이미지·줌 3%(1샷, 6.6초), confidence 0.724. 음성 55%(여성 성향 약 271 Hz), 음악 있음 약 132.5 BPM, 효과음 후보 41개(미확정).",
@@ -239,7 +239,7 @@ T = {
      ["f11.jpg", "02:58", "7th Ascend 910C — two dies in one package"],
      ["f13.jpg", "03:35", "6th H100 — Meta, 16,000+ units"]]},
  "s3b": {"h": "Part 2 · 5th–1st",
-   "p": "Part 2 (2026-12-16, 3:37, 1080×1920). The same template covers 5th 昇腾 950DT, 4th H200, 3rd AMD MI355X, 2nd B300 and 1st Rubin. Each product card below is redrawn as high-quality SVG; the table lists only numbers shown on screen.",
+   "p": "Part 2 (2026-12-16, 3:37, 1080×1920). The same template covers 5th 昇腾 950DT, 4th H200, 3rd AMD MI355X, 2nd B300 and 1st Rubin. Each product image below is an actual still captured from the video; the table lists only numbers shown on screen.",
    "th": ["Rank", "Product", "Maker · one-line description", "Figures and lines shown on screen"],
    "tr": [
      ["5", "Ascend 950DT (昇腾 950DT)", "Huawei · ships Q4 this year", "VRAM 144 GB (H100 80 GB) · 4 TB/s (H100 3.35 TB) · compute below H100 · high-bandwidth memory (HBM) made in-house by Huawei · supernode of 1,024× 950DT"],
@@ -249,12 +249,12 @@ T = {
      ["1", "Rubin (Vera Rubin)", "NVIDIA · full name Vera Rubin", "01 VRAM 288 GB · HBM4 · 02 22 TB/s (12× the 5090) · 2026 timeline: Jan production → Aug volume shipments → end-Oct Oracle Cloud launch (Thunder Compute 2026-12) · not sold at retail · contract only with big customers · no public price"],
    ],
    "note": "Matches the outro's '今年前五' table (1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT). The 950DT supernode card shows 1,024 units; its multiplier animates up and down, so no multiplier is quoted. No price card for the 950DT appears.",
-   "cards": [
-     ["card_rank5.svg", "5th Ascend 950DT — 144 GB · 4 TB/s · in-house HBM"],
-     ["card_rank4.svg", "4th H200 — 141 GB · 字节 & 腾讯 ≈10k each · $30k–40k"],
-     ["card_rank3.svg", "3rd AMD MI355X — 288 GB · cloud $8.6/h · software is the weak spot"],
-     ["card_rank2.svg", "2nd B300 — 288 GB · 8 TB/s · ≈$53,800"],
-     ["card_rank1.svg", "1st Rubin — 288 GB HBM4 · 22 TB/s (12× 5090) · not retail"]]},
+   "strip": [
+     ["p01.jpg", "00:28", "5th Ascend 950DT — Huawei · ships Q4 this year"],
+     ["p03.jpg", "01:10", "4th H200 — NVIDIA · same chip as the H100"],
+     ["p05.jpg", "01:40", "3rd AMD MI355X — VRAM 288 GB · 2× the H200"],
+     ["p07.jpg", "02:22", "2nd B300 — VRAM 288 GB · 8 TB/s"],
+     ["p09.jpg", "02:54", "1st Rubin — VRAM 288 GB HBM4 · 22 TB/s"]]},
  "s4": {"h": "Bandwidth, VRAM, price",
    "p": "The axes both videos keep returning to are bytes per second (显存多快) and capacity (显存多大). Part 1 puts DGX Spark 273 GB/s, RTX 5090 1.8 TB/s and H100 3.35 TB/s side by side; part 2 adds 昇腾 950DT 4 TB/s, B300 8 TB/s and Rubin 22 TB/s (12× the 5090). Capacities: 950DT 144 GB, H200 141 GB, MI355X / B300 / Rubin 288 GB, with a 70B model (≈70 GB compressed) as the baseline line.",
    "charts": ["speed", "memory"],
@@ -336,7 +336,7 @@ T = {
      ["File size", "9.5 MB (9,476,473 bytes)"],
      ["Published", "2026-12-16 09:20 · WeChat Channels · 治愈退休君"],
      ["Captions", "Chinese subtitles burned into the picture (no separate track)"],
-     ["Source link", "weixin.qq.com/sph/AzyfG8JwNG"],
+     ["Source link", "weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG (identical)"],
      ["Resolver label", "'1080p' — the actual file is 1080×1920"],
    ],
    "p2": "rea-video decompose (--no-stems --no-asr --no-ocr --no-packaging): 13 shots (16.6 s average), mixed production — code/template render 82% (10 shots, 177.5 s) + 3D render 15% (2 shots, 32.3 s) + still image with pan/zoom 3% (1 shot, 6.6 s), confidence 0.724. Voice 55% (female-leaning, ~271 Hz), music present at ~132.5 BPM, 41 unconfirmed SFX candidates.",
@@ -421,7 +421,7 @@ T = {
      ["f11.jpg", "02:58", "第 7 名 昇腾 910C — 芯片 × 2"],
      ["f13.jpg", "03:35", "第 6 名 H100 — Meta 16,000+ 张"]]},
  "s3b": {"h": "下集 · 5～1 名",
-   "p": "下集（2026-12-16，3 分 37 秒，1080×1920）。同一模板依次讲第 5 名昇腾 950DT、第 4 名 H200、第 3 名 AMD MI355X、第 2 名 B300、第 1 名 Rubin。以下每款产品的规格卡都重绘为高质量 SVG，表格只列画面出现的数字。",
+   "p": "下集（2026-12-16，3 分 37 秒，1080×1920）。同一模板依次讲第 5 名昇腾 950DT、第 4 名 H200、第 3 名 AMD MI355X、第 2 名 B300、第 1 名 Rubin。以下每款产品图片都是视频画面截取的实拍图，表格只列画面出现的数字。",
    "th": ["名次", "产品", "厂商 · 一句话定位", "画面上的数字与文案"],
    "tr": [
      ["5", "昇腾 950DT", "华为 · 今年第四季度上市", "显存 144 GB（H100 80 GB）· 每秒能搬 4 TB（H100 3.35 TB）· 算力 不如 H100 · 高带宽显存（HBM）华为自己做 · 超节点 1024 张 950DT 连在一起"],
@@ -431,12 +431,12 @@ T = {
      ["1", "Rubin (Vera Rubin)", "英伟达 · 全名 Vera Rubin", "01 显存 288 GB · HBM4 · 02 每秒 22 TB（5090 的 12 倍）· 2026 时间线：1 月投产 → 8 月大批出货 → 10 月底甲骨文云上线（Thunder Compute 2026-12）· 零售 不卖 · 只跟大客户签合同 · 价格 没有公开"],
    ],
    "note": "与片尾「今年前五」表一致（1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT）。950DT 超节点卡片显示 1024 张，倍数数字为滚动动画因此未引用；950DT 无价格卡片。",
-   "cards": [
-     ["card_rank5.svg", "第 5 名 昇腾 950DT — 144 GB · 4 TB/s · HBM 自研"],
-     ["card_rank4.svg", "第 4 名 H200 — 141 GB · 字节·腾讯各 ≈1 万张 · $30k–40k"],
-     ["card_rank3.svg", "第 3 名 AMD MI355X — 288 GB · 云 $8.6/时 · 短板在软件"],
-     ["card_rank2.svg", "第 2 名 B300 — 288 GB · 8 TB/s · ≈$53,800"],
-     ["card_rank1.svg", "第 1 名 Rubin — 288 GB HBM4 · 22 TB/s（5090 的 12 倍）· 不零售"]]},
+   "strip": [
+     ["p01.jpg", "00:28", "第 5 名 昇腾 950DT — 华为 · 今年第四季度上市"],
+     ["p03.jpg", "01:10", "第 4 名 H200 — 英伟达 · 跟 H100 同一颗芯片"],
+     ["p05.jpg", "01:40", "第 3 名 AMD MI355X — 显存 288 GB · H200 的 2 倍"],
+     ["p07.jpg", "02:22", "第 2 名 B300 — 显存 288 GB · 每秒 8 TB"],
+     ["p09.jpg", "02:54", "第 1 名 Rubin — 显存 288 GB HBM4 · 每秒 22 TB"]]},
  "s4": {"h": "带宽·显存·价格",
    "p": "两集反复强调的两根轴是「显存多快」和「显存多大」。上集把 DGX Spark 273 GB/s、RTX 5090 1.8 TB/s、H100 3.35 TB/s 并排；下集加上昇腾 950DT 4 TB/s、B300 8 TB/s、Rubin 22 TB/s（5090 的 12 倍）。容量方面：950DT 144 GB、H200 141 GB、MI355X/B300/Rubin 288 GB，并用 700 亿参数模型（压缩后约 70 GB）画了基线。",
    "charts": ["speed", "memory"],
@@ -518,7 +518,7 @@ T = {
      ["文件大小", "9.5 MB（9,476,473 字节）"],
      ["发布", "2026-12-16 09:20 · 微信视频号 · 治愈退休君"],
      ["字幕", "画面内嵌中文字幕（无独立字幕轨）"],
-     ["原始链接", "weixin.qq.com/sph/AzyfG8JwNG"],
+     ["原始链接", "weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG（同一视频）"],
      ["解析器标注", "「1080p」— 实际文件 1080×1920"],
    ],
    "p2": "rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：13 个镜头（平均 16.6 秒），混合制作 — 代码/模板渲染 82%（10 镜，177.5 秒）+ 3D 渲染 15%（2 镜，32.3 秒）+ 静态图推拉 3%（1 镜，6.6 秒），confidence 0.724。人声占 55%（偏女声，约 271 Hz），有音乐，约 132.5 BPM，未确认音效候选 41 个。",
@@ -603,7 +603,7 @@ T = {
      ["f11.jpg", "02:58", "7 位 昇腾 910C — 芯片 × 2"],
      ["f13.jpg", "03:35", "6 位 H100 — Meta 16,000+ 枚"]]},
  "s3b": {"h": "下編 · 5〜1 位",
-   "p": "下編（2026-12-16、3 分 37 秒、1080×1920）。同じ型で 5 位 昇腾 950DT、4 位 H200、3 位 AMD MI355X、2 位 B300、1 位 Rubin を順に扱う。下の製品カードはすべて高品質 SVG に描き直し、表には画面に出た数字だけを載せた。",
+   "p": "下編（2026-12-16、3 分 37 秒、1080×1920）。同じ型で 5 位 昇腾 950DT、4 位 H200、3 位 AMD MI355X、2 位 B300、1 位 Rubin を順に扱う。下の製品画像はすべて動画から取得した実際のスチルで、表には画面に出た数字だけを載せた。",
    "th": ["順位", "製品", "メーカー · 一行説明", "画面に出た数値と文言"],
    "tr": [
      ["5", "昇腾 950DT", "Huawei · 今年第 4 四半期に発売予定", "显存 144 GB（H100 80 GB）· 每秒能搬 4 TB（H100 3.35 TB）· 算力 不如 H100 · 高帯域メモリ（HBM）は Huawei 自社製造 · 超ノード 1024 张 950DT 连在一起"],
@@ -613,12 +613,12 @@ T = {
      ["1", "Rubin (Vera Rubin)", "NVIDIA · 正式名 Vera Rubin", "01 显存 288 GB · HBM4 · 02 每秒 22 TB（5090 の 12 倍）· 2026 年：1 月投产 → 8 月大批出货 → 10 月底 Oracle クラウド開始（Thunder Compute 2026-12）· 非販売 · 大口顧客と契約のみ · 価格非公開"],
    ],
    "note": "下編エンディングの「今年前五」表（1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT）と一致。950DT 超ノードカードは 1024 枚と表示し、倍率数字はカウントアニメーションのため引用していない。950DT に価格カードはない。",
-   "cards": [
-     ["card_rank5.svg", "5 位 昇腾 950DT — 144 GB · 4 TB/s · HBM 自社製造"],
-     ["card_rank4.svg", "4 位 H200 — 141 GB · 字節・騰訊 各 ≈1 万张 · $30k–40k"],
-     ["card_rank3.svg", "3 位 AMD MI355X — 288 GB · クラウド $8.6/h · 弱点はソフト"],
-     ["card_rank2.svg", "2 位 B300 — 288 GB · 8 TB/s · ≈$53,800"],
-     ["card_rank1.svg", "1 位 Rubin — 288 GB HBM4 · 22 TB/s（5090 の 12 倍）· 非販売"]]},
+   "strip": [
+     ["p01.jpg", "00:28", "5 位 昇腾 950DT — Huawei · 今年第 4 四半期に発売予定"],
+     ["p03.jpg", "01:10", "4 位 H200 — NVIDIA · H100 と同じチップ"],
+     ["p05.jpg", "01:40", "3 位 AMD MI355X — 显存 288 GB · H200 の 2 倍"],
+     ["p07.jpg", "02:22", "2 位 B300 — 显存 288 GB · 毎秒 8 TB"],
+     ["p09.jpg", "02:54", "1 位 Rubin — 显存 288 GB HBM4 · 毎秒 22 TB"]]},
  "s4": {"h": "帯域・VRAM・価格",
    "p": "2 本が繰り返す軸は「显存多快（1 秒のデータ移動量）」と「显存多大（容量）」。上編は DGX Spark 273 GB/s・RTX 5090 1.8 TB/s・H100 3.35 TB/s を、下編は 昇腾 950DT 4 TB/s・B300 8 TB/s・Rubin 22 TB/s（5090 の 12 倍）を並べる。容量は 950DT 144 GB、H200 141 GB、MI355X・B300・Rubin 288 GB。700 億パラメータモデル（圧縮後 ≈70 GB）を基準線にしている。",
    "charts": ["speed", "memory"],
@@ -700,7 +700,7 @@ T = {
      ["ファイルサイズ", "9.5 MB（9,476,473 バイト）"],
      ["公開", "2026-12-16 09:20 · WeChat 動画 · 治愈退休君"],
      ["字幕", "画面に焼き込まれた中国語字幕（独立トラックなし）"],
-     ["元リンク", "weixin.qq.com/sph/AzyfG8JwNG"],
+     ["元リンク", "weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG（同一動画）"],
      ["リゾルバ表記", "「1080p」— 実ファイル 1080×1920"],
    ],
    "p2": "rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：13 ショット（平均 16.6 秒）、混合制作 — コード/テンプレート 82%（10 ショット、177.5 秒）＋3D レンダー 15%（2 ショット、32.3 秒）＋静止画ズーム 3%（1 ショット、6.6 秒）、confidence 0.724。音声 55%（女性寄り約 271 Hz）、音楽あり約 132.5 BPM、未確認の効果音候補 41 件。",
@@ -769,14 +769,6 @@ def figures(items, pre, cls="vgrid"):
     out.append('</div>')
     return "".join(out)
 
-
-def svg_cards(items, pre, lang):
-    out = ['<div class="vcardgrid">']
-    for fn, cap in items:
-        out.append(f'<figure><img src="{pre}assets/svg/{lang}/{fn}" alt="{esc(cap)}" width="760" height="1040">'
-                   f'<figcaption>{esc(cap)}</figcaption></figure>')
-    out.append('</div>')
-    return "".join(out)
 
 
 def page(lang, t):
@@ -853,8 +845,6 @@ def page(lang, t):
             w.append(f'<p class="small">{esc(s["note"])}</p>')
         if "gallery" in s:
             w.append(figures(s["gallery"], pre, "vgrid"))
-        if "cards" in s:
-            w.append(svg_cards(s["cards"], pre, lang))
         if "strip" in s:
             w.append(figures(s["strip"], pre, "vstrip"))
         if "strip2" in s:

@@ -4,12 +4,13 @@
 
 - 라이브: https://dogebi.github.io/gpu-rank-10-6-1215/ (ko) · /en/ · /zh/ · /ja/
 - 원본 1편: https://weixin.qq.com/sph/A7OK0neKUF (2026-12-15, 720×1280, 24fps, 8.9MB)
-- 원본 2편: https://weixin.qq.com/sph/AzyfG8JwNG (2026-12-16, 1080×1920, 24fps, 9.5MB)
+- 원본 2편: https://weixin.qq.com/sph/AHCsiZntwd · https://weixin.qq.com/sph/AzyfG8JwNG (동일 영상, sha256 일치) (2026-12-16, 1080×1920, 24fps, 9.5MB)
 
 ## 구성
 
 - `scripts/build.py` — 4개 언어 index.html 생성 (10섹션: 1편/2편·차트·스펙)
-- `scripts/make_gpu_svgs.py` — 고품질 SVG: `ranking`(1~10위 보드) · `speed`(대역폭 사다리) · `memory`(VRAM 사다리) · `card_rank1..5`(1~5위 분해도 스펙 카드)
+- `scripts/make_gpu_svgs.py` — 고품질 SVG: `ranking`(1~10위 보드) · `speed`(대역폭 사다리) · `memory`(VRAM 사다리)
+- 1~5위 제품 이미지 = 영상(AHCsiZntwd)에서 캡처한 실제 스틸 `assets/frames/p01..p09.jpg`
 - `charts.json` + 스킬 `make_svgs.py` — `mix`(1편) · `mix2`(2편) 제작 혼합 차트
 - `styles.css`(FileOS 다크/라이트) · `theme.js` — 테마 토글
 - `assets/frames/` — 영상 스틸 · `assets/svg/<lang>/` — SVG
