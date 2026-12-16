@@ -1,6 +1,6 @@
 # gpu-rank-10-6-1215
 
-스타일: https://dogebi.github.io/ai-2027-clone/ 참조 — paper #ebf0ed · ink #13212a · teal accent #0c746f · head #8b2045, Georgia/Batang 세리프 제목 + system-ui 본문 + ui-monospace 라벨, 라이트 기본/다크 #111b22. 차트 SVG는 `scripts/make_light_svgs.py`로 라이트(`assets/svg_light/`)·다크(`assets/svg_dark/`) 두 벌 생성, 테마 토글 시 교체.
+스타일: https://dogebi.github.io/ai-2027-clone/ 참조 — paper #ebf0ed · ink #13212a · teal accent #0c746f · head #8b2045, Georgia/Batang 세리프 제목 + system-ui 본문 + ui-monospace 라벨, 라이트 기본/다크 #111b22. 차트 SVG 6종×4언어×2테마(48장)는 `scripts/make_editorial_svgs.py`가 에디토리얼 디자인(세리프 제목·모노 라벨·teal 막대·카드 배경)으로 직접 생성(`assets/svg_light/`, `assets/svg_dark/`), 테마 토글 시 교체. (구 `make_light_svgs.py`는 초기 hex-recolor 버전)
 
 微信视频号 2부작(4:21 + 3:37) — 治愈退休君 「显卡 TOP 10」上集(10~6위) + 下集(5~1위) — 를 해부한 4개 언어 정적 사이트.
 

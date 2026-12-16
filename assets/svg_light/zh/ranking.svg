@@ -1,151 +1,104 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1240" width="1600" height="1240" role="img">
-
-<defs>
-  <linearGradient id="bgGlow" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#eef3f1"/><stop offset=".55" stop-color="#f7faf8"/><stop offset="1" stop-color="#f1f6f4"/>
-  </linearGradient>
-  <radialGradient id="halo" cx=".5" cy=".35" r=".65">
-    <stop offset="0" stop-color="#0c746f" stop-opacity=".28"/><stop offset="1" stop-color="#0c746f" stop-opacity="0"/>
-  </radialGradient>
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#4fa8a1"/><stop offset=".5" stop-color="#0c746f"/><stop offset="1" stop-color="#075e59"/>
-  </linearGradient>
-  <linearGradient id="goldDim" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#7a9994"/><stop offset="1" stop-color="#c5d2d0"/>
-  </linearGradient>
-  <linearGradient id="pcb" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#eef3f1"/><stop offset="1" stop-color="#f7faf8"/>
-  </linearGradient>
-  <linearGradient id="die" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0c746f"/><stop offset=".5" stop-color="#5fa9a2"/><stop offset="1" stop-color="#cfe1de"/>
-  </linearGradient>
-  <linearGradient id="die2" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#8b2045"/><stop offset=".55" stop-color="#b0637e"/><stop offset="1" stop-color="#eadbe1"/>
-  </linearGradient>
-  <linearGradient id="die3" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#b37636"/><stop offset=".55" stop-color="#b98a55"/><stop offset="1" stop-color="#ecdfcd"/>
-  </linearGradient>
-  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-    <feGaussianBlur stdDeviation="10"/>
-  </filter>
-  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1" fill="#6bb3ac" opacity=".35"/>
-  </pattern>
-</defs>
-<rect width="1600" height="1240" fill="url(#bgGlow)"/>
-<rect width="1600" height="1240" fill="url(#halo)"/>
-<text x="72" y="66" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="19" letter-spacing="3" fill="#4a5a61">GPU TOP 10 · WEIXIN CHANNELS</text>
-<text x="72" y="142" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="52" font-weight="700" fill="#13212a">显卡 TOP 10 — 完整排名</text>
-<text x="72" y="186" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="23" fill="#4a5a61">上集（2026-12-15）10～6 名 + 下集（2026-12-16）5～1 名 · 作者自己的排法</text>
-<text x="72" y="224" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#0c746f">下集 · 5～1 名</text>
-<text x="72" y="691" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">上集 · 10～6 名</text>
-<g>
-<rect x="72" y="248" width="1456" height="84" rx="14" fill="#ffffff" stroke="#7fa6a0"/>
-<rect x="72" y="248" width="6" height="84" rx="3" fill="url(#gold)"/>
-<text x="122" y="306" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#0c746f">1</text>
-<text x="168" y="290" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">Rubin (Vera Rubin)</text>
-<text x="168" y="316" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">英伟达 · 不零售 · 无公开价</text>
-<text x="900" y="282" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="312" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">288 GB</text>
-<text x="1070" y="282" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">每秒能搬</text>
-<text x="1070" y="312" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#0c746f">22 TB/s</text>
-<rect x="1070" y="318" width="420" height="5" rx="2.5" fill="#dbe5e2"/>
-<rect x="1070" y="318" width="420" height="5" rx="2.5" fill="url(#gold)"/>
-</g>
-<g>
-<rect x="72" y="341" width="1456" height="84" rx="14" fill="#ffffff" stroke="#7fa6a0"/>
-<rect x="72" y="341" width="6" height="84" rx="3" fill="url(#gold)"/>
-<text x="122" y="399" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#0c746f">2</text>
-<text x="168" y="383" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">B300</text>
-<text x="168" y="409" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">英伟达 · ≈$53,800</text>
-<text x="900" y="375" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="405" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">288 GB</text>
-<text x="1070" y="375" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">每秒能搬</text>
-<text x="1070" y="405" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#0c746f">8 TB/s</text>
-<rect x="1070" y="411" width="420" height="5" rx="2.5" fill="#dbe5e2"/>
-<rect x="1070" y="411" width="341" height="5" rx="2.5" fill="url(#gold)"/>
-</g>
-<g>
-<rect x="72" y="434" width="1456" height="84" rx="14" fill="#ffffff" stroke="#7fa6a0"/>
-<rect x="72" y="434" width="6" height="84" rx="3" fill="url(#gold)"/>
-<text x="122" y="492" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#0c746f">3</text>
-<text x="168" y="476" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">MI355X</text>
-<text x="168" y="502" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">AMD · 官方不公开 · 云 $8.6/时</text>
-<text x="900" y="468" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="498" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">288 GB</text>
-</g>
-<g>
-<rect x="72" y="527" width="1456" height="84" rx="14" fill="#ffffff" stroke="#7fa6a0"/>
-<rect x="72" y="527" width="6" height="84" rx="3" fill="url(#gold)"/>
-<text x="122" y="585" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#0c746f">4</text>
-<text x="168" y="569" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">H200</text>
-<text x="168" y="595" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">英伟达 · $30k–40k</text>
-<text x="900" y="561" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="591" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">141 GB</text>
-</g>
-<g>
-<rect x="72" y="620" width="1456" height="84" rx="14" fill="#ffffff" stroke="#7fa6a0"/>
-<rect x="72" y="620" width="6" height="84" rx="3" fill="url(#gold)"/>
-<text x="122" y="678" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#0c746f">5</text>
-<text x="168" y="662" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">Ascend 950DT</text>
-<text x="168" y="688" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">华为 · 价格未标</text>
-<text x="900" y="654" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="684" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">144 GB</text>
-<text x="1070" y="654" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">每秒能搬</text>
-<text x="1070" y="684" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#0c746f">4 TB/s</text>
-<rect x="1070" y="690" width="420" height="5" rx="2.5" fill="#dbe5e2"/>
-<rect x="1070" y="690" width="288" height="5" rx="2.5" fill="url(#gold)"/>
-</g>
-<g>
-<rect x="72" y="721" width="1456" height="84" rx="14" fill="#eff5f3" stroke="#c5d2d0"/>
-<text x="122" y="779" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#5f767c">6</text>
-<text x="168" y="763" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">H100</text>
-<text x="168" y="789" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">英伟达 · $25k–31k</text>
-<text x="900" y="755" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="785" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">80 GB</text>
-<text x="1070" y="755" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">每秒能搬</text>
-<text x="1070" y="785" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">3.35 TB/s</text>
-<rect x="1070" y="791" width="420" height="5" rx="2.5" fill="#dbe5e2"/>
-<rect x="1070" y="791" width="275" height="5" rx="2.5" fill="#9bb1ad"/>
-</g>
-<g>
-<rect x="72" y="814" width="1456" height="84" rx="14" fill="#eff5f3" stroke="#c5d2d0"/>
-<text x="122" y="872" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#5f767c">7</text>
-<text x="168" y="856" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">Ascend 910C</text>
-<text x="168" y="882" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">华为 · 华为未公开</text>
-<text x="900" y="848" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="878" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">—</text>
-</g>
-<g>
-<rect x="72" y="907" width="1456" height="84" rx="14" fill="#eff5f3" stroke="#c5d2d0"/>
-<text x="122" y="965" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#5f767c">8</text>
-<text x="168" y="949" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">RTX PRO 6000</text>
-<text x="168" y="975" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">英伟达 · $16,000</text>
-<text x="900" y="941" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="971" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">—</text>
-</g>
-<g>
-<rect x="72" y="1000" width="1456" height="84" rx="14" fill="#eff5f3" stroke="#c5d2d0"/>
-<text x="122" y="1058" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#5f767c">9</text>
-<text x="168" y="1042" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">DGX Spark (GB10)</text>
-<text x="168" y="1068" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">英伟达 · —</text>
-<text x="900" y="1034" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="1064" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">128 GB</text>
-<text x="1070" y="1034" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">每秒能搬</text>
-<text x="1070" y="1064" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">273 GB/s</text>
-<rect x="1070" y="1070" width="420" height="5" rx="2.5" fill="#dbe5e2"/>
-<rect x="1070" y="1070" width="102" height="5" rx="2.5" fill="#9bb1ad"/>
-</g>
-<g>
-<rect x="72" y="1093" width="1456" height="84" rx="14" fill="#eff5f3" stroke="#c5d2d0"/>
-<text x="122" y="1151" text-anchor="middle" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#5f767c">10</text>
-<text x="168" y="1135" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#13212a">RTX 5090</text>
-<text x="168" y="1161" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#4a5a61">英伟达 · ¥50,000</text>
-<text x="900" y="1127" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">显存</text>
-<text x="900" y="1157" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">32 GB</text>
-<text x="1070" y="1127" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">每秒能搬</text>
-<text x="1070" y="1157" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">1.8 TB/s</text>
-<rect x="1070" y="1163" width="420" height="5" rx="2.5" fill="#dbe5e2"/>
-<rect x="1070" y="1163" width="229" height="5" rx="2.5" fill="#9bb1ad"/>
-</g>
+<rect width="1600" height="1240" rx="10" fill="#f7faf8"/>
+<rect x="1" y="1" width="1598" height="1238" rx="10" fill="none" stroke="#c5d2d0"/>
+<text x="72" y="64" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="17" letter-spacing="2.6" fill="#0c746f">GPU TOP 10 · WEIXIN CHANNELS</text>
+<text x="72" y="146" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="52" font-weight="500" letter-spacing="-1.4" fill="#13212a">显卡 TOP 10 — 完整排名</text>
+<text x="72" y="190" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="21" fill="#4a5a61">上集（2026-12-15）10～6 名 + 下集（2026-12-16）5～1 名 · 作者自己的排法</text>
+<line x1="72" y1="214" x2="1528" y2="214" stroke="#c5d2d0"/>
+<text x="72" y="228" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="15" letter-spacing="2" fill="#0c746f">下集 · 5～1 名</text>
+<line x1="72" y1="324" x2="1528" y2="324" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="292" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#0c746f">1</text>
+<text x="140" y="284" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">Rubin (Vera Rubin)</text>
+<text x="140" y="312" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">英伟达 · 不零售 · 无公开价</text>
+<text x="960" y="276" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="306" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">288 GB</text>
+<text x="1170" y="276" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="306" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#0c746f">22 TB/s</text>
+<rect x="1170" y="316" width="300" height="4" fill="#e3ebe8"/>
+<rect x="1170" y="316" width="300" height="4" fill="#0c746f"/>
+<line x1="72" y1="406" x2="1528" y2="406" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="374" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#0c746f">2</text>
+<text x="140" y="366" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">B300</text>
+<text x="140" y="394" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">英伟达 · ≈$53,800</text>
+<text x="960" y="358" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="388" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">288 GB</text>
+<text x="1170" y="358" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="388" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#0c746f">8 TB/s</text>
+<rect x="1170" y="398" width="300" height="4" fill="#e3ebe8"/>
+<rect x="1170" y="398" width="244" height="4" fill="#0c746f"/>
+<line x1="72" y1="488" x2="1528" y2="488" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="456" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#0c746f">3</text>
+<text x="140" y="448" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">MI355X</text>
+<text x="140" y="476" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">AMD · 官方不公开 · 云 $8.6/时</text>
+<text x="960" y="440" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="470" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">288 GB</text>
+<text x="1170" y="440" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="470" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">—</text>
+<line x1="72" y1="570" x2="1528" y2="570" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="538" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#0c746f">4</text>
+<text x="140" y="530" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">H200</text>
+<text x="140" y="558" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">英伟达 · $30k–40k</text>
+<text x="960" y="522" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="552" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">141 GB</text>
+<text x="1170" y="522" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="552" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">—</text>
+<line x1="72" y1="652" x2="1528" y2="652" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="620" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#0c746f">5</text>
+<text x="140" y="612" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">Ascend 950DT</text>
+<text x="140" y="640" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">华为 · 价格未标</text>
+<text x="960" y="604" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="634" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">144 GB</text>
+<text x="1170" y="604" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="634" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#0c746f">4 TB/s</text>
+<rect x="1170" y="644" width="300" height="4" fill="#e3ebe8"/>
+<rect x="1170" y="644" width="206" height="4" fill="#0c746f"/>
+<text x="72" y="686" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="15" letter-spacing="2" fill="#4a5a61">上集 · 10～6 名</text>
+<line x1="72" y1="786" x2="1528" y2="786" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="754" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#4a5a61">6</text>
+<text x="140" y="746" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">H100</text>
+<text x="140" y="774" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">英伟达 · $25k–31k</text>
+<text x="960" y="738" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="768" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">80 GB</text>
+<text x="1170" y="738" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="768" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">3.35 TB/s</text>
+<rect x="1170" y="778" width="300" height="4" fill="#e3ebe8"/>
+<rect x="1170" y="778" width="196" height="4" fill="#4a5a61"/>
+<line x1="72" y1="868" x2="1528" y2="868" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="836" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#4a5a61">7</text>
+<text x="140" y="828" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">Ascend 910C</text>
+<text x="140" y="856" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">华为 · 华为未公开</text>
+<text x="960" y="820" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="850" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">—</text>
+<text x="1170" y="820" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="850" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">—</text>
+<line x1="72" y1="950" x2="1528" y2="950" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="918" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#4a5a61">8</text>
+<text x="140" y="910" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">RTX PRO 6000</text>
+<text x="140" y="938" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">英伟达 · $16,000</text>
+<text x="960" y="902" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="932" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">—</text>
+<text x="1170" y="902" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="932" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">—</text>
+<line x1="72" y1="1032" x2="1528" y2="1032" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="1000" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#4a5a61">9</text>
+<text x="140" y="992" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">DGX Spark (GB10)</text>
+<text x="140" y="1020" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">英伟达 · —</text>
+<text x="960" y="984" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="1014" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">128 GB</text>
+<text x="1170" y="984" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="1014" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">273 GB/s</text>
+<rect x="1170" y="1024" width="300" height="4" fill="#e3ebe8"/>
+<rect x="1170" y="1024" width="73" height="4" fill="#4a5a61"/>
+<line x1="72" y1="1114" x2="1528" y2="1114" stroke="#c5d2d0" opacity=".7"/>
+<text x="72" y="1082" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="40" font-weight="500" fill="#4a5a61">10</text>
+<text x="140" y="1074" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="600" fill="#13212a">RTX 5090</text>
+<text x="140" y="1102" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#4a5a61">英伟达 · ¥50,000</text>
+<text x="960" y="1066" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">显存</text>
+<text x="960" y="1096" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#13212a">32 GB</text>
+<text x="1170" y="1066" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#4a5a61">每秒能搬</text>
+<text x="1170" y="1096" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="23" fill="#4a5a61">1.8 TB/s</text>
+<rect x="1170" y="1106" width="300" height="4" fill="#e3ebe8"/>
+<rect x="1170" y="1106" width="163" height="4" fill="#4a5a61"/>
+<line x1="72" y1="1148" x2="1528" y2="1148" stroke="#c5d2d0"/>
+<text x="72" y="1190" font-family="system-ui,'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4a5a61">GPU TOP 10 · WEIXIN CHANNELS · 2026-12-15 / 12-16</text>
 </svg>

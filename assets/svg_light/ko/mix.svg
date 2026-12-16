@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
-<rect width="1600" height="900" fill="#f7faf8"/>
-<g stroke="#d7e5e2" stroke-width="1" opacity=".45"><path d="M0 120H1600M0 812H1600"/></g>
-<text x="88" y="72" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="20" letter-spacing="3" fill="#5a727a">GPU TOP 10 · WEIXIN CHANNELS</text>
-<text x="88" y="196" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="58" font-weight="700" fill="#13212a">제작 방식 추정</text>
-<text x="88" y="242" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="24" fill="#5a727a">rea-video decompose · 12개 샷 · 261.4초</text>
-<text x="88" y="376" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="30" font-weight="600" fill="#13212a">코드 / 템플릿 렌더 (11샷)</text>
-<rect x="88" y="400" width="880" height="72" rx="10" fill="#e8f0ee"/>
-<rect x="88" y="400" width="853" height="72" rx="10" fill="#1b8a72"/>
-<text x="1010" y="448" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="44" font-weight="700" fill="#1b8a72">97<tspan font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="22" font-weight="400" dx="12" fill="#5a727a">%</tspan></text>
-<text x="88" y="541" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="30" font-weight="600" fill="#13212a">3D 렌더 (1샷)</text>
-<rect x="88" y="565" width="880" height="72" rx="10" fill="#e8f0ee"/>
-<rect x="88" y="565" width="26" height="72" rx="10" fill="#2fa39b"/>
-<text x="1010" y="613" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="44" font-weight="700" fill="#2fa39b">3<tspan font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="22" font-weight="400" dx="12" fill="#5a727a">%</tspan></text>
-<text x="88" y="858" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="21" fill="#5a727a">픽셀 통계 기반 추정 · VLM 미사용 · confidence 0.761</text>
+<rect width="1600" height="900" rx="10" fill="#f7faf8"/>
+<rect x="1" y="1" width="1598" height="898" rx="10" fill="none" stroke="#c5d2d0"/>
+<text x="72" y="64" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="17" letter-spacing="2.6" fill="#0c746f">GPU TOP 10 · WEIXIN CHANNELS</text>
+<text x="72" y="146" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="52" font-weight="500" letter-spacing="-1.4" fill="#13212a">제작 방식 추정</text>
+<text x="72" y="190" font-family="system-ui,'Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="21" fill="#4a5a61">rea-video decompose · 12개 샷 · 261.4초</text>
+<line x1="72" y1="214" x2="1528" y2="214" stroke="#c5d2d0"/>
+<text x="72" y="280" font-family="system-ui,'Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="23" font-weight="600" fill="#13212a">코드 / 템플릿 렌더 (11샷)</text>
+<rect x="72" y="298" width="1116" height="32" fill="#e3ebe8"/>
+<rect x="72" y="298" width="1082" height="32" fill="#0c746f"/>
+<text x="1528" y="323" text-anchor="end" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="30" fill="#0c746f">97<tspan font-size="17" fill="#4a5a61"> %</tspan></text>
+<text x="72" y="456" font-family="system-ui,'Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="23" font-weight="600" fill="#13212a">3D 렌더 (1샷)</text>
+<rect x="72" y="474" width="1116" height="32" fill="#e3ebe8"/>
+<rect x="72" y="474" width="33" height="32" fill="#a86a1f"/>
+<text x="1528" y="499" text-anchor="end" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="30" fill="#a86a1f">3<tspan font-size="17" fill="#4a5a61"> %</tspan></text>
+<line x1="72" y1="808" x2="1528" y2="808" stroke="#c5d2d0"/>
+<text x="72" y="850" font-family="system-ui,'Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" fill="#4a5a61">픽셀 통계 기반 추정 · VLM 미사용 · confidence 0.761</text>
 </svg>
