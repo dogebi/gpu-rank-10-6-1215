@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="ja" data-theme-default="dark">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GPU ランキング TOP 10 · 上編 — 大規模モデル基準で 10〜6 位（WeChat 動画の解剖）</title>
-<meta name="description" content="治愈退休君の 4 分 21 秒縦型動画の解剖：大規模モデル（VRAM・帯域・演算）で並べた GPU 10〜6 位 — RTX 5090、DGX Spark（GB10）、RTX PRO 6000、昇腾 910C、H100 — 画面の数値・価格・構成と rea-video の分解結果。">
+<title>GPU ランキング TOP 10 · 完全版 — 大規模モデル基準で 1〜10 位（WeChat 動画の解剖）</title>
+<meta name="description" content="治愈退休君の WeChat 動画 2 本の解剖：大規模モデル（VRAM・帯域・演算）で並べた GPU 1〜10 位 — 上編 10〜6 位（2026-12-15）＋下編 5〜1 位（2026-12-16）、画面の数値・価格・高品質 SVG グラフィック。">
 <meta name="theme-color" content="#f6f5fa" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c0b14" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;}catch(e){}})();</script>
@@ -16,80 +16,98 @@
 <div class="topbar"><div class="wrap"><span>動画解剖ノート · WeChat 動画 / 2026.12.16</span><span class="right"><button class="themebtn" type="button" data-theme-toggle aria-label="Toggle dark mode"><span class="moon" aria-hidden="true"></span><span class="sun" aria-hidden="true"></span></button><span class="langs"><a href="../">KO</a><a href="../en/">EN</a><a href="../zh/">中文</a><a class="on" href="../ja/">日本語</a></span></span></div></div>
 <header class="wrap"><div class="hero"><div>
 <p class="kicker">動画解剖ノート · WeChat 動画</p>
-<h1>ゲームではなく、<br>大規模モデルで並べた<br><em>GPU TOP 10 · 10〜6 位</em></h1>
-<p class="lede">4 分 21 秒の縦型動画。中国語チャンネル「治愈退休君」が大規模モデルを動かす力（VRAM・帯域・演算）で GPU を 10 位から並べ、今回は 6 位までを 1 製品ずつ分解して見せる。RTX 5090 の価格高騰、GB10 の 273 GB/s、H100 の 3.35 TB/s、Meta が公表した 16,000+ 枚の H100——数値と出典はすべて画面カードとエンディングの出典リストどおり。</p>
+<h1>ゲームではなく、<br>大規模モデルで並べた<br><em>GPU TOP 10 · 1〜10 位</em></h1>
+<p class="lede">中国語チャンネル「治愈退休君」の 2 本、合計 7 分 58 秒。大規模モデルを動かす力（VRAM・帯域・演算）で GPU を 10 位から 1 位まで 1 製品ずつ分解する。上編（10〜6 位）は RTX 5090 から H100 まで、下編（5〜1 位）は 昇腾 950DT → H200 → AMD MI355X → B300 → Rubin。最終順位：1 Rubin、2 B300、3 MI355X、4 H200、5 昇腾 950DT ／ 6 H100、7 昇腾 910C、8 RTX PRO 6000、9 DGX Spark、10 RTX 5090。</p>
 </div><dl class="hero-meta">
-<dt>元動画</dt><dd>治愈退休君<br>微信视频号 · 2026-12-15</dd>
-<dt>公開</dt><dd>2026-12-15 · 4:21 · 720×1280</dd>
-<dt>対象</dt><dd>WeChat 動画 · 治愈退休君 · GPU TOP 10 上編（10〜6 位）</dd>
+<dt>元動画</dt><dd>治愈退休君<br>微信视频号 · 2026-12-15 / 12-16</dd>
+<dt>公開</dt><dd>4:21 + 3:37<br>720×1280 · 1080×1920</dd>
+<dt>対象</dt><dd>WeChat 動画 · 治愈退休君 · GPU TOP 10 上編（10〜6 位）＋下編（5〜1 位）</dd>
 </dl></div></header>
 <div class="wrap"><div class="shell"><aside class="toc">
 <div class="toc-title">目次</div>
 <a href="#s1">概要</a>
 <a href="#s2">順位の基準</a>
-<a href="#s3">10〜6 位の 5 製品</a>
-<a href="#s4">帯域と価格</a>
+<a href="#s3">上編 · 10〜6 位</a>
+<a href="#s3b">下編 · 5〜1 位</a>
+<a href="#s4">帯域・VRAM・価格</a>
 <a href="#s5">画面構成</a>
 <a href="#s6">限界</a>
-<a href="#s7">仕様 · 分解</a>
+<a href="#s7">上編 仕様・分解</a>
+<a href="#s7b">下編 仕様・分解</a>
 <a href="#s8">出典</a>
 </aside><main>
 <section id="s1"><h2><span class="num">01</span>概要</h2>
-<p>黒に近い舞台に浮かぶ金色の 3D 分解図、左上の「第 N 名 + 製品名」、下部の大きな中国語字幕、そして数値カード——この 4 分 21 秒の動画は同じ型を繰り返す。冒頭は「一张 RTX 5090，5 个月从 2 万涨到 5 万，可按跑大模型的能力排，它只能排第十」。今回は 10〜6 位を扱い、1〜5 位は次回予告に残す。</p>
+<p>黒に近い舞台に浮かぶ金色の 3D 分解図、左上の「第 N 名 + 製品名」、下部の大きな中国語字幕、間に数値カード。上編は「一张 RTX 5090，5 个月从 2 万涨到 5 万，可按跑大模型的能力排，它只能排第十」で始まり 10〜6 位、下編は「上期排第六的 H100…到了前五名，它连上场的资格都没有」で始まり 5〜1 位を扱う。エンディングの「今年前五」表：1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT。</p>
 <div class="kpis">
-<div class="kpi"><span class="v">4:21</span><span class="k">尺 · 720×1280 24fps</span></div>
-<div class="kpi"><span class="v">10→6</span><span class="k">今回の順位 · 5 製品</span></div>
-<div class="kpi"><span class="v">1.8 TB/s</span><span class="k">RTX 5090 メモリ帯域</span></div>
-<div class="kpi"><span class="v">16,000+</span><span class="k">H100 — Meta Llama 3.1 の学習規模</span></div>
+<div class="kpi"><span class="v">10 製品</span><span class="k">全順位 1〜10 位（2 本）</span></div>
+<div class="kpi"><span class="v">22 TB/s</span><span class="k">Rubin — 5090 の 12 倍</span></div>
+<div class="kpi"><span class="v">288 GB</span><span class="k">Rubin · B300 · MI355X 共通の VRAM</span></div>
+<div class="kpi"><span class="v">16,000+</span><span class="k">H100 — Meta Llama 3.1 学習規模</span></div>
 </div>
-<p class="small">数値は画面カード・エンディングの出典リスト・ffprobe・rea-video の計測による。</p>
-<figure class="cover-shot"><img src="../assets/frames/f01.jpg" alt="冒頭 — RTX 5090 と 5 か月の価格チャート（¥50,000）" width="540" height="960"><figcaption><b>00:04</b> 冒頭 — RTX 5090 と 5 か月の価格チャート（¥50,000）</figcaption></figure>
+<p class="small">数値は 2 本の画面カード・エンディングの出典リスト・ffprobe・rea-video の計測による。</p>
+<figure class="cover-shot"><img src="../assets/frames/f01.jpg" alt="上編の冒頭 — RTX 5090 と 5 か月の価格チャート（¥50,000）" width="540" height="960"><figcaption><b>00:04</b> 上編の冒頭 — RTX 5090 と 5 か月の価格チャート（¥50,000）</figcaption></figure>
+<figure><img src="../assets/svg/ja/ranking.svg" alt="ranking" width="1600" height="1240"><figcaption><b>チャート</b> 概要</figcaption></figure>
 </section>
 <section id="s2"><h2><span class="num">02</span>順位の基準</h2>
-<p>動画は「機関のランキングではなく自分なりの並べ方（我自己的排法 · 不是机构榜单）」と明言する。軸は三つ。01 显存多大 — 700 億パラメータのモデルは量子化後およそ 70 GB、それを載せられるか。02 显存多快 — 1 秒に運べるデータ量が回答生成の速さ（吐字快不快）を決める。03 算力 — 学習と同時接続を支える力。</p>
+<p>動画は「機関のランキングではなく自分なりの並べ方（我自己的排法 · 不是机构榜单）」と明言する。基準は 2 本共通。01 显存多大 — 700 億パラメータのモデルは量子化後およそ 70 GB、それを載せられるか。02 显存多快 — 1 秒に運べるデータ量が回答生成の速さ（吐字快不快）を決める。03 算力 — 学習と同時接続を支える力。</p>
 <ul><li>01 显存多大 — 「700 亿参数 ≈ 70 GB（压缩后）」</li><li>02 显存多快 — 「每秒搬多少数据 → 吐字快不快」</li><li>03 算力 — 「训练模型、同时接很多人」</li></ul>
-<p>市場も「个人能买的卡（個人が買えるカード）」と「机房里的卡（サーバー室のカード）」の二つに分け、同じ軸で比べる。概要欄には「排名看的不是打游戏，是显存、带宽和能不能多卡连起来」とあり、ゲーム性能の順位ではないと断っている。</p>
-<div class="vgrid"><figure><img src="../assets/frames/f03.jpg" alt="基準 — 01 显存多大 / 02 显存多快" width="540" height="960"><figcaption><b>00:34</b> 基準 — 01 显存多大 / 02 显存多快</figcaption></figure><figure><img src="../assets/frames/f04.jpg" alt="三つの基準と二つの市場区分" width="540" height="960"><figcaption><b>00:50</b> 三つの基準と二つの市場区分</figcaption></figure></div>
+<p>市場も「个人能买的卡（個人が買えるカード）」と「机房里的卡（サーバー室のカード）」に分け、同じ軸で比べる。概要欄には「排名看的不是打游戏，是显存、带宽和能不能多卡连起来」とある。下編のエンディングは「排完这十张，我的感受：1 先看显存 装不装得下 / 2 再看速度 搬得快不快 / 3 最后才是算力」と要約する。</p>
+<div class="vgrid"><figure><img src="../assets/frames/f03.jpg" alt="上編の基準 — 01 显存多大 / 02 显存多快" width="540" height="960"><figcaption><b>00:34</b> 上編の基準 — 01 显存多大 / 02 显存多快</figcaption></figure><figure><img src="../assets/frames/f04.jpg" alt="三つの基準と二つの市場区分" width="540" height="960"><figcaption><b>00:50</b> 三つの基準と二つの市場区分</figcaption></figure><figure><img src="../assets/frames/p12.jpg" alt="下編エンディング — 「今年前五」表と次回予告" width="540" height="960"><figcaption><b>03:32</b> 下編エンディング — 「今年前五」表と次回予告</figcaption></figure></div>
 </section>
-<section id="s3"><h2><span class="num">03</span>10〜6 位の 5 製品</h2>
-<p>各製品は同じ型で紹介される。メーカーと一行説明のヘッダー、金色の分解図と 01/02 ラベル、下部字幕、そして数値カード。</p>
-<div class="tablewrap"><table><thead><tr><th>順位</th><th>製品</th><th>メーカー · 一行説明</th><th>画面に出た数値と文言</th></tr></thead><tbody><tr><td>10</td><td>RTX 5090</td><td>NVIDIA · 個人向けグラフィックカード</td><td>显存 32 GB · 每秒 1.8 TB · 国内非官方渠道报价 ¥50,000（5 か月、快科技 2026-12-08）· 还经常买不到</td></tr><tr><td>9</td><td>DGX Spark (GB10)</td><td>NVIDIA · 中のチップは GB10</td><td>内存 128 GB CPU/GPU 共用 · 273 GB/s vs RTX 5090 1.8 TB/s · 适合 试模型 / 不适合 很多人一起用 · 装得下，但吐字慢</td></tr><tr><td>8</td><td>RTX PRO 6000</td><td>NVIDIA · 5090 と同じチップ</td><td>电路板正反两面都贴满了 · 首发价 ≈$8,000 → 2026 年 8 月の公式価格 $16,000（Wccftech 2026-08-12）</td></tr><tr><td>7</td><td>昇腾 910C</td><td>Huawei · サーバー用アクセラレータ</td><td>01 芯片 × 2 — 2 ダイを 1 パッケージに · 买不到英伟达高端卡的公司常用 · 価格は 华为未公开</td></tr><tr><td>6</td><td>H100</td><td>NVIDIA · データセンターカード</td><td>帯域 3.35 TB/s vs RTX 5090 1.8 TB/s · Meta が Llama 3.1 最大モデルを 16,000+ 张 H100 で学習 · 上一代 · 租卡平台上最常见 · 新カード $25k–31k（IntuitionLabs 2026-12-03）</td></tr></tbody></table></div>
+<section id="s3"><h2><span class="num">03</span>上編 · 10〜6 位</h2>
+<p>上編（2026-12-15、4 分 21 秒、720×1280）。各製品は同じ型で紹介される。メーカーと一行説明のヘッダー、金色の分解図と 01/02 ラベル、下部字幕、そして数値カード。</p>
+<div class="tablewrap"><table><thead><tr><th>順位</th><th>製品</th><th>メーカー · 一行説明</th><th>画面に出た数値と文言</th></tr></thead><tbody><tr><td>10</td><td>RTX 5090</td><td>NVIDIA · 個人向けグラフィックカード</td><td>显存 32 GB · 每秒 1.8 TB · 国内非官方渠道报价 ¥50,000（5 か月、快科技 2026-12-08）· 还经常买不到</td></tr><tr><td>9</td><td>DGX Spark (GB10)</td><td>NVIDIA · 中のチップは GB10</td><td>内存 128 GB CPU/GPU 共用 · 273 GB/s vs RTX 5090 1.8 TB/s · 适合 试模型 / 不适合 很多人一起用 · 装得下，但吐字慢</td></tr><tr><td>8</td><td>RTX PRO 6000</td><td>NVIDIA · 5090 と同じチップ</td><td>电路板正反两面都贴满了 · 首发价 ≈$8,000 → 2026 年 8 月の公式価格 $16,000（Wccftech 2026-08-12）</td></tr><tr><td>7</td><td>昇腾 910C</td><td>Huawei · サーバー用アクセラレータ</td><td>01 芯片 × 2 — 2 ダイを 1 パッケージに · 买不到英伟达高端卡的公司常用 · 価格は 华为未公开</td></tr><tr><td>6</td><td>H100</td><td>NVIDIA · データセンターカード</td><td>显存 80 GB · 帯域 3.35 TB/s vs RTX 5090 1.8 TB/s · Meta が Llama 3.1 最大モデルを 16,000+ 张 H100 で学習 · 上一代 · 租卡平台上最常见 · 新カード $25k–31k（IntuitionLabs 2026-12-03）</td></tr></tbody></table></div>
 <p class="small">中国語の引用は画面カードと字幕の原文どおり。価格・数値の出典日付は各カードの表記。</p>
 <div class="vstrip"><figure><img src="../assets/frames/f05.jpg" alt="10 位 RTX 5090 — 分解図と 32 GB / 1.8 TB" width="540" height="960"><figcaption><b>01:00</b> 10 位 RTX 5090 — 分解図と 32 GB / 1.8 TB</figcaption></figure><figure><img src="../assets/frames/f07.jpg" alt="9 位 DGX Spark — 128 GB CPU/GPU 共用" width="540" height="960"><figcaption><b>01:40</b> 9 位 DGX Spark — 128 GB CPU/GPU 共用</figcaption></figure><figure><img src="../assets/frames/f09.jpg" alt="8 位 RTX PRO 6000 — 5090 と同じチップ" width="540" height="960"><figcaption><b>02:20</b> 8 位 RTX PRO 6000 — 5090 と同じチップ</figcaption></figure><figure><img src="../assets/frames/f11.jpg" alt="7 位 昇腾 910C — 芯片 × 2" width="540" height="960"><figcaption><b>02:58</b> 7 位 昇腾 910C — 芯片 × 2</figcaption></figure><figure><img src="../assets/frames/f13.jpg" alt="6 位 H100 — Meta 16,000+ 枚" width="540" height="960"><figcaption><b>03:35</b> 6 位 H100 — Meta 16,000+ 枚</figcaption></figure></div>
 </section>
-<section id="s4"><h2><span class="num">04</span>帯域と価格</h2>
-<p>動画が繰り返す軸は「显存多快」— 1 秒に運べるデータ量。同じカードで DGX Spark 273 GB/s、RTX 5090 1.8 TB/s、H100 3.35 TB/s を並べ、H100 には「上一代 · 租卡平台上最常见」と添える。</p>
-<div class="tablewrap"><table class="plain"><tbody><tr><td>RTX 5090</td><td>国内非公式ルートの見積り ¥50,000 — 5 か月で 2 万元から 5 万元へ（快科技 2026-12-08）</td></tr><tr><td>RTX PRO 6000</td><td>発売時 ≈$8,000 → 2026 年 8 月の公式価格 $16,000（Wccftech 2026-08-12）</td></tr><tr><td>H100</td><td>新カード（第三者見積り）$25k–31k（IntuitionLabs 2026-12-03）</td></tr><tr><td>昇腾 910C</td><td>华为未公开 — 価格は Huawei が未公表（画面カード表記）</td></tr></tbody></table></div>
-<figure><img src="../assets/svg/ja/bandwidth.svg" alt="帯域と価格" width="1600" height="900"><figcaption><b>チャート</b> 帯域と価格</figcaption></figure>
-<p class="small">価格は時点もルートも異なる発信元の引用なので、一枚の比較表ではなく引用リストとして読むのが妥当です。</p>
+<section id="s3b"><h2><span class="num">04</span>下編 · 5〜1 位</h2>
+<p>下編（2026-12-16、3 分 37 秒、1080×1920）。同じ型で 5 位 昇腾 950DT、4 位 H200、3 位 AMD MI355X、2 位 B300、1 位 Rubin を順に扱う。下の製品カードはすべて高品質 SVG に描き直し、表には画面に出た数字だけを載せた。</p>
+<div class="tablewrap"><table><thead><tr><th>順位</th><th>製品</th><th>メーカー · 一行説明</th><th>画面に出た数値と文言</th></tr></thead><tbody><tr><td>5</td><td>昇腾 950DT</td><td>Huawei · 今年第 4 四半期に発売予定</td><td>显存 144 GB（H100 80 GB）· 每秒能搬 4 TB（H100 3.35 TB）· 算力 不如 H100 · 高帯域メモリ（HBM）は Huawei 自社製造 · 超ノード 1024 张 950DT 连在一起</td></tr><tr><td>4</td><td>H200</td><td>NVIDIA · H100 と同じチップ</td><td>显存 141 GB（H100 80 GB の約 1.8 倍）· 美国批了出口 → 字節 ≈1 万张 · 騰訊 ≈1 万张（Tom&#x27;s Hardware 2026-08-21）· 第三者見積り $30k–40k（IntuitionLabs 2026-12-03）</td></tr><tr><td>3</td><td>AMD MI355X</td><td>AMD · 売りは一言「大きい」</td><td>显存 288 GB = H200 の 2 倍 · チップは 1 枚物ではない · AMD 公式 非公開 · Oracle クラウドで 1 枚 1 時間 ≈$8.6 · ハードは弱点でない / ソフトが弱点</td></tr><tr><td>2</td><td>B300</td><td>NVIDIA · 今年最も使われた</td><td>大型ダイ 2 個を高速直結して 1 チップに · 显存 288 GB · 每秒 8 TB · 演算 1.5 倍（NVIDIA 公表値）· ≈$53,800（≈¥37 万）— いまの 5090 約 7 枚分</td></tr><tr><td>1</td><td>Rubin (Vera Rubin)</td><td>NVIDIA · 正式名 Vera Rubin</td><td>01 显存 288 GB · HBM4 · 02 每秒 22 TB（5090 の 12 倍）· 2026 年：1 月投产 → 8 月大批出货 → 10 月底 Oracle クラウド開始（Thunder Compute 2026-12）· 非販売 · 大口顧客と契約のみ · 価格非公開</td></tr></tbody></table></div>
+<p class="small">下編エンディングの「今年前五」表（1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT）と一致。950DT 超ノードカードは 1024 枚と表示し、倍率数字はカウントアニメーションのため引用していない。950DT に価格カードはない。</p>
+<div class="vcardgrid"><figure><img src="../assets/svg/ja/card_rank5.svg" alt="5 位 昇腾 950DT — 144 GB · 4 TB/s · HBM 自社製造" width="760" height="1040"><figcaption>5 位 昇腾 950DT — 144 GB · 4 TB/s · HBM 自社製造</figcaption></figure><figure><img src="../assets/svg/ja/card_rank4.svg" alt="4 位 H200 — 141 GB · 字節・騰訊 各 ≈1 万张 · $30k–40k" width="760" height="1040"><figcaption>4 位 H200 — 141 GB · 字節・騰訊 各 ≈1 万张 · $30k–40k</figcaption></figure><figure><img src="../assets/svg/ja/card_rank3.svg" alt="3 位 AMD MI355X — 288 GB · クラウド $8.6/h · 弱点はソフト" width="760" height="1040"><figcaption>3 位 AMD MI355X — 288 GB · クラウド $8.6/h · 弱点はソフト</figcaption></figure><figure><img src="../assets/svg/ja/card_rank2.svg" alt="2 位 B300 — 288 GB · 8 TB/s · ≈$53,800" width="760" height="1040"><figcaption>2 位 B300 — 288 GB · 8 TB/s · ≈$53,800</figcaption></figure><figure><img src="../assets/svg/ja/card_rank1.svg" alt="1 位 Rubin — 288 GB HBM4 · 22 TB/s（5090 の 12 倍）· 非販売" width="760" height="1040"><figcaption>1 位 Rubin — 288 GB HBM4 · 22 TB/s（5090 の 12 倍）· 非販売</figcaption></figure></div>
 </section>
-<section id="s5"><h2><span class="num">05</span>画面構成</h2>
-<p>ほぼ黒の舞台に金色・銅色の金属質な 3D 分解図が浮かび、部品はガラス板のように上下に分かれる。主要部品には 01/02 のラベルと引き出し線。左上に順位・製品名・一行説明、下部中央に大きな中国語字幕、間に数値カードが入る。</p>
-<ul><li>冒頭 — RTX 5090 のレンダー＋「国内非官方渠道报价 · 5 个月 ¥50,000」上昇カーブのカード</li><li>基準 — 3 枚の項目カード（显存多大·显存多快·算力）と個人/サーバー室の二区分</li><li>製品パート — 金色の分解図＋01/02 ラベルと引き出し線＋左上「第 N 名」</li><li>数値カード — 273 GB vs 1.8 TB のバー比較、$8,000→$16,000、3.35 TB vs 1.8 TB、16,000+ 枚、$25k–31k</li><li>エンディング — 前五名 5→1 のクエスチョンマーク予告、続いて 显卡 TOP 10 · 上集 と 资料出处 リスト</li></ul>
-<p>rea-video は 12 ショット（平均 21.8 秒）に分け、多くは固定カメラ＋ディゾルブ転換。動きは分解アニメーション・金属のハイライト・カードの登場による。制作者はエンディングに「画面里的显卡是 AI 生成的示意图，不是实拍」と明記している。</p>
-<div class="vstrip"><figure><img src="../assets/frames/f08.jpg" alt="9 位 DGX Spark — 273 GB vs 1.8 TB カード" width="540" height="960"><figcaption><b>02:00</b> 9 位 DGX Spark — 273 GB vs 1.8 TB カード</figcaption></figure><figure><img src="../assets/frames/f10.jpg" alt="8 位 RTX PRO 6000 — $8,000 → $16,000 カード" width="540" height="960"><figcaption><b>02:40</b> 8 位 RTX PRO 6000 — $8,000 → $16,000 カード</figcaption></figure><figure><img src="../assets/frames/f14.jpg" alt="前五名の予告 — 5→1 のクエスチョンマーク" width="540" height="960"><figcaption><b>03:58</b> 前五名の予告 — 5→1 のクエスチョンマーク</figcaption></figure><figure><img src="../assets/frames/f15.jpg" alt="エンディング — 出典リストと AI 模式図の注記" width="540" height="960"><figcaption><b>04:16</b> エンディング — 出典リストと AI 模式図の注記</figcaption></figure></div>
+<section id="s4"><h2><span class="num">05</span>帯域・VRAM・価格</h2>
+<p>2 本が繰り返す軸は「显存多快（1 秒のデータ移動量）」と「显存多大（容量）」。上編は DGX Spark 273 GB/s・RTX 5090 1.8 TB/s・H100 3.35 TB/s を、下編は 昇腾 950DT 4 TB/s・B300 8 TB/s・Rubin 22 TB/s（5090 の 12 倍）を並べる。容量は 950DT 144 GB、H200 141 GB、MI355X・B300・Rubin 288 GB。700 億パラメータモデル（圧縮後 ≈70 GB）を基準線にしている。</p>
+<div class="tablewrap"><table class="plain"><tbody><tr><td>RTX 5090</td><td>国内非公式ルートの見積り ¥50,000 — 5 か月で 2 万元から 5 万元へ（快科技 2026-12-08）</td></tr><tr><td>RTX PRO 6000</td><td>発売時 ≈$8,000 → 2026 年 8 月の公式価格 $16,000（Wccftech 2026-08-12）</td></tr><tr><td>H100</td><td>新カード（第三者見積り）$25k–31k（IntuitionLabs 2026-12-03）</td></tr><tr><td>昇腾 950DT</td><td>価格カードなし · 今年第 4 四半期に発売予定</td></tr><tr><td>H200</td><td>第三者見積り $30k–40k（IntuitionLabs 2026-12-03）· 米輸出許可後、字節・騰訊が各 ≈1 万枚</td></tr><tr><td>AMD MI355X</td><td>AMD 公式 非公開 · Oracle クラウド 1 枚 1 時間 ≈$8.6（IntuitionLabs 2026-12-03）</td></tr><tr><td>B300</td><td>≈$53,800（≈¥37 万、IntuitionLabs 2026-12-03・5090 は約 ¥7.9 万）— いまの 5090 約 7 枚分</td></tr><tr><td>Rubin</td><td>零售 不卖 · 大口顧客と契約のみ · 価格 没有公开（Thunder Compute 2026-12）</td></tr></tbody></table></div>
+<figure><img src="../assets/svg/ja/speed.svg" alt="帯域・VRAM・価格" width="1600" height="900"><figcaption><b>チャート</b> 帯域・VRAM・価格</figcaption></figure>
+<figure><img src="../assets/svg/ja/memory.svg" alt="帯域・VRAM・価格" width="1600" height="900"><figcaption><b>チャート</b> 帯域・VRAM・価格</figcaption></figure>
+<p class="small">数値は各カードの表記どおり。H200・MI355X・昇腾 910C・RTX PRO 6000 には VRAM 帯域のカードが無いためグラフでは空欄。価格は時点もルートも異なる引用なので、一枚の比較表ではなく引用リストとして読むのが妥当です。</p>
 </section>
-<section id="s6"><h2><span class="num">06</span>限界</h2>
-<p>機関のベンチマークではなく、個人チャンネル独自の順位です。動画自身がそう明記し、グラフィックも AI 生成の模式図だと書いています。</p>
-<ul><li>独自の順位 — エンディングに「排名是我自己的排法，不是机构榜单」</li><li>AI の模式図 — 「画面里的显卡是 AI 生成的示意图，不是实拍」</li><li>価格の条件が混在 — 国内非公式ルート、公式価格、第三者見積りが並び、カードごとに日付も違う</li><li>公開資料に依拠 — 昇腾 910C は「按公开资料」で語られ、価格は 华为未公开</li><li>シリーズ上編 — 1〜5 位は「下集揭晓前五」の予告のみ</li><li>自動分析の限界 — rea-video の制作手法比は画素統計ベース（VLM 未使用、confidence 0.76）で、制作者の言う「AI 模式図」とは分類の枠組みが異なる</li></ul>
+<section id="s5"><h2><span class="num">06</span>画面構成</h2>
+<p>ほぼ黒の舞台に金色・銅色の金属質な 3D 分解図が浮かび、部品は上下に分かれる。主要部品には 01/02 のラベルと引き出し線。左上に順位・製品名・一行説明、下部中央に大きな中国語字幕、間に数値カードが入る。</p>
+<ul><li>冒頭 — RTX 5090 レンダー＋「国内非官方渠道报价 · 5 个月 ¥50,000」カード / 下編は H100 の振り返りカード（16,000+ 枚）で開始</li><li>基準 — 3 枚の項目カード（显存多大·显存多快·算力）と個人/サーバー室の二区分</li><li>製品パート — 金色の分解図＋01/02 ラベルと引き出し線＋左上「第 N 名」</li><li>数値カード — 950DT vs H100 比較表・1024 枚超ノードのドット・H200 VRAM バー・字節/騰訊カード・MI355X「ハード/ソフト」カード・B300「演算 1.5 倍」バー・Rubin タイムラインと購入カード</li><li>エンディング — 下編「今年前五」表と「明年的第一名，还会是英伟达吗？」の問い、続いて 资料出处 リスト</li></ul>
+<p>rea-video は上編を 12 ショット（平均 21.8 秒）、下編を 13 ショット（平均 16.6 秒）に分け、多くは固定カメラ＋ディゾルブ。下編は 1080×1920 になる。両方のエンディングに「画面里的显卡是 AI 生成的示意图，不是实拍」と記されている。</p>
+<div class="vstrip"><figure><img src="../assets/frames/f08.jpg" alt="上編 9 位 DGX Spark — 273 GB vs 1.8 TB カード" width="540" height="960"><figcaption><b>02:00</b> 上編 9 位 DGX Spark — 273 GB vs 1.8 TB カード</figcaption></figure><figure><img src="../assets/frames/f10.jpg" alt="上編 8 位 RTX PRO 6000 — $8,000 → $16,000 カード" width="540" height="960"><figcaption><b>02:40</b> 上編 8 位 RTX PRO 6000 — $8,000 → $16,000 カード</figcaption></figure><figure><img src="../assets/frames/f14.jpg" alt="上編 前五名の予告 — 5→1 クエスチョンマーク" width="540" height="960"><figcaption><b>03:58</b> 上編 前五名の予告 — 5→1 クエスチョンマーク</figcaption></figure><figure><img src="../assets/frames/f15.jpg" alt="上編エンディング — 出典リストと AI 模式図の注記" width="540" height="960"><figcaption><b>04:16</b> 上編エンディング — 出典リストと AI 模式図の注記</figcaption></figure></div>
+<div class="vstrip"><figure><img src="../assets/frames/p01.jpg" alt="下編 5 位 昇腾 950DT — 金色の分解図" width="540" height="960"><figcaption><b>00:28</b> 下編 5 位 昇腾 950DT — 金色の分解図</figcaption></figure><figure><img src="../assets/frames/p04.jpg" alt="下編 4 位 H200 — $30k–40k カード" width="540" height="960"><figcaption><b>01:24</b> 下編 4 位 H200 — $30k–40k カード</figcaption></figure><figure><img src="../assets/frames/p07.jpg" alt="下編 2 位 B300 — 显存 288 GB · 每秒 8 TB" width="540" height="960"><figcaption><b>02:22</b> 下編 2 位 B300 — 显存 288 GB · 每秒 8 TB</figcaption></figure><figure><img src="../assets/frames/p09.jpg" alt="下編 1 位 Rubin — 每秒 22 TB（5090 の 12 倍）" width="540" height="960"><figcaption><b>02:54</b> 下編 1 位 Rubin — 每秒 22 TB（5090 の 12 倍）</figcaption></figure><figure><img src="../assets/frames/p12.jpg" alt="下編エンディング — 显卡 TOP 10 · 下集（5〜1 位）" width="540" height="960"><figcaption><b>03:32</b> 下編エンディング — 显卡 TOP 10 · 下集（5〜1 位）</figcaption></figure></div>
 </section>
-<section id="s7"><h2><span class="num">07</span>仕様 · 分解</h2>
+<section id="s6"><h2><span class="num">07</span>限界</h2>
+<p>機関のベンチマークではなく、個人チャンネル独自の順位です。2 本とも動画自身がそう明記し、グラフィックも AI 生成の模式図だと書いています。</p>
+<ul><li>独自の順位 — エンディングに「排名是我自己的排法，不是机构榜单」</li><li>AI の模式図 — 「画面里的显卡是 AI 生成的示意图，不是实拍」</li><li>価格の条件が混在 — 国内非公式ルート、公式価格、第三者見積り、クラウド時間課金が並び、日付もさまざま</li><li>公開資料に依拠 — 昇腾 950DT は「按华为公布的数字」で今年第 4 四半期発売、昇腾 910C は 华为未公开</li><li>下編の条件付き数値 — B300 演算 1.5 倍は「按英伟达公布的数字」、Rubin 22 TB/s は「英伟达初步数据」、Rubin のタイムライン（1 月投产→8 月出荷→10 月クラウド）は Thunder Compute 引用</li><li>主観・未確認 — MI355X「短板在软件」は「我自己的看法」、H200「美国批了出口 · 字节·腾讯 ≈1万张」は Tom&#x27;s Hardware 引用</li><li>自動分析の限界 — rea-video の制作手法比は画素統計ベース（VLM 未使用、上編 0.761 / 下編 0.724）で、制作者の言う「AI 模式図」とは分類の枠組みが異なる</li></ul>
+</section>
+<section id="s7"><h2><span class="num">08</span>上編 仕様 · 分解</h2>
 <div class="tablewrap"><table class="plain"><tbody><tr><td>長さ</td><td>261.4 秒（4:21）</td></tr><tr><td>解像度 · fps</td><td>720×1280（9:16）· 24fps</td></tr><tr><td>コーデック · ビットレート</td><td>H.264 約 210 kbps + AAC 約 59 kbps ステレオ 48 kHz</td></tr><tr><td>ファイルサイズ</td><td>8.9 MB（8,909,582 バイト）</td></tr><tr><td>公開</td><td>2026-12-15 09:41 · WeChat 動画 · 治愈退休君</td></tr><tr><td>字幕</td><td>画面に焼き込まれた中国語字幕（独立トラックなし）</td></tr><tr><td>元リンク</td><td>weixin.qq.com/sph/A7OK0neKUF</td></tr><tr><td>リゾルバ表記</td><td>「1080p」（共有リンク解析のラベル）— 実ファイルは 720×1280</td></tr></tbody></table></div>
 <p>rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：12 ショット（平均 21.8 秒）、混合制作 — コード/テンプレート 97%（11 ショット、252.4 秒）＋3D レンダー 3%（1 ショット、9.0 秒）、confidence 0.761。音声 57%（女性寄り約 267 Hz）、音楽あり約 132.5 BPM、未確認の効果音候補 34 件。</p>
-<figure><img src="../assets/svg/ja/mix.svg" alt="仕様 · 分解" width="1600" height="900"><figcaption><b>チャート</b> 仕様 · 分解</figcaption></figure>
+<figure><img src="../assets/svg/ja/mix.svg" alt="上編 仕様 · 分解" width="1600" height="900"><figcaption><b>チャート</b> 上編 仕様 · 分解</figcaption></figure>
 <div class="tablewrap"><table><thead><tr><th>#</th><th>区間</th><th>長さ</th><th>推定（confidence）</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:09</td><td>9.0s</td><td>3D レンダー 57%（低）</td></tr><tr><td>02</td><td>00:09–01:24</td><td>75.2s</td><td>コード 82%</td></tr><tr><td>03</td><td>01:24–01:28</td><td>4.0s</td><td>コード 80%</td></tr><tr><td>04</td><td>01:28–02:10</td><td>42.0s</td><td>コード 73%</td></tr><tr><td>05</td><td>02:10–02:46</td><td>36.0s</td><td>コード 89%</td></tr><tr><td>06</td><td>02:46–02:55</td><td>9.3s</td><td>コード 50%（低）</td></tr><tr><td>07</td><td>02:55–03:14</td><td>18.8s</td><td>コード 76%</td></tr><tr><td>08</td><td>03:14–03:22</td><td>8.3s</td><td>コード 66%</td></tr><tr><td>09</td><td>03:22–03:52</td><td>29.7s</td><td>コード 68%</td></tr><tr><td>10</td><td>03:52–04:08</td><td>16.0s</td><td>コード 79%</td></tr><tr><td>11</td><td>04:08–04:15</td><td>6.9s</td><td>コード 85%</td></tr><tr><td>12</td><td>04:15–04:21</td><td>6.2s</td><td>コード 63%</td></tr></tbody></table></div>
 </section>
-<section id="s8"><h2><span class="num">08</span>出典</h2>
-<p>動画と画面の権利はチャンネル 治愈退休君 に帰属します。本ページは数値と画面を引用した解剖ノートで、元 mp4 はホストしません。権利者の要請があれば削除します。</p>
-<h3>エンディングに記された 资料出处</h3>
-<ul><li>英伟达官网 (RTX 5090、DGX Spark)</li><li>快科技 2026-12-07、12-08（新浪科技転載）</li><li>Hardware Busters 2026-10-02</li><li>Wccftech 2026-08-12</li><li>新浪财经 2026-04-09 · 华为云 · Tom&#x27;s Hardware</li><li>Meta 官方博客 · IntuitionLabs 2026-12-03</li><li>Tom&#x27;s Hardware 2026-08-21 · Thunder Compute 2026-12</li></ul>
-<p>分析：WeChat 動画の共有リンク解析（公開 API）· ffprobe · rea-video decompose · 画面カードとエンディングの出典リスト。</p>
-<p><a href="https://weixin.qq.com/sph/A7OK0neKUF" target="_blank" rel="noopener">元動画（WeChat 動画）</a></p>
+<section id="s7b"><h2><span class="num">09</span>下編 仕様 · 分解</h2>
+<div class="tablewrap"><table class="plain"><tbody><tr><td>長さ</td><td>216.4 秒（3:37）</td></tr><tr><td>解像度 · fps</td><td>1080×1920（9:16）· 24fps</td></tr><tr><td>コーデック · ビットレート</td><td>H.264 + AAC ステレオ 48 kHz · 全体 約 350 kbps</td></tr><tr><td>ファイルサイズ</td><td>9.5 MB（9,476,473 バイト）</td></tr><tr><td>公開</td><td>2026-12-16 09:20 · WeChat 動画 · 治愈退休君</td></tr><tr><td>字幕</td><td>画面に焼き込まれた中国語字幕（独立トラックなし）</td></tr><tr><td>元リンク</td><td>weixin.qq.com/sph/AzyfG8JwNG</td></tr><tr><td>リゾルバ表記</td><td>「1080p」— 実ファイル 1080×1920</td></tr></tbody></table></div>
+<p>rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：13 ショット（平均 16.6 秒）、混合制作 — コード/テンプレート 82%（10 ショット、177.5 秒）＋3D レンダー 15%（2 ショット、32.3 秒）＋静止画ズーム 3%（1 ショット、6.6 秒）、confidence 0.724。音声 55%（女性寄り約 271 Hz）、音楽あり約 132.5 BPM、未確認の効果音候補 41 件。</p>
+<figure><img src="../assets/svg/ja/mix2.svg" alt="下編 仕様 · 分解" width="1600" height="900"><figcaption><b>チャート</b> 下編 仕様 · 分解</figcaption></figure>
+<div class="tablewrap"><table><thead><tr><th>#</th><th>区間</th><th>長さ</th><th>推定</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:07</td><td>6.6s</td><td>静止画 + ズーム</td></tr><tr><td>02</td><td>00:07–00:09</td><td>2.6s</td><td>コード</td></tr><tr><td>03</td><td>00:09–00:46</td><td>36.5s</td><td>コード</td></tr><tr><td>04</td><td>00:46–00:46</td><td>0.6s</td><td>コード</td></tr><tr><td>05</td><td>00:46–00:55</td><td>8.6s</td><td>コード</td></tr><tr><td>06</td><td>00:55–01:30</td><td>35.3s</td><td>コード</td></tr><tr><td>07</td><td>01:30–02:07</td><td>37.0s</td><td>コード</td></tr><tr><td>08</td><td>02:07–02:40</td><td>32.2s</td><td>コード</td></tr><tr><td>09</td><td>02:40–02:42</td><td>2.0s</td><td>3D レンダー</td></tr><tr><td>10</td><td>02:42–03:12</td><td>30.3s</td><td>3D レンダー</td></tr><tr><td>11</td><td>03:12–03:21</td><td>9.2s</td><td>コード</td></tr><tr><td>12</td><td>03:21–03:30</td><td>8.5s</td><td>コード</td></tr><tr><td>13</td><td>03:30–03:36</td><td>6.8s</td><td>コード</td></tr></tbody></table></div>
+</section>
+<section id="s8"><h2><span class="num">10</span>出典</h2>
+<p>2 本の動画と画面の権利はチャンネル 治愈退休君 に帰属します。本ページは数値と画面を引用した解剖ノートで、元 mp4 はホストしません。権利者の要請があれば削除します。</p>
+<h3>2 本のエンディングに記された 资料出处</h3>
+<ul><li>英伟达官网 / 公式仕様（RTX 5090、DGX Spark、H100、H200、B300、Rubin）</li><li>AMD 官方（MI355X）· Meta 官方博客</li><li>快科技 2026-12-07、12-08（新浪科技転載）</li><li>腾讯新闻 2026-05-22 · 新浪财经 2026-04-09</li><li>Hardware Busters 2026-10-02 · Wccftech 2026-08-12</li><li>Tom&#x27;s Hardware 2026-08-21（H200 進中国）· Tom&#x27;s Hardware（B300 仕様）</li><li>IntuitionLabs 2026-12-03（価格、レンタル料）</li><li>Thunder Compute 2026-12（Rubin、昇騰のパラメータ）</li></ul>
+<p>分析：WeChat 動画の共有リンク解析（公開 API）· ffprobe · rea-video decompose · 画面カードとエンディングの出典リスト。SVG グラフと製品カードは画面の数値をベクターで描き直したもの。</p>
+<p><a href="https://weixin.qq.com/sph/A7OK0neKUF" target="_blank" rel="noopener">上編 — 显卡 TOP 10 · 上集（10〜6 位）</a></p>
+<p><a href="https://weixin.qq.com/sph/AzyfG8JwNG" target="_blank" rel="noopener">下編 — 显卡 TOP 10 · 下集（5〜1 位）</a></p>
 </section>
 <p class="small" style="padding-bottom:40px">元動画と画面の権利はチャンネル 治愈退休君 にあります。引用目的の解剖ノートで、元 mp4 は配布しません。</p>
 </main></div></div>
 <footer><div class="wrap">
-<div>元動画：治愈退休君 · WeChat 動画, 2026-12-15<br>영상 해부 · 정리 dogebi</div><div>分析：ffmpeg · rea-video<br>2026.12.16</div>
+<div>元動画：治愈退休君 · WeChat 動画, 2026-12-15 / 12-16<br>영상 해부 · 정리 dogebi</div><div>分析：ffmpeg · rea-video<br>2026.12.16</div>
 </div></footer>
 <script>window.LANG="ja";</script>
 <script src="../theme.js" defer></script>
