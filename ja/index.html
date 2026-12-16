@@ -18,6 +18,7 @@
 <p class="kicker">動画解剖ノート · WeChat 動画</p>
 <h1>ゲームではなく、<br>大規模モデルで並べた<br><em>GPU TOP 10 · 1〜10 位</em></h1>
 <p class="lede">中国語チャンネル「治愈退休君」の 2 本、合計 7 分 58 秒。大規模モデルを動かす力（VRAM・帯域・演算）で GPU を 10 位から 1 位まで 1 製品ずつ分解する。上編（10〜6 位）は RTX 5090 から H100 まで、下編（5〜1 位）は 昇腾 950DT → H200 → AMD MI355X → B300 → Rubin。最終順位：1 Rubin、2 B300、3 MI355X、4 H200、5 昇腾 950DT ／ 6 H100、7 昇腾 910C、8 RTX PRO 6000、9 DGX Spark、10 RTX 5090。</p>
+<p class="hero-cta"><a class="fx-cta" href="#scmp" data-cta>1〜10 位の比較を見る <span aria-hidden="true">↓</span></a></p>
 </div><dl class="hero-meta">
 <dt>元動画</dt><dd>治愈退休君<br>微信视频号 · 2026-12-15 / 12-16</dd>
 <dt>公開</dt><dd>4:21 + 3:37<br>720×1280 · 1080×1920</dd>
@@ -76,6 +77,12 @@
 <section id="s4"><h2><span class="num">06</span>帯域・VRAM・価格</h2>
 <p>2 本が繰り返す軸は「显存多快（1 秒のデータ移動量）」と「显存多大（容量）」。上編は DGX Spark 273 GB/s・RTX 5090 1.8 TB/s・H100 3.35 TB/s を、下編は 昇腾 950DT 4 TB/s・B300 8 TB/s・Rubin 22 TB/s（5090 の 12 倍）を並べる。容量は 950DT 144 GB、H200 141 GB、MI355X・B300・Rubin 288 GB。700 億パラメータモデル（圧縮後 ≈70 GB）を基準線にしている。</p>
 <div class="tablewrap"><table class="plain"><tbody><tr><td>RTX 5090</td><td>国内非公式ルートの見積り ¥50,000 — 5 か月で 2 万元から 5 万元へ（快科技 2026-12-08）</td></tr><tr><td>RTX PRO 6000</td><td>発売時 ≈$8,000 → 2026 年 8 月の公式価格 $16,000（Wccftech 2026-08-12）</td></tr><tr><td>H100</td><td>新カード（第三者見積り）$25k–31k（IntuitionLabs 2026-12-03）</td></tr><tr><td>昇腾 950DT</td><td>価格カードなし · 今年第 4 四半期に発売予定</td></tr><tr><td>H200</td><td>第三者見積り $30k–40k（IntuitionLabs 2026-12-03）· 米輸出許可後、字節・騰訊が各 ≈1 万枚</td></tr><tr><td>AMD MI355X</td><td>AMD 公式 非公開 · Oracle クラウド 1 枚 1 時間 ≈$8.6（IntuitionLabs 2026-12-03）</td></tr><tr><td>B300</td><td>≈$53,800（≈¥37 万、IntuitionLabs 2026-12-03・5090 は約 ¥7.9 万）— いまの 5090 約 7 枚分</td></tr><tr><td>Rubin</td><td>零售 不卖 · 大口顧客と契約のみ · 価格 没有公开（Thunder Compute 2026-12）</td></tr></tbody></table></div>
+<div class="fx-prices">
+<article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">RTX 5090</span><strong class="fx-amount">¥50,000</strong><span class="fx-pnote">5 か月で 2 万→5 万 · 国内非公式ルート</span></div></article>
+<article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">RTX PRO 6000</span><strong class="fx-amount">$16,000</strong><span class="fx-pnote">2026 年 8 月の公式価格 · 発売時 $8,000</span></div></article>
+<article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">H200</span><strong class="fx-amount">$30k–40k</strong><span class="fx-pnote">第三者見積り · 米輸出許可後 字節・騰訊</span></div></article>
+<article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">B300</span><strong class="fx-amount">$53,800</strong><span class="fx-pnote">≈¥37 万 · いまの 5090 約 7 枚分</span></div></article>
+</div>
 <figure><img src="../assets/svg/ja/speed.svg" alt="帯域・VRAM・価格" width="1600" height="900"><figcaption><b>チャート</b> 帯域・VRAM・価格</figcaption></figure>
 <figure><img src="../assets/svg/ja/memory.svg" alt="帯域・VRAM・価格" width="1600" height="900"><figcaption><b>チャート</b> 帯域・VRAM・価格</figcaption></figure>
 <p class="small">数値は各カードの表記どおり。H200・MI355X・昇腾 910C・RTX PRO 6000 には VRAM 帯域のカードが無いためグラフでは空欄。価格は時点もルートも異なる引用なので、一枚の比較表ではなく引用リストとして読むのが妥当です。</p>
@@ -118,6 +125,7 @@
 </div></footer>
 <script>window.LANG="ja";</script>
 <script src="../theme.js" defer></script>
+<script src="../fx.js" defer></script>
 <script>
 document.documentElement.style.scrollBehavior="auto";
 const links=[...document.querySelectorAll("aside.toc a")];

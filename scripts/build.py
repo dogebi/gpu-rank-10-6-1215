@@ -15,6 +15,7 @@ T = {
  "title": "GPU 랭킹 TOP 10 · 완전판 — 대형 모델 기준 1~10위 (视频号 해부)",
  "desc": "治愈退休君 微信视频号 2부작 해부: 대형 모델(显存·带宽·算力) 기준 GPU 1~10위 — 1편 10~6위(2026-12-15) + 2편 5~1위(2026-12-16), 수치·가격·고품질 SVG 차트.",
  "kicker": "영상 해부 노트 · 微信视频号",
+ "cta": "1→10위 비교 보기",
  "h1a": "게임이 아니라",
  "h1b": "대형 모델로 줄 세운",
  "h1e": "显卡 TOP 10 · 1–10위",
@@ -112,6 +113,12 @@ T = {
      ["AMD MI355X", "AMD 官方 不公开 · 甲骨文云 한 장 시간당 ≈$8.6 (IntuitionLabs 2026-12-03)"],
      ["B300", "한 장 ≈$53,800 (≈¥37万, IntuitionLabs 2026-12-03 · 5090 약 ¥7.9万) — 지금 5090 약 7장 값"],
      ["Rubin", "零售 不卖 · 只跟大客户 签合同 · 价格 没有公开 (Thunder Compute 2026-12)"],
+   ],
+   "pcards": [
+     ["RTX 5090", "¥50,000", "5개월 2만→5만 위안 · 国内非官方报价"],
+     ["RTX PRO 6000", "$16,000", "2026-08 공식가 · 발매가 $8,000"],
+     ["H200", "$30k–40k", "3자 견적 · 美 수출 허가 후 字节·腾讯"],
+     ["B300", "$53,800", "≈¥37万 · 지금 5090 약 7장 값"],
    ],
    "note": "수치는 각 영상 카드에 적힌 값입니다. H200·MI355X·昇腾 910C·RTX PRO 6000은 显存速度(대역폭) 카드가 제시되지 않아 차트에서 비웠습니다. 가격은 서로 다른 출처·시점의 인용이므로 단순 비교표로 읽지 않는 편이 좋습니다."},
  "s5": {"h": "화면 구성",
@@ -224,6 +231,7 @@ T = {
  "title": "GPU ranking TOP 10, complete — 1st to 10th by running large models (WeChat Channels teardown)",
  "desc": "Teardown of 治愈退休君's two-part WeChat Channels series: GPUs ranked 1st to 10th for running large models — part 1 (10th–6th, 2026-12-15) and part 2 (5th–1st, 2026-12-16), with figures, prices and high-quality SVG graphics.",
  "kicker": "VIDEO TEARDOWN · WECHAT CHANNELS",
+ "cta": "View the 1–10 comparison",
  "h1a": "Not gaming —",
  "h1b": "ranked for large models",
  "h1e": "GPU TOP 10 · 1st–10th",
@@ -321,6 +329,12 @@ T = {
      ["AMD MI355X", "AMD list price not public · Oracle Cloud ≈$8.6 per card-hour (IntuitionLabs 2026-12-03)"],
      ["B300", "≈$53,800 (≈¥370k, IntuitionLabs 2026-12-03 · 5090 around ¥79k) — about seven current 5090s"],
      ["Rubin", "零售 不卖 · contract only with big customers · no public price (Thunder Compute 2026-12)"],
+   ],
+   "pcards": [
+     ["RTX 5090", "¥50,000", "Five months ¥20k→¥50k · domestic unofficial quote"],
+     ["RTX PRO 6000", "$16,000", "Official listing Aug 2026 · launched at $8,000"],
+     ["H200", "$30k–40k", "Third-party quote · after US export approval"],
+     ["B300", "$53,800", "≈¥370k · about seven current 5090s"],
    ],
    "note": "Figures are quoted from the on-screen cards. No bandwidth card was shown for the H200, MI355X, Ascend 910C or RTX PRO 6000, so those rows are blank in the chart. Prices come from different sources and dates; treat them as quotes, not one comparison table."},
  "s5": {"h": "Screen layout",
@@ -433,6 +447,7 @@ T = {
  "title": "显卡 TOP 10 · 完整版 — 按跑大模型能力排的第 1～10 名（视频号拆解）",
  "desc": "治愈退休君 微信视频号两集拆解：按跑大模型能力（显存·带宽·算力）排的 GPU 第 1～10 名 — 上集 10～6 名（2026-12-15）+ 下集 5～1 名（2026-12-16），含画面数字、价格与高质量 SVG 图表。",
  "kicker": "视频拆解 · 微信视频号",
+ "cta": "查看 1～10 名对比",
  "h1a": "不看游戏，",
  "h1b": "按跑大模型的能力排",
  "h1e": "显卡 TOP 10 · 1～10 名",
@@ -530,6 +545,12 @@ T = {
      ["AMD MI355X", "AMD 官方 不公开 · 甲骨文云一张卡一小时 ≈$8.6（IntuitionLabs 2026-12-03）"],
      ["B300", "一张 ≈$53,800（≈¥37 万，IntuitionLabs 2026-12-03 · 5090 约 ¥7.9 万）— 差不多买七张现在的 5090"],
      ["Rubin", "零售 不卖 · 只跟大客户签合同 · 价格 没有公开（Thunder Compute 2026-12）"],
+   ],
+   "pcards": [
+     ["RTX 5090", "¥50,000", "5 个月 2 万→5 万 · 国内非官方渠道报价"],
+     ["RTX PRO 6000", "$16,000", "2026 年 8 月官方挂牌 · 首发价 $8,000"],
+     ["H200", "$30k–40k", "第三方报价 · 美国批出口后 字节·腾讯"],
+     ["B300", "$53,800", "≈¥37 万 · 差不多买七张现在的 5090"],
    ],
    "note": "数字均为画面卡片原文。H200、MI355X、昇腾 910C、RTX PRO 6000 没有单独的显存速度卡片，所以图表留空。价格来自不同时间、不同渠道，读作视频引用的报价而不是同一张对比表。"},
  "s5": {"h": "画面构成",
@@ -642,6 +663,7 @@ T = {
  "title": "GPU ランキング TOP 10 · 完全版 — 大規模モデル基準で 1〜10 位（WeChat 動画の解剖）",
  "desc": "治愈退休君の WeChat 動画 2 本の解剖：大規模モデル（VRAM・帯域・演算）で並べた GPU 1〜10 位 — 上編 10〜6 位（2026-12-15）＋下編 5〜1 位（2026-12-16）、画面の数値・価格・高品質 SVG グラフィック。",
  "kicker": "動画解剖ノート · WeChat 動画",
+ "cta": "1〜10 位の比較を見る",
  "h1a": "ゲームではなく、",
  "h1b": "大規模モデルで並べた",
  "h1e": "GPU TOP 10 · 1〜10 位",
@@ -739,6 +761,12 @@ T = {
      ["AMD MI355X", "AMD 公式 非公開 · Oracle クラウド 1 枚 1 時間 ≈$8.6（IntuitionLabs 2026-12-03）"],
      ["B300", "≈$53,800（≈¥37 万、IntuitionLabs 2026-12-03・5090 は約 ¥7.9 万）— いまの 5090 約 7 枚分"],
      ["Rubin", "零售 不卖 · 大口顧客と契約のみ · 価格 没有公开（Thunder Compute 2026-12）"],
+   ],
+   "pcards": [
+     ["RTX 5090", "¥50,000", "5 か月で 2 万→5 万 · 国内非公式ルート"],
+     ["RTX PRO 6000", "$16,000", "2026 年 8 月の公式価格 · 発売時 $8,000"],
+     ["H200", "$30k–40k", "第三者見積り · 米輸出許可後 字節・騰訊"],
+     ["B300", "$53,800", "≈¥37 万 · いまの 5090 約 7 枚分"],
    ],
    "note": "数値は各カードの表記どおり。H200・MI355X・昇腾 910C・RTX PRO 6000 には VRAM 帯域のカードが無いためグラフでは空欄。価格は時点もルートも異なる引用なので、一枚の比較表ではなく引用リストとして読むのが妥当です。"},
  "s5": {"h": "画面構成",
@@ -907,6 +935,7 @@ def page(lang, t):
     w.append(f'<p class="kicker">{esc(t["kicker"])}</p>')
     w.append(f'<h1>{esc(t["h1a"])}<br>{esc(t["h1b"])}<br><em>{esc(t["h1e"])}</em></h1>')
     w.append(f'<p class="lede">{esc(t["lede"])}</p>')
+    w.append(f'<p class="hero-cta"><a class="fx-cta" href="#scmp" data-cta>{esc(t["cta"])} <span aria-hidden="true">↓</span></a></p>')
     w.append('</div><dl class="hero-meta">')
     w.append(f'<dt>{esc(t["meta"]["src"])}</dt><dd>{esc(AUTHOR)}<br>微信视频号 · 2026-12-15 / 12-16</dd>')
     w.append(f'<dt>{esc(t["meta"]["pub"])}</dt><dd>4:21 + 3:37<br>720×1280 · 1080×1920</dd>')
@@ -943,6 +972,16 @@ def page(lang, t):
             w.append('<ul>' + "".join(f'<li>{esc(x)}</li>' for x in s["ul"]) + '</ul>')
         if "rows" in s:
             w.append(table(s["rows"], cls="plain"))
+        if "pcards" in s:
+            w.append('<div class="fx-prices">')
+            for name, price, note in s["pcards"]:
+                w.append('<article class="fx-price-card"><div class="fx-tilt">'
+                         '<div class="fx-sheen" aria-hidden="true"></div>'
+                         f'<span class="fx-plan">{esc(name)}</span>'
+                         f'<strong class="fx-amount">{esc(price)}</strong>'
+                         f'<span class="fx-pnote">{esc(note)}</span>'
+                         '</div></article>')
+            w.append('</div>')
         if "p2" in s and s["p2"]:
             w.append(f'<p>{esc(s["p2"])}</p>')
         charts = s.get("charts") or ([s["chart"]] if "chart" in s else [])
@@ -973,6 +1012,7 @@ def page(lang, t):
     w.append('</div></footer>')
     w.append(f'<script>window.LANG="{lang}";</script>')
     w.append(f'<script src="{pre}theme.js" defer></script>')
+    w.append(f'<script src="{pre}fx.js" defer></script>')
     w.append('<script>')
     w.append('document.documentElement.style.scrollBehavior="auto";')
     w.append('const links=[...document.querySelectorAll("aside.toc a")];')
