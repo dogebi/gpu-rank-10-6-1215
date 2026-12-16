@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 .cache/
 out2/
+assets/frames2/
+assets/frames2b/
