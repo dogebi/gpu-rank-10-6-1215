@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" width="1600" height="940" role="img">
+
+<defs>
+  <linearGradient id="bgGlow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#eef3f1"/><stop offset=".55" stop-color="#f7faf8"/><stop offset="1" stop-color="#f1f6f4"/>
+  </linearGradient>
+  <radialGradient id="halo" cx=".5" cy=".35" r=".65">
+    <stop offset="0" stop-color="#0c746f" stop-opacity=".28"/><stop offset="1" stop-color="#0c746f" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4fa8a1"/><stop offset=".5" stop-color="#0c746f"/><stop offset="1" stop-color="#075e59"/>
+  </linearGradient>
+  <linearGradient id="goldDim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7a9994"/><stop offset="1" stop-color="#c5d2d0"/>
+  </linearGradient>
+  <linearGradient id="pcb" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#eef3f1"/><stop offset="1" stop-color="#f7faf8"/>
+  </linearGradient>
+  <linearGradient id="die" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0c746f"/><stop offset=".5" stop-color="#5fa9a2"/><stop offset="1" stop-color="#cfe1de"/>
+  </linearGradient>
+  <linearGradient id="die2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8b2045"/><stop offset=".55" stop-color="#b0637e"/><stop offset="1" stop-color="#eadbe1"/>
+  </linearGradient>
+  <linearGradient id="die3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#b37636"/><stop offset=".55" stop-color="#b98a55"/><stop offset="1" stop-color="#ecdfcd"/>
+  </linearGradient>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#6bb3ac" opacity=".35"/>
+  </pattern>
+</defs>
+<rect width="1600" height="940" fill="url(#bgGlow)"/>
+<rect width="1600" height="940" fill="url(#halo)"/>
+<text x="72" y="66" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="19" letter-spacing="3" fill="#4a5a61">GPU TOP 10 · WEIXIN CHANNELS</text>
+<text x="72" y="142" font-family="Georgia,'Batang','Songti SC',serif" font-size="52" font-weight="700" fill="#13212a">VRAM capacity — does the model fit?</text>
+<text x="72" y="186" font-family="Georgia,'Batang','Songti SC',serif" font-size="23" fill="#4a5a61">A 70B-parameter model ≈ 70 GB after compression, against each GPU's 显存</text>
+<text x="72" y="292" font-family="Georgia,'Batang','Songti SC',serif" font-size="23" font-weight="600" fill="#13212a">Rubin</text>
+<rect x="430" y="264" width="900" height="34" rx="8" fill="#e6efec" stroke="#c5d2d0"/>
+<rect x="430" y="264" width="864" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="290" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#0c746f">288 GB</text>
+<text x="72" y="368" font-family="Georgia,'Batang','Songti SC',serif" font-size="23" font-weight="600" fill="#13212a">B300</text>
+<rect x="430" y="340" width="900" height="34" rx="8" fill="#e6efec" stroke="#c5d2d0"/>
+<rect x="430" y="340" width="864" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="366" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#0c746f">288 GB</text>
+<text x="72" y="444" font-family="Georgia,'Batang','Songti SC',serif" font-size="23" font-weight="600" fill="#13212a">AMD MI355X</text>
+<rect x="430" y="416" width="900" height="34" rx="8" fill="#e6efec" stroke="#c5d2d0"/>
+<rect x="430" y="416" width="864" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="442" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#0c746f">288 GB</text>
+<text x="72" y="520" font-family="Georgia,'Batang','Songti SC',serif" font-size="23" font-weight="600" fill="#13212a">昇腾 950DT</text>
+<rect x="430" y="492" width="900" height="34" rx="8" fill="#e6efec" stroke="#c5d2d0"/>
+<rect x="430" y="492" width="432" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="518" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#0c746f">144 GB</text>
+<text x="72" y="596" font-family="Georgia,'Batang','Songti SC',serif" font-size="23" font-weight="600" fill="#13212a">H200</text>
+<rect x="430" y="568" width="900" height="34" rx="8" fill="#e6efec" stroke="#c5d2d0"/>
+<rect x="430" y="568" width="423" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="594" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#0c746f">141 GB</text>
+<text x="72" y="672" font-family="Georgia,'Batang','Songti SC',serif" font-size="23" font-weight="600" fill="#13212a">DGX Spark (GB10)</text>
+<rect x="430" y="644" width="900" height="34" rx="8" fill="#e6efec" stroke="#c5d2d0"/>
+<rect x="430" y="644" width="384" height="34" rx="8" fill="#a9bdb9"/>
+<text x="1356" y="670" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#13212a">128 GB</text>
+<text x="72" y="748" font-family="Georgia,'Batang','Songti SC',serif" font-size="23" font-weight="600" fill="#13212a">H100</text>
+<rect x="430" y="720" width="900" height="34" rx="8" fill="#e6efec" stroke="#c5d2d0"/>
+<rect x="430" y="720" width="240" height="34" rx="8" fill="#a9bdb9"/>
+<text x="1356" y="746" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#13212a">80 GB</text>
+<text x="72" y="824" font-family="Georgia,'Batang','Songti SC',serif" font-size="23" font-weight="600" fill="#13212a">RTX 5090</text>
+<rect x="430" y="796" width="900" height="34" rx="8" fill="#e6efec" stroke="#c5d2d0"/>
+<rect x="430" y="796" width="96" height="34" rx="8" fill="#a9bdb9"/>
+<text x="1356" y="822" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#13212a">32 GB</text>
+<line x1="640" y1="238" x2="640" y2="874" stroke="#0c746f" stroke-width="2" stroke-dasharray="7 7" opacity=".8"/>
+<rect x="410" y="196" width="460" height="36" rx="18" fill="#e3efed" stroke="#5fa9a2"/>
+<text x="640" y="221" text-anchor="middle" font-family="Georgia,'Batang','Songti SC',serif" font-size="19" fill="#0c746f">70B-parameter model ≈ 70 GB (compressed)</text>
+<text x="72" y="914" font-family="Georgia,'Batang','Songti SC',serif" font-size="20" fill="#4a5a61">288 GB = RTX 5090 32 GB × 9</text>
+</svg>

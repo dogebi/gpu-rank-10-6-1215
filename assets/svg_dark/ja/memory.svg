@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" width="1600" height="940" role="img">
+
+<defs>
+  <linearGradient id="bgGlow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1b2931"/><stop offset=".55" stop-color="#111b22"/><stop offset="1" stop-color="#16232a"/>
+  </linearGradient>
+  <radialGradient id="halo" cx=".5" cy=".35" r=".65">
+    <stop offset="0" stop-color="#79d1c5" stop-opacity=".28"/><stop offset="1" stop-color="#79d1c5" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#9fe0d6"/><stop offset=".5" stop-color="#79d1c5"/><stop offset="1" stop-color="#3f8e86"/>
+  </linearGradient>
+  <linearGradient id="goldDim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7b9698"/><stop offset="1" stop-color="#34464c"/>
+  </linearGradient>
+  <linearGradient id="pcb" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#20313a"/><stop offset="1" stop-color="#111b22"/>
+  </linearGradient>
+  <linearGradient id="die" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#79d1c5"/><stop offset=".5" stop-color="#4d9a92"/><stop offset="1" stop-color="#2c4a52"/>
+  </linearGradient>
+  <linearGradient id="die2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#efa3be"/><stop offset=".55" stop-color="#b0748e"/><stop offset="1" stop-color="#3a2a33"/>
+  </linearGradient>
+  <linearGradient id="die3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d4a5b8"/><stop offset=".55" stop-color="#a17a8c"/><stop offset="1" stop-color="#33262b"/>
+  </linearGradient>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#8fd0c6" opacity=".35"/>
+  </pattern>
+</defs>
+<rect width="1600" height="940" fill="url(#bgGlow)"/>
+<rect width="1600" height="940" fill="url(#halo)"/>
+<text x="72" y="66" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="19" letter-spacing="3" fill="#aabcbf">GPU TOP 10 · WEIXIN CHANNELS</text>
+<text x="72" y="142" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="52" font-weight="700" fill="#e8eeea">メモリ容量 — 大規模モデルが載るか</text>
+<text x="72" y="186" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="23" fill="#aabcbf">700 億パラメータモデルは圧縮後およそ 70 GB、各 GPU の显存と比較</text>
+<text x="72" y="292" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="23" font-weight="600" fill="#e8eeea">Rubin</text>
+<rect x="430" y="264" width="900" height="34" rx="8" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="264" width="864" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="290" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#79d1c5">288 GB</text>
+<text x="72" y="368" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="23" font-weight="600" fill="#e8eeea">B300</text>
+<rect x="430" y="340" width="900" height="34" rx="8" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="340" width="864" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="366" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#79d1c5">288 GB</text>
+<text x="72" y="444" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="23" font-weight="600" fill="#e8eeea">AMD MI355X</text>
+<rect x="430" y="416" width="900" height="34" rx="8" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="416" width="864" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="442" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#79d1c5">288 GB</text>
+<text x="72" y="520" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="23" font-weight="600" fill="#e8eeea">昇腾 950DT</text>
+<rect x="430" y="492" width="900" height="34" rx="8" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="492" width="432" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="518" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#79d1c5">144 GB</text>
+<text x="72" y="596" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="23" font-weight="600" fill="#e8eeea">H200</text>
+<rect x="430" y="568" width="900" height="34" rx="8" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="568" width="423" height="34" rx="8" fill="url(#gold)"/>
+<text x="1356" y="594" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#79d1c5">141 GB</text>
+<text x="72" y="672" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="23" font-weight="600" fill="#e8eeea">DGX Spark (GB10)</text>
+<rect x="430" y="644" width="900" height="34" rx="8" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="644" width="384" height="34" rx="8" fill="#617a80"/>
+<text x="1356" y="670" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#e8eeea">128 GB</text>
+<text x="72" y="748" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="23" font-weight="600" fill="#e8eeea">H100</text>
+<rect x="430" y="720" width="900" height="34" rx="8" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="720" width="240" height="34" rx="8" fill="#617a80"/>
+<text x="1356" y="746" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#e8eeea">80 GB</text>
+<text x="72" y="824" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="23" font-weight="600" fill="#e8eeea">RTX 5090</text>
+<rect x="430" y="796" width="900" height="34" rx="8" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="796" width="96" height="34" rx="8" fill="#617a80"/>
+<text x="1356" y="822" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#e8eeea">32 GB</text>
+<line x1="640" y1="238" x2="640" y2="874" stroke="#79d1c5" stroke-width="2" stroke-dasharray="7 7" opacity=".8"/>
+<rect x="410" y="196" width="460" height="36" rx="18" fill="#16272e" stroke="#4d9a92"/>
+<text x="640" y="221" text-anchor="middle" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="19" fill="#79d1c5">700 億パラメータモデル ≈ 70 GB（圧縮後）</text>
+<text x="72" y="914" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" fill="#aabcbf">288 GB = RTX 5090 32 GB × 9</text>
+</svg>

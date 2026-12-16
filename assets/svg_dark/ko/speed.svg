@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" width="1600" height="940" role="img">
+
+<defs>
+  <linearGradient id="bgGlow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1b2931"/><stop offset=".55" stop-color="#111b22"/><stop offset="1" stop-color="#16232a"/>
+  </linearGradient>
+  <radialGradient id="halo" cx=".5" cy=".35" r=".65">
+    <stop offset="0" stop-color="#79d1c5" stop-opacity=".28"/><stop offset="1" stop-color="#79d1c5" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#9fe0d6"/><stop offset=".5" stop-color="#79d1c5"/><stop offset="1" stop-color="#3f8e86"/>
+  </linearGradient>
+  <linearGradient id="goldDim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7b9698"/><stop offset="1" stop-color="#34464c"/>
+  </linearGradient>
+  <linearGradient id="pcb" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#20313a"/><stop offset="1" stop-color="#111b22"/>
+  </linearGradient>
+  <linearGradient id="die" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#79d1c5"/><stop offset=".5" stop-color="#4d9a92"/><stop offset="1" stop-color="#2c4a52"/>
+  </linearGradient>
+  <linearGradient id="die2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#efa3be"/><stop offset=".55" stop-color="#b0748e"/><stop offset="1" stop-color="#3a2a33"/>
+  </linearGradient>
+  <linearGradient id="die3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d4a5b8"/><stop offset=".55" stop-color="#a17a8c"/><stop offset="1" stop-color="#33262b"/>
+  </linearGradient>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#8fd0c6" opacity=".35"/>
+  </pattern>
+</defs>
+<rect width="1600" height="940" fill="url(#bgGlow)"/>
+<rect width="1600" height="940" fill="url(#halo)"/>
+<text x="72" y="66" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="19" letter-spacing="3" fill="#aabcbf">GPU TOP 10 · WEIXIN CHANNELS</text>
+<text x="72" y="142" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="52" font-weight="700" fill="#e8eeea">메모리 속도 — 초당 데이터 이동량</text>
+<text x="72" y="186" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="23" fill="#aabcbf">영상 화면에 나온 수치 · 아래는 5090 대비 배수</text>
+<text x="72" y="294" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#e8eeea">Rubin (Vera Rubin)</text>
+<text x="72" y="320" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="17" fill="#aabcbf">×12 vs 5090</text>
+<rect x="430" y="264" width="900" height="46" rx="9" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="264" width="900" height="46" rx="9" fill="url(#gold)"/>
+<text x="1356" y="298" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="27" font-weight="700" fill="#79d1c5">22 TB/s</text>
+<text x="72" y="390" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#e8eeea">B300</text>
+<text x="72" y="416" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="17" fill="#aabcbf">×4.4</text>
+<rect x="430" y="360" width="900" height="46" rx="9" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="360" width="327" height="46" rx="9" fill="url(#gold)"/>
+<text x="1356" y="394" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="27" font-weight="700" fill="#79d1c5">8 TB/s</text>
+<text x="72" y="486" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#e8eeea">Ascend 950DT</text>
+<text x="72" y="512" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="17" fill="#aabcbf">×2.2</text>
+<rect x="430" y="456" width="900" height="46" rx="9" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="456" width="163" height="46" rx="9" fill="url(#gold)"/>
+<text x="1356" y="490" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="27" font-weight="700" fill="#79d1c5">4 TB/s</text>
+<text x="72" y="582" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#e8eeea">H100</text>
+<text x="72" y="608" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="17" fill="#aabcbf">×1.9</text>
+<rect x="430" y="552" width="900" height="46" rx="9" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="552" width="137" height="46" rx="9" fill="url(#gold)"/>
+<text x="1356" y="586" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="27" font-weight="700" fill="#79d1c5">3.35 TB/s</text>
+<text x="72" y="678" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#e8eeea">RTX 5090</text>
+<text x="72" y="704" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="17" fill="#aabcbf">×1</text>
+<rect x="430" y="648" width="900" height="46" rx="9" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="648" width="73" height="46" rx="9" fill="#617a80"/>
+<text x="1356" y="682" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="27" font-weight="700" fill="#e8eeea">1.8 TB/s</text>
+<text x="72" y="774" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#e8eeea">DGX Spark (GB10)</text>
+<text x="72" y="800" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="17" fill="#aabcbf">×0.15</text>
+<rect x="430" y="744" width="900" height="46" rx="9" fill="#1a272f" stroke="#34464c"/>
+<rect x="430" y="744" width="11" height="46" rx="9" fill="#617a80"/>
+<text x="1356" y="778" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="27" font-weight="700" fill="#e8eeea">273 GB/s</text>
+<path d="M72 840H1528" stroke="#34464c"/>
+<text x="72" y="880" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="20" fill="#aabcbf">DGX Spark 273 GB/s → Rubin 22 TB/s (≈80×)</text>
+</svg>

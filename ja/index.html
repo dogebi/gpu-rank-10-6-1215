@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ja" data-theme-default="dark">
+<html lang="ja" data-theme-default="light">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GPU ランキング TOP 10 · 完全版 — 大規模モデル基準で 1〜10 位（WeChat 動画の解剖）</title>
 <meta name="description" content="治愈退休君の WeChat 動画 2 本の解剖：大規模モデル（VRAM・帯域・演算）で並べた GPU 1〜10 位 — 上編 10〜6 位（2026-12-15）＋下編 5〜1 位（2026-12-16）、画面の数値・価格・高品質 SVG グラフィック。">
-<meta name="theme-color" content="#f6f5fa" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0b14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ebf0ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111b22" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;}catch(e){}})();</script>
 <link rel="stylesheet" href="../styles.css">
 <link rel="alternate" hreflang="ko" href="https://dogebi.github.io/gpu-rank-10-6-1215/">
@@ -48,7 +48,7 @@
 </div>
 <p class="small">数値は 2 本の画面カード・エンディングの出典リスト・ffprobe・rea-video の計測による。</p>
 <figure class="cover-shot"><img src="../assets/frames/f01.jpg" alt="上編の冒頭 — RTX 5090 と 5 か月の価格チャート（¥50,000）" width="540" height="960"><figcaption><b>00:04</b> 上編の冒頭 — RTX 5090 と 5 か月の価格チャート（¥50,000）</figcaption></figure>
-<figure><img src="../assets/svg/ja/ranking.svg" alt="ranking" width="1600" height="1240"><figcaption><b>チャート</b> 概要</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/ja/ranking.svg" alt="ranking" width="1600" height="1240"><img class="svg-dark" src="../assets/svg_dark/ja/ranking.svg" alt="ranking" width="1600" height="1240"><figcaption><b>チャート</b> 概要</figcaption></figure>
 </section>
 <section id="s2"><h2><span class="num">02</span>順位の基準</h2>
 <p>動画は「機関のランキングではなく自分なりの並べ方（我自己的排法 · 不是机构榜单）」と明言する。基準は 2 本共通。01 显存多大 — 700 億パラメータのモデルは量子化後およそ 70 GB、それを載せられるか。02 显存多快 — 1 秒に運べるデータ量が回答生成の速さ（吐字快不快）を決める。03 算力 — 学習と同時接続を支える力。</p>
@@ -83,8 +83,8 @@
 <article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">H200</span><strong class="fx-amount">$30k–40k</strong><span class="fx-pnote">第三者見積り · 米輸出許可後 字節・騰訊</span></div></article>
 <article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">B300</span><strong class="fx-amount">$53,800</strong><span class="fx-pnote">≈¥37 万 · いまの 5090 約 7 枚分</span></div></article>
 </div>
-<figure><img src="../assets/svg/ja/speed.svg" alt="帯域・VRAM・価格" width="1600" height="900"><figcaption><b>チャート</b> 帯域・VRAM・価格</figcaption></figure>
-<figure><img src="../assets/svg/ja/memory.svg" alt="帯域・VRAM・価格" width="1600" height="900"><figcaption><b>チャート</b> 帯域・VRAM・価格</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/ja/speed.svg" alt="帯域・VRAM・価格" width="1600" height="900"><img class="svg-dark" src="../assets/svg_dark/ja/speed.svg" alt="帯域・VRAM・価格" width="1600" height="900"><figcaption><b>チャート</b> 帯域・VRAM・価格</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/ja/memory.svg" alt="帯域・VRAM・価格" width="1600" height="900"><img class="svg-dark" src="../assets/svg_dark/ja/memory.svg" alt="帯域・VRAM・価格" width="1600" height="900"><figcaption><b>チャート</b> 帯域・VRAM・価格</figcaption></figure>
 <p class="small">数値は各カードの表記どおり。H200・MI355X・昇腾 910C・RTX PRO 6000 には VRAM 帯域のカードが無いためグラフでは空欄。価格は時点もルートも異なる引用なので、一枚の比較表ではなく引用リストとして読むのが妥当です。</p>
 </section>
 <section id="s5"><h2><span class="num">07</span>画面構成</h2>
@@ -101,13 +101,13 @@
 <section id="s7"><h2><span class="num">09</span>上編 仕様 · 分解</h2>
 <div class="tablewrap"><table class="plain"><tbody><tr><td>長さ</td><td>261.4 秒（4:21）</td></tr><tr><td>解像度 · fps</td><td>720×1280（9:16）· 24fps</td></tr><tr><td>コーデック · ビットレート</td><td>H.264 約 210 kbps + AAC 約 59 kbps ステレオ 48 kHz</td></tr><tr><td>ファイルサイズ</td><td>8.9 MB（8,909,582 バイト）</td></tr><tr><td>公開</td><td>2026-12-15 09:41 · WeChat 動画 · 治愈退休君</td></tr><tr><td>字幕</td><td>画面に焼き込まれた中国語字幕（独立トラックなし）</td></tr><tr><td>元リンク</td><td>weixin.qq.com/sph/A7OK0neKUF</td></tr><tr><td>リゾルバ表記</td><td>「1080p」（共有リンク解析のラベル）— 実ファイルは 720×1280</td></tr></tbody></table></div>
 <p>rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：12 ショット（平均 21.8 秒）、混合制作 — コード/テンプレート 97%（11 ショット、252.4 秒）＋3D レンダー 3%（1 ショット、9.0 秒）、confidence 0.761。音声 57%（女性寄り約 267 Hz）、音楽あり約 132.5 BPM、未確認の効果音候補 34 件。</p>
-<figure><img src="../assets/svg/ja/mix.svg" alt="上編 仕様 · 分解" width="1600" height="900"><figcaption><b>チャート</b> 上編 仕様 · 分解</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/ja/mix.svg" alt="上編 仕様 · 分解" width="1600" height="900"><img class="svg-dark" src="../assets/svg_dark/ja/mix.svg" alt="上編 仕様 · 分解" width="1600" height="900"><figcaption><b>チャート</b> 上編 仕様 · 分解</figcaption></figure>
 <div class="tablewrap"><table><thead><tr><th>#</th><th>区間</th><th>長さ</th><th>推定（confidence）</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:09</td><td>9.0s</td><td>3D レンダー 57%（低）</td></tr><tr><td>02</td><td>00:09–01:24</td><td>75.2s</td><td>コード 82%</td></tr><tr><td>03</td><td>01:24–01:28</td><td>4.0s</td><td>コード 80%</td></tr><tr><td>04</td><td>01:28–02:10</td><td>42.0s</td><td>コード 73%</td></tr><tr><td>05</td><td>02:10–02:46</td><td>36.0s</td><td>コード 89%</td></tr><tr><td>06</td><td>02:46–02:55</td><td>9.3s</td><td>コード 50%（低）</td></tr><tr><td>07</td><td>02:55–03:14</td><td>18.8s</td><td>コード 76%</td></tr><tr><td>08</td><td>03:14–03:22</td><td>8.3s</td><td>コード 66%</td></tr><tr><td>09</td><td>03:22–03:52</td><td>29.7s</td><td>コード 68%</td></tr><tr><td>10</td><td>03:52–04:08</td><td>16.0s</td><td>コード 79%</td></tr><tr><td>11</td><td>04:08–04:15</td><td>6.9s</td><td>コード 85%</td></tr><tr><td>12</td><td>04:15–04:21</td><td>6.2s</td><td>コード 63%</td></tr></tbody></table></div>
 </section>
 <section id="s7b"><h2><span class="num">10</span>下編 仕様 · 分解</h2>
 <div class="tablewrap"><table class="plain"><tbody><tr><td>長さ</td><td>216.4 秒（3:37）</td></tr><tr><td>解像度 · fps</td><td>1080×1920（9:16）· 24fps</td></tr><tr><td>コーデック · ビットレート</td><td>H.264 + AAC ステレオ 48 kHz · 全体 約 350 kbps</td></tr><tr><td>ファイルサイズ</td><td>9.5 MB（9,476,473 バイト）</td></tr><tr><td>公開</td><td>2026-12-16 09:20 · WeChat 動画 · 治愈退休君</td></tr><tr><td>字幕</td><td>画面に焼き込まれた中国語字幕（独立トラックなし）</td></tr><tr><td>元リンク</td><td>weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG（同一動画）</td></tr><tr><td>リゾルバ表記</td><td>「1080p」— 実ファイル 1080×1920</td></tr></tbody></table></div>
 <p>rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：13 ショット（平均 16.6 秒）、混合制作 — コード/テンプレート 82%（10 ショット、177.5 秒）＋3D レンダー 15%（2 ショット、32.3 秒）＋静止画ズーム 3%（1 ショット、6.6 秒）、confidence 0.724。音声 55%（女性寄り約 271 Hz）、音楽あり約 132.5 BPM、未確認の効果音候補 41 件。</p>
-<figure><img src="../assets/svg/ja/mix2.svg" alt="下編 仕様 · 分解" width="1600" height="900"><figcaption><b>チャート</b> 下編 仕様 · 分解</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/ja/mix2.svg" alt="下編 仕様 · 分解" width="1600" height="900"><img class="svg-dark" src="../assets/svg_dark/ja/mix2.svg" alt="下編 仕様 · 分解" width="1600" height="900"><figcaption><b>チャート</b> 下編 仕様 · 分解</figcaption></figure>
 <div class="tablewrap"><table><thead><tr><th>#</th><th>区間</th><th>長さ</th><th>推定</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:07</td><td>6.6s</td><td>静止画 + ズーム</td></tr><tr><td>02</td><td>00:07–00:09</td><td>2.6s</td><td>コード</td></tr><tr><td>03</td><td>00:09–00:46</td><td>36.5s</td><td>コード</td></tr><tr><td>04</td><td>00:46–00:46</td><td>0.6s</td><td>コード</td></tr><tr><td>05</td><td>00:46–00:55</td><td>8.6s</td><td>コード</td></tr><tr><td>06</td><td>00:55–01:30</td><td>35.3s</td><td>コード</td></tr><tr><td>07</td><td>01:30–02:07</td><td>37.0s</td><td>コード</td></tr><tr><td>08</td><td>02:07–02:40</td><td>32.2s</td><td>コード</td></tr><tr><td>09</td><td>02:40–02:42</td><td>2.0s</td><td>3D レンダー</td></tr><tr><td>10</td><td>02:42–03:12</td><td>30.3s</td><td>3D レンダー</td></tr><tr><td>11</td><td>03:12–03:21</td><td>9.2s</td><td>コード</td></tr><tr><td>12</td><td>03:21–03:30</td><td>8.5s</td><td>コード</td></tr><tr><td>13</td><td>03:30–03:36</td><td>6.8s</td><td>コード</td></tr></tbody></table></div>
 </section>
 <section id="s8"><h2><span class="num">11</span>出典</h2>

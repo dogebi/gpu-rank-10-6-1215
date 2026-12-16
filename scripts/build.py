@@ -907,16 +907,22 @@ def figures(items, pre, cls="vgrid"):
 
 
 
+def svg_pair(pre, lang, cid, alt, width, height):
+    a = esc(alt)
+    return (f'<img class="svg-light" src="{pre}assets/svg_light/{lang}/{cid}.svg" alt="{a}" width="{width}" height="{height}">'
+            f'<img class="svg-dark" src="{pre}assets/svg_dark/{lang}/{cid}.svg" alt="{a}" width="{width}" height="{height}">')
+
+
 def page(lang, t):
     pre = "" if lang == "ko" else "../"
     w = []
     w.append('<!doctype html>')
-    w.append(f'<html lang="{lang}" data-theme-default="dark">')
+    w.append(f'<html lang="{lang}" data-theme-default="light">')
     w.append('<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">')
     w.append(f'<title>{esc(t["title"])}</title>')
     w.append(f'<meta name="description" content="{esc(t["desc"])}">')
-    w.append('<meta name="theme-color" content="#f6f5fa" media="(prefers-color-scheme: light)">')
-    w.append('<meta name="theme-color" content="#0c0b14" media="(prefers-color-scheme: dark)">')
+    w.append('<meta name="theme-color" content="#ebf0ed" media="(prefers-color-scheme: light)">')
+    w.append('<meta name="theme-color" content="#111b22" media="(prefers-color-scheme: dark)">')
     w.append('<script>(function(){try{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;}catch(e){}})();</script>')
     w.append(f'<link rel="stylesheet" href="{pre}styles.css">')
     for lg in ("ko", "en", "zh", "ja"):
@@ -962,7 +968,7 @@ def page(lang, t):
             fn, ts, cap = s["cover"]
             w.append(f'<figure class="cover-shot"><img src="{pre}assets/frames/{fn}" alt="{esc(cap)}" width="540" height="960">'
                      f'<figcaption><b>{esc(ts)}</b> {esc(cap)}</figcaption></figure>')
-            w.append(f'<figure><img src="{pre}assets/svg/{lang}/ranking.svg" alt="ranking" width="1600" height="1240">'
+            w.append(f'<figure>{svg_pair(pre, lang, "ranking", "ranking", 1600, 1240)}'
                      f'<figcaption><b>{CHART_CAPTION[lang]}</b> {esc(s["h"])}</figcaption></figure>')
         if "tr" in s:
             w.append(table(s["tr"], s["th"]))
@@ -986,7 +992,7 @@ def page(lang, t):
             w.append(f'<p>{esc(s["p2"])}</p>')
         charts = s.get("charts") or ([s["chart"]] if "chart" in s else [])
         for cid in charts:
-            w.append(f'<figure><img src="{pre}assets/svg/{lang}/{cid}.svg" alt="{esc(s["h"])}" width="1600" height="900">'
+            w.append(f'<figure>{svg_pair(pre, lang, cid, s["h"], 1600, 900)}'
                      f'<figcaption><b>{CHART_CAPTION[lang]}</b> {esc(s["h"])}</figcaption></figure>')
         if "note" in s and key != "s1":
             w.append(f'<p class="small">{esc(s["note"])}</p>')

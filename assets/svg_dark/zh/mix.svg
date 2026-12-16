@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+<rect width="1600" height="900" fill="#111b22"/>
+<g stroke="#34464c" stroke-width="1" opacity=".45"><path d="M0 120H1600M0 812H1600"/></g>
+<text x="88" y="72" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="20" letter-spacing="3" fill="#9fb6bb">GPU TOP 10 · WEIXIN CHANNELS</text>
+<text x="88" y="196" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="58" font-weight="700" fill="#eef4f2">制作方式估算</text>
+<text x="88" y="242" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#9fb6bb">rea-video decompose · 12 个镜头 · 261.4 秒</text>
+<text x="88" y="376" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#eef4f2">代码 / 模板渲染（11 镜）</text>
+<rect x="88" y="400" width="880" height="72" rx="10" fill="#1f3038"/>
+<rect x="88" y="400" width="853" height="72" rx="10" fill="#79d1c5"/>
+<text x="1010" y="448" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="44" font-weight="700" fill="#79d1c5">97<tspan font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="400" dx="12" fill="#9fb6bb">%</tspan></text>
+<text x="88" y="541" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#eef4f2">3D 渲染（1 镜）</text>
+<rect x="88" y="565" width="880" height="72" rx="10" fill="#1f3038"/>
+<rect x="88" y="565" width="26" height="72" rx="10" fill="#a6e3da"/>
+<text x="1010" y="613" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="44" font-weight="700" fill="#a6e3da">3<tspan font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="400" dx="12" fill="#9fb6bb">%</tspan></text>
+<text x="88" y="858" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="21" fill="#9fb6bb">基于像素统计的估算 · 未使用 VLM · confidence 0.761</text>
+</svg>

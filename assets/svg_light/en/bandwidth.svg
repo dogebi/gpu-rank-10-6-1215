@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+<rect width="1600" height="900" fill="#f7faf8"/>
+<g stroke="#d7e5e2" stroke-width="1" opacity=".45"><path d="M0 120H1600M0 812H1600"/></g>
+<text x="88" y="72" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="20" letter-spacing="3" fill="#5a727a">GPU TOP 10 · WEIXIN CHANNELS</text>
+<text x="88" y="196" font-family="Georgia,'Batang','Songti SC',serif" font-size="58" font-weight="700" fill="#13212a">Memory bandwidth, side by side</text>
+<text x="88" y="242" font-family="Georgia,'Batang','Songti SC',serif" font-size="24" fill="#5a727a">Exact figures shown on screen — DGX Spark · RTX 5090 · H100</text>
+<text x="88" y="326" font-family="Georgia,'Batang','Songti SC',serif" font-size="30" font-weight="600" fill="#13212a">DGX Spark (GB10)</text>
+<rect x="88" y="350" width="880" height="72" rx="10" fill="#e8f0ee"/>
+<rect x="88" y="350" width="61" height="72" rx="10" fill="#2f6f9a"/>
+<text x="1010" y="398" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#2f6f9a">273<tspan font-family="Georgia,'Batang','Songti SC',serif" font-size="20" font-weight="400" dx="12" fill="#5a727a">GB/s</tspan></text>
+<text x="88" y="476" font-family="Georgia,'Batang','Songti SC',serif" font-size="30" font-weight="600" fill="#13212a">RTX 5090</text>
+<rect x="88" y="500" width="880" height="72" rx="10" fill="#e8f0ee"/>
+<rect x="88" y="500" width="406" height="72" rx="10" fill="#2fa39b"/>
+<text x="1010" y="548" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#2fa39b">1,800<tspan font-family="Georgia,'Batang','Songti SC',serif" font-size="20" font-weight="400" dx="12" fill="#5a727a">GB/s</tspan></text>
+<text x="88" y="626" font-family="Georgia,'Batang','Songti SC',serif" font-size="30" font-weight="600" fill="#13212a">H100</text>
+<rect x="88" y="650" width="880" height="72" rx="10" fill="#e8f0ee"/>
+<rect x="88" y="650" width="755" height="72" rx="10" fill="#1b8a72"/>
+<text x="1010" y="698" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#1b8a72">3,350<tspan font-family="Georgia,'Batang','Songti SC',serif" font-size="20" font-weight="400" dx="12" fill="#5a727a">GB/s</tspan></text>
+<text x="88" y="858" font-family="Georgia,'Batang','Songti SC',serif" font-size="21" fill="#5a727a">On screen: DGX Spark 273 GB vs RTX 5090 1.8 TB · H100 3.35 TB vs RTX 5090 1.8 TB</text>
+</svg>

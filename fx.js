@@ -555,6 +555,22 @@
     window.fxConfetti = fireConfetti;
   }
 
+  /* ---------------- read progress ---------------- */
+  function initProgress() {
+    const bar = doc.createElement('div');
+    bar.className = 'read-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    doc.body.appendChild(bar);
+    const update = () => {
+      const h = doc.documentElement.scrollHeight - window.innerHeight;
+      const p = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
+      bar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    };
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
+
   /* ---------------- boot ---------------- */
   function boot() {
     initPageTransition();
@@ -564,6 +580,7 @@
     initMagnetic();
     initCursor();
     initTilt();
+    initProgress();
     window.fxConfetti = fireConfetti;
   }
   if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', boot);

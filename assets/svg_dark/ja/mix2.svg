@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+<rect width="1600" height="900" fill="#111b22"/>
+<g stroke="#34464c" stroke-width="1" opacity=".45"><path d="M0 120H1600M0 812H1600"/></g>
+<text x="88" y="72" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="20" letter-spacing="3" fill="#9fb6bb">GPU TOP 10 · WEIXIN CHANNELS</text>
+<text x="88" y="196" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="58" font-weight="700" fill="#eef4f2">下編の制作手法推定</text>
+<text x="88" y="242" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" fill="#9fb6bb">rea-video decompose · 13 ショット · 216.4 秒</text>
+<text x="88" y="316" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="600" fill="#eef4f2">コード / テンプレート（10 ショット）</text>
+<rect x="88" y="340" width="880" height="72" rx="10" fill="#1f3038"/>
+<rect x="88" y="340" width="721" height="72" rx="10" fill="#79d1c5"/>
+<text x="1010" y="388" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#79d1c5">82<tspan font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="400" dx="12" fill="#9fb6bb">%</tspan></text>
+<text x="88" y="448" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="600" fill="#eef4f2">3D レンダー（2 ショット）</text>
+<rect x="88" y="472" width="880" height="72" rx="10" fill="#1f3038"/>
+<rect x="88" y="472" width="132" height="72" rx="10" fill="#a6e3da"/>
+<text x="1010" y="520" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#a6e3da">15<tspan font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="400" dx="12" fill="#9fb6bb">%</tspan></text>
+<text x="88" y="580" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="600" fill="#eef4f2">静止画 + ズーム（1 ショット）</text>
+<rect x="88" y="604" width="880" height="72" rx="10" fill="#1f3038"/>
+<rect x="88" y="604" width="26" height="72" rx="10" fill="#efa3be"/>
+<text x="1010" y="652" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="40" font-weight="700" fill="#efa3be">3<tspan font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="400" dx="12" fill="#9fb6bb">%</tspan></text>
+<text x="88" y="858" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="21" fill="#9fb6bb">画素統計ベースの推定 · VLM 未使用 · confidence 0.724</text>
+</svg>

@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" data-theme-default="dark">
+<html lang="en" data-theme-default="light">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GPU ranking TOP 10, complete — 1st to 10th by running large models (WeChat Channels teardown)</title>
 <meta name="description" content="Teardown of 治愈退休君&#x27;s two-part WeChat Channels series: GPUs ranked 1st to 10th for running large models — part 1 (10th–6th, 2026-12-15) and part 2 (5th–1st, 2026-12-16), with figures, prices and high-quality SVG graphics.">
-<meta name="theme-color" content="#f6f5fa" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0b14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ebf0ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111b22" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;}catch(e){}})();</script>
 <link rel="stylesheet" href="../styles.css">
 <link rel="alternate" hreflang="ko" href="https://dogebi.github.io/gpu-rank-10-6-1215/">
@@ -48,7 +48,7 @@
 </div>
 <p class="small">Figures come from the on-screen cards and outro source lists, plus ffprobe and rea-video measurements.</p>
 <figure class="cover-shot"><img src="../assets/frames/f01.jpg" alt="Part 1 opening — RTX 5090 and the five-month price chart (¥50,000)" width="540" height="960"><figcaption><b>00:04</b> Part 1 opening — RTX 5090 and the five-month price chart (¥50,000)</figcaption></figure>
-<figure><img src="../assets/svg/en/ranking.svg" alt="ranking" width="1600" height="1240"><figcaption><b>Chart</b> At a glance</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/en/ranking.svg" alt="ranking" width="1600" height="1240"><img class="svg-dark" src="../assets/svg_dark/en/ranking.svg" alt="ranking" width="1600" height="1240"><figcaption><b>Chart</b> At a glance</figcaption></figure>
 </section>
 <section id="s2"><h2><span class="num">02</span>Ranking criteria</h2>
 <p>The video states outright that this is &#x27;not an agency list, my own ranking&#x27; (我自己的排法 · 不是机构榜单). The same three axes apply to both parts: 01 how much VRAM (显存多大) — enough to hold a 70B-parameter model at roughly 70 GB after compression; 02 how fast the VRAM moves data (显存多快) — bytes per second drive tokens per second (吐字快不快); 03 compute (算力) — for training and serving many users at once.</p>
@@ -83,8 +83,8 @@
 <article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">H200</span><strong class="fx-amount">$30k–40k</strong><span class="fx-pnote">Third-party quote · after US export approval</span></div></article>
 <article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">B300</span><strong class="fx-amount">$53,800</strong><span class="fx-pnote">≈¥370k · about seven current 5090s</span></div></article>
 </div>
-<figure><img src="../assets/svg/en/speed.svg" alt="Bandwidth, VRAM, price" width="1600" height="900"><figcaption><b>Chart</b> Bandwidth, VRAM, price</figcaption></figure>
-<figure><img src="../assets/svg/en/memory.svg" alt="Bandwidth, VRAM, price" width="1600" height="900"><figcaption><b>Chart</b> Bandwidth, VRAM, price</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/en/speed.svg" alt="Bandwidth, VRAM, price" width="1600" height="900"><img class="svg-dark" src="../assets/svg_dark/en/speed.svg" alt="Bandwidth, VRAM, price" width="1600" height="900"><figcaption><b>Chart</b> Bandwidth, VRAM, price</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/en/memory.svg" alt="Bandwidth, VRAM, price" width="1600" height="900"><img class="svg-dark" src="../assets/svg_dark/en/memory.svg" alt="Bandwidth, VRAM, price" width="1600" height="900"><figcaption><b>Chart</b> Bandwidth, VRAM, price</figcaption></figure>
 <p class="small">Figures are quoted from the on-screen cards. No bandwidth card was shown for the H200, MI355X, Ascend 910C or RTX PRO 6000, so those rows are blank in the chart. Prices come from different sources and dates; treat them as quotes, not one comparison table.</p>
 </section>
 <section id="s5"><h2><span class="num">07</span>Screen layout</h2>
@@ -101,13 +101,13 @@
 <section id="s7"><h2><span class="num">09</span>Part 1 specs · decomposition</h2>
 <div class="tablewrap"><table class="plain"><tbody><tr><td>Length</td><td>261.4 s (4:21)</td></tr><tr><td>Resolution · fps</td><td>720×1280 (9:16) · 24 fps</td></tr><tr><td>Codec · bitrate</td><td>H.264 ~210 kbps + AAC ~59 kbps stereo 48 kHz</td></tr><tr><td>File size</td><td>8.9 MB (8,909,582 bytes)</td></tr><tr><td>Published</td><td>2026-12-15 09:41 · WeChat Channels · 治愈退休君</td></tr><tr><td>Captions</td><td>Chinese subtitles burned into the picture (no separate track)</td></tr><tr><td>Source link</td><td>weixin.qq.com/sph/A7OK0neKUF</td></tr><tr><td>Resolver label</td><td>&#x27;1080p&#x27; on the share-link resolver — the actual file is 720×1280</td></tr></tbody></table></div>
 <p>rea-video decompose (--no-stems --no-asr --no-ocr --no-packaging): 12 shots (21.8 s average), mixed production — code/template render 97% (11 shots, 252.4 s) + 3D render 3% (1 shot, 9.0 s), confidence 0.761. Voice 57% (female-leaning, ~267 Hz), music present at ~132.5 BPM, 34 unconfirmed SFX candidates.</p>
-<figure><img src="../assets/svg/en/mix.svg" alt="Part 1 specs · decomposition" width="1600" height="900"><figcaption><b>Chart</b> Part 1 specs · decomposition</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/en/mix.svg" alt="Part 1 specs · decomposition" width="1600" height="900"><img class="svg-dark" src="../assets/svg_dark/en/mix.svg" alt="Part 1 specs · decomposition" width="1600" height="900"><figcaption><b>Chart</b> Part 1 specs · decomposition</figcaption></figure>
 <div class="tablewrap"><table><thead><tr><th>#</th><th>Span</th><th>Length</th><th>Estimate (confidence)</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:09</td><td>9.0s</td><td>3D render 57% (low)</td></tr><tr><td>02</td><td>00:09–01:24</td><td>75.2s</td><td>code render 82%</td></tr><tr><td>03</td><td>01:24–01:28</td><td>4.0s</td><td>code render 80%</td></tr><tr><td>04</td><td>01:28–02:10</td><td>42.0s</td><td>code render 73%</td></tr><tr><td>05</td><td>02:10–02:46</td><td>36.0s</td><td>code render 89%</td></tr><tr><td>06</td><td>02:46–02:55</td><td>9.3s</td><td>code render 50% (low)</td></tr><tr><td>07</td><td>02:55–03:14</td><td>18.8s</td><td>code render 76%</td></tr><tr><td>08</td><td>03:14–03:22</td><td>8.3s</td><td>code render 66%</td></tr><tr><td>09</td><td>03:22–03:52</td><td>29.7s</td><td>code render 68%</td></tr><tr><td>10</td><td>03:52–04:08</td><td>16.0s</td><td>code render 79%</td></tr><tr><td>11</td><td>04:08–04:15</td><td>6.9s</td><td>code render 85%</td></tr><tr><td>12</td><td>04:15–04:21</td><td>6.2s</td><td>code render 63%</td></tr></tbody></table></div>
 </section>
 <section id="s7b"><h2><span class="num">10</span>Part 2 specs · decomposition</h2>
 <div class="tablewrap"><table class="plain"><tbody><tr><td>Length</td><td>216.4 s (3:37)</td></tr><tr><td>Resolution · fps</td><td>1080×1920 (9:16) · 24 fps</td></tr><tr><td>Codec · bitrate</td><td>H.264 + AAC stereo 48 kHz · ~350 kbps overall</td></tr><tr><td>File size</td><td>9.5 MB (9,476,473 bytes)</td></tr><tr><td>Published</td><td>2026-12-16 09:20 · WeChat Channels · 治愈退休君</td></tr><tr><td>Captions</td><td>Chinese subtitles burned into the picture (no separate track)</td></tr><tr><td>Source link</td><td>weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG (identical)</td></tr><tr><td>Resolver label</td><td>&#x27;1080p&#x27; — the actual file is 1080×1920</td></tr></tbody></table></div>
 <p>rea-video decompose (--no-stems --no-asr --no-ocr --no-packaging): 13 shots (16.6 s average), mixed production — code/template render 82% (10 shots, 177.5 s) + 3D render 15% (2 shots, 32.3 s) + still image with pan/zoom 3% (1 shot, 6.6 s), confidence 0.724. Voice 55% (female-leaning, ~271 Hz), music present at ~132.5 BPM, 41 unconfirmed SFX candidates.</p>
-<figure><img src="../assets/svg/en/mix2.svg" alt="Part 2 specs · decomposition" width="1600" height="900"><figcaption><b>Chart</b> Part 2 specs · decomposition</figcaption></figure>
+<figure><img class="svg-light" src="../assets/svg_light/en/mix2.svg" alt="Part 2 specs · decomposition" width="1600" height="900"><img class="svg-dark" src="../assets/svg_dark/en/mix2.svg" alt="Part 2 specs · decomposition" width="1600" height="900"><figcaption><b>Chart</b> Part 2 specs · decomposition</figcaption></figure>
 <div class="tablewrap"><table><thead><tr><th>#</th><th>Span</th><th>Length</th><th>Estimate</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:07</td><td>6.6s</td><td>still image + pan/zoom</td></tr><tr><td>02</td><td>00:07–00:09</td><td>2.6s</td><td>code render</td></tr><tr><td>03</td><td>00:09–00:46</td><td>36.5s</td><td>code render</td></tr><tr><td>04</td><td>00:46–00:46</td><td>0.6s</td><td>code render</td></tr><tr><td>05</td><td>00:46–00:55</td><td>8.6s</td><td>code render</td></tr><tr><td>06</td><td>00:55–01:30</td><td>35.3s</td><td>code render</td></tr><tr><td>07</td><td>01:30–02:07</td><td>37.0s</td><td>code render</td></tr><tr><td>08</td><td>02:07–02:40</td><td>32.2s</td><td>code render</td></tr><tr><td>09</td><td>02:40–02:42</td><td>2.0s</td><td>3D render</td></tr><tr><td>10</td><td>02:42–03:12</td><td>30.3s</td><td>3D render</td></tr><tr><td>11</td><td>03:12–03:21</td><td>9.2s</td><td>code render</td></tr><tr><td>12</td><td>03:21–03:30</td><td>8.5s</td><td>code render</td></tr><tr><td>13</td><td>03:30–03:36</td><td>6.8s</td><td>code render</td></tr></tbody></table></div>
 </section>
 <section id="s8"><h2><span class="num">11</span>Source</h2>

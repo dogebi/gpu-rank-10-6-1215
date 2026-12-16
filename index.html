@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ko" data-theme-default="dark">
+<html lang="ko" data-theme-default="light">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GPU 랭킹 TOP 10 · 완전판 — 대형 모델 기준 1~10위 (视频号 해부)</title>
 <meta name="description" content="治愈退休君 微信视频号 2부작 해부: 대형 모델(显存·带宽·算力) 기준 GPU 1~10위 — 1편 10~6위(2026-12-15) + 2편 5~1위(2026-12-16), 수치·가격·고품질 SVG 차트.">
-<meta name="theme-color" content="#f6f5fa" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0b14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ebf0ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111b22" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;}catch(e){}})();</script>
 <link rel="stylesheet" href="styles.css">
 <link rel="alternate" hreflang="ko" href="https://dogebi.github.io/gpu-rank-10-6-1215/">
@@ -48,7 +48,7 @@
 </div>
 <p class="small">수치는 두 영상의 화면 카드·아웃트로 출처 목록과 ffprobe·rea-video 측정값 기준입니다.</p>
 <figure class="cover-shot"><img src="assets/frames/f01.jpg" alt="1편 오프닝 — RTX 5090과 5개월 가격 추이 카드(¥50,000)" width="540" height="960"><figcaption><b>00:04</b> 1편 오프닝 — RTX 5090과 5개월 가격 추이 카드(¥50,000)</figcaption></figure>
-<figure><img src="assets/svg/ko/ranking.svg" alt="ranking" width="1600" height="1240"><figcaption><b>차트</b> 한눈에</figcaption></figure>
+<figure><img class="svg-light" src="assets/svg_light/ko/ranking.svg" alt="ranking" width="1600" height="1240"><img class="svg-dark" src="assets/svg_dark/ko/ranking.svg" alt="ranking" width="1600" height="1240"><figcaption><b>차트</b> 한눈에</figcaption></figure>
 </section>
 <section id="s2"><h2><span class="num">02</span>순위 기준</h2>
 <p>영상은 스스로 &#x27;기관 순위가 아니라 내 방식(我自己的排法 · 不是机构榜单)&#x27;이라고 밝힌다. 기준은 두 편 모두 같다. ① 显存多大 — 700억 파라미터 모델이 양자화 후 약 70 GB를 차지하니, 그걸 담을 수 있는가. ② 显存多快 — 초당 데이터 이동량이 답변 생성 속도(吐字快不快)를 좌우한다. ③ 算力 — 모델 학습과 동시 사용자 처리를 받치는다.</p>
@@ -83,8 +83,8 @@
 <article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">H200</span><strong class="fx-amount">$30k–40k</strong><span class="fx-pnote">3자 견적 · 美 수출 허가 후 字节·腾讯</span></div></article>
 <article class="fx-price-card"><div class="fx-tilt"><div class="fx-sheen" aria-hidden="true"></div><span class="fx-plan">B300</span><strong class="fx-amount">$53,800</strong><span class="fx-pnote">≈¥37万 · 지금 5090 약 7장 값</span></div></article>
 </div>
-<figure><img src="assets/svg/ko/speed.svg" alt="대역폭·용량·가격" width="1600" height="900"><figcaption><b>차트</b> 대역폭·용량·가격</figcaption></figure>
-<figure><img src="assets/svg/ko/memory.svg" alt="대역폭·용량·가격" width="1600" height="900"><figcaption><b>차트</b> 대역폭·용량·가격</figcaption></figure>
+<figure><img class="svg-light" src="assets/svg_light/ko/speed.svg" alt="대역폭·용량·가격" width="1600" height="900"><img class="svg-dark" src="assets/svg_dark/ko/speed.svg" alt="대역폭·용량·가격" width="1600" height="900"><figcaption><b>차트</b> 대역폭·용량·가격</figcaption></figure>
+<figure><img class="svg-light" src="assets/svg_light/ko/memory.svg" alt="대역폭·용량·가격" width="1600" height="900"><img class="svg-dark" src="assets/svg_dark/ko/memory.svg" alt="대역폭·용량·가격" width="1600" height="900"><figcaption><b>차트</b> 대역폭·용량·가격</figcaption></figure>
 <p class="small">수치는 각 영상 카드에 적힌 값입니다. H200·MI355X·昇腾 910C·RTX PRO 6000은 显存速度(대역폭) 카드가 제시되지 않아 차트에서 비웠습니다. 가격은 서로 다른 출처·시점의 인용이므로 단순 비교표로 읽지 않는 편이 좋습니다.</p>
 </section>
 <section id="s5"><h2><span class="num">07</span>화면 구성</h2>
@@ -101,13 +101,13 @@
 <section id="s7"><h2><span class="num">09</span>1편 스펙 · 분해</h2>
 <div class="tablewrap"><table class="plain"><tbody><tr><td>길이</td><td>261.4초 (4:21)</td></tr><tr><td>해상도 · fps</td><td>720×1280 (9:16) · 24fps</td></tr><tr><td>코덱 · 비트레이트</td><td>H.264 약 210 kbps + AAC 약 59 kbps 스테레오 48 kHz</td></tr><tr><td>파일 크기</td><td>8.9 MB (8,909,582 bytes)</td></tr><tr><td>공개</td><td>2026-12-15 09:41 · 微信视频号 · 治愈退休君</td></tr><tr><td>자막</td><td>화면 내장 중국어 자막 (별도 자막 트랙 없음)</td></tr><tr><td>원본 링크</td><td>weixin.qq.com/sph/A7OK0neKUF</td></tr><tr><td>해석기 표기</td><td>&#x27;1080p&#x27;(공유링크 해석기 라벨) — 실제 파일은 720×1280</td></tr></tbody></table></div>
 <p>rea-video decompose(--no-stems --no-asr --no-ocr --no-packaging): 12개 샷(평균 21.8초), 제작 혼합 — 코드/템플릿 렌더 97%(11샷, 252.4초) + 3D 렌더 3%(1샷, 9.0초), confidence 0.761. 음성 57%(여성 성향 약 267 Hz), 음악 있음 약 132.5 BPM, 효과음 후보 34개(미확정).</p>
-<figure><img src="assets/svg/ko/mix.svg" alt="1편 스펙 · 분해" width="1600" height="900"><figcaption><b>차트</b> 1편 스펙 · 분해</figcaption></figure>
+<figure><img class="svg-light" src="assets/svg_light/ko/mix.svg" alt="1편 스펙 · 분해" width="1600" height="900"><img class="svg-dark" src="assets/svg_dark/ko/mix.svg" alt="1편 스펙 · 분해" width="1600" height="900"><figcaption><b>차트</b> 1편 스펙 · 분해</figcaption></figure>
 <div class="tablewrap"><table><thead><tr><th>#</th><th>구간</th><th>길이</th><th>추정 (confidence)</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:09</td><td>9.0s</td><td>3D 렌더 57% (낮음)</td></tr><tr><td>02</td><td>00:09–01:24</td><td>75.2s</td><td>코드 렌더 82%</td></tr><tr><td>03</td><td>01:24–01:28</td><td>4.0s</td><td>코드 렌더 80%</td></tr><tr><td>04</td><td>01:28–02:10</td><td>42.0s</td><td>코드 렌더 73%</td></tr><tr><td>05</td><td>02:10–02:46</td><td>36.0s</td><td>코드 렌더 89%</td></tr><tr><td>06</td><td>02:46–02:55</td><td>9.3s</td><td>코드 렌더 50% (낮음)</td></tr><tr><td>07</td><td>02:55–03:14</td><td>18.8s</td><td>코드 렌더 76%</td></tr><tr><td>08</td><td>03:14–03:22</td><td>8.3s</td><td>코드 렌더 66%</td></tr><tr><td>09</td><td>03:22–03:52</td><td>29.7s</td><td>코드 렌더 68%</td></tr><tr><td>10</td><td>03:52–04:08</td><td>16.0s</td><td>코드 렌더 79%</td></tr><tr><td>11</td><td>04:08–04:15</td><td>6.9s</td><td>코드 렌더 85%</td></tr><tr><td>12</td><td>04:15–04:21</td><td>6.2s</td><td>코드 렌더 63%</td></tr></tbody></table></div>
 </section>
 <section id="s7b"><h2><span class="num">10</span>2편 스펙 · 분해</h2>
 <div class="tablewrap"><table class="plain"><tbody><tr><td>길이</td><td>216.4초 (3:37)</td></tr><tr><td>해상도 · fps</td><td>1080×1920 (9:16) · 24fps</td></tr><tr><td>코덱 · 비트레이트</td><td>H.264 + AAC 스테레오 48 kHz · 전체 약 350 kbps</td></tr><tr><td>파일 크기</td><td>9.5 MB (9,476,473 bytes)</td></tr><tr><td>공개</td><td>2026-12-16 09:20 · 微信视频号 · 治愈退休君</td></tr><tr><td>자막</td><td>화면 내장 중국어 자막 (별도 자막 트랙 없음)</td></tr><tr><td>원본 링크</td><td>weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG (동일)</td></tr><tr><td>해석기 표기</td><td>&#x27;1080p&#x27; — 실제 파일 1080×1920</td></tr></tbody></table></div>
 <p>rea-video decompose(--no-stems --no-asr --no-ocr --no-packaging): 13개 샷(평균 16.6초), 제작 혼합 — 코드/템플릿 렌더 82%(10샷, 177.5초) + 3D 렌더 15%(2샷, 32.3초) + 정지 이미지·줌 3%(1샷, 6.6초), confidence 0.724. 음성 55%(여성 성향 약 271 Hz), 음악 있음 약 132.5 BPM, 효과음 후보 41개(미확정).</p>
-<figure><img src="assets/svg/ko/mix2.svg" alt="2편 스펙 · 분해" width="1600" height="900"><figcaption><b>차트</b> 2편 스펙 · 분해</figcaption></figure>
+<figure><img class="svg-light" src="assets/svg_light/ko/mix2.svg" alt="2편 스펙 · 분해" width="1600" height="900"><img class="svg-dark" src="assets/svg_dark/ko/mix2.svg" alt="2편 스펙 · 분해" width="1600" height="900"><figcaption><b>차트</b> 2편 스펙 · 분해</figcaption></figure>
 <div class="tablewrap"><table><thead><tr><th>#</th><th>구간</th><th>길이</th><th>추정</th></tr></thead><tbody><tr><td>01</td><td>00:00–00:07</td><td>6.6s</td><td>정지 이미지 + 줌</td></tr><tr><td>02</td><td>00:07–00:09</td><td>2.6s</td><td>코드 렌더</td></tr><tr><td>03</td><td>00:09–00:46</td><td>36.5s</td><td>코드 렌더</td></tr><tr><td>04</td><td>00:46–00:46</td><td>0.6s</td><td>코드 렌더</td></tr><tr><td>05</td><td>00:46–00:55</td><td>8.6s</td><td>코드 렌더</td></tr><tr><td>06</td><td>00:55–01:30</td><td>35.3s</td><td>코드 렌더</td></tr><tr><td>07</td><td>01:30–02:07</td><td>37.0s</td><td>코드 렌더</td></tr><tr><td>08</td><td>02:07–02:40</td><td>32.2s</td><td>코드 렌더</td></tr><tr><td>09</td><td>02:40–02:42</td><td>2.0s</td><td>3D 렌더</td></tr><tr><td>10</td><td>02:42–03:12</td><td>30.3s</td><td>3D 렌더</td></tr><tr><td>11</td><td>03:12–03:21</td><td>9.2s</td><td>코드 렌더</td></tr><tr><td>12</td><td>03:21–03:30</td><td>8.5s</td><td>코드 렌더</td></tr><tr><td>13</td><td>03:30–03:36</td><td>6.8s</td><td>코드 렌더</td></tr></tbody></table></div>
 </section>
 <section id="s8"><h2><span class="num">11</span>출처</h2>
