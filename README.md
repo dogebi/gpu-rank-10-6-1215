@@ -10,7 +10,8 @@
 
 - `scripts/build.py` — 4개 언어 index.html 생성 (10섹션: 1편/2편·차트·스펙)
 - `scripts/make_gpu_svgs.py` — 고품질 SVG: `ranking`(1~10위 보드) · `speed`(대역폭 사다리) · `memory`(VRAM 사다리)
-- 1~5위 제품 이미지 = 영상(AHCsiZntwd)에서 캡처한 실제 스틸 `assets/frames/p01..p09.jpg`
+- 1~5위 제품 이미지 = 영상(AHCsiZntwd) 원본 해상도(1080×1920) 스틸 `assets/frames/p01..p12.jpg`
+- 1→10위 비교 섹션(`scmp`): 대형 그리드 `assets/frames/t01..t10.jpg` (1~5위 1080×1920, 6~10위 720×1280) + 10행 비교표(강점·약점)
 - `charts.json` + 스킬 `make_svgs.py` — `mix`(1편) · `mix2`(2편) 제작 혼합 차트
 - `styles.css`(FileOS 다크/라이트) · `theme.js` — 테마 토글
 - `assets/frames/` — 영상 스틸 · `assets/svg/<lang>/` — SVG
