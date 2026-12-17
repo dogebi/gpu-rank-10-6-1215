@@ -60,10 +60,10 @@
         "ja": "制作手法の推定"
       },
       "sub": {
-        "ko": "rea-video decompose · 12개 샷 · 261.4초",
-        "en": "rea-video decompose · 12 shots · 261.4 s",
-        "zh": "rea-video decompose · 12 个镜头 · 261.4 秒",
-        "ja": "rea-video decompose · 12 ショット · 261.4 秒"
+        "ko": "샷 분해 · 12개 샷 · 261.4초",
+        "en": "shot decomposition · 12 shots · 261.4 s",
+        "zh": "镜头分解 · 12 个镜头 · 261.4 秒",
+        "ja": "ショット分解 · 12 ショット · 261.4 秒"
       },
       "rows": [
         {
@@ -112,10 +112,10 @@
         "ja": "下編の制作手法推定"
       },
       "sub": {
-        "ko": "rea-video decompose · 13개 샷 · 216.4초",
-        "en": "rea-video decompose · 13 shots · 216.4 s",
-        "zh": "rea-video decompose · 13 镜 · 216.4 秒",
-        "ja": "rea-video decompose · 13 ショット · 216.4 秒"
+        "ko": "샷 분해 · 13개 샷 · 216.4초",
+        "en": "shot decomposition · 13 shots · 216.4 s",
+        "zh": "镜头分解 · 13 镜 · 216.4 秒",
+        "ja": "ショット分解 · 13 ショット · 216.4 秒"
       },
       "rows": [
         {

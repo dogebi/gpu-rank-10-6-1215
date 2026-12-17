@@ -18,7 +18,7 @@
 - `styles.css`(FileOS 다크/라이트) · `theme.js` — 테마 토글
 - `fx.js` — 인터랙션 레이어: 페이지 페이드/슬라이드 전환(0.3s)·GPU 카드 쉐어드 엘리먼트 상세 오버레이·#s2 기준 3단계 핀 스크롤텔링·#scmp 카드 데스크톱 핀 가로 스크롤(모바일 세로 목록)·마그네틱 CTA(최대 10px)·데스크톱 원형 커서·요금 카드 3D 틸트(±10°)와 반사광·10개 카드 모두 열람 시 상단 컨페티 2초(모션 감소 시 생략)
 - `assets/frames/` — 영상 스틸 · `assets/svg/<lang>/` — SVG
-- `src/`·`out/`·`out2/` 은 gitignore (원본 mp4와 rea-video 작업물 비배포)
+- `src/`·`out/`·`out2/` 은 gitignore (원본 mp4와 분석 작업물 비배포)
 
 ## 갱신
 

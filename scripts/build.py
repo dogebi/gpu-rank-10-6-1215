@@ -27,7 +27,7 @@ T = {
  "s1": {"h": "한눈에",
    "p": "어두운 무대에 금색으로 빛나는 3D 분해도, 상단 왼쪽의 '第 N 名 + 제품명', 하단 큰 자막, 그리고 숫자 카드가 반복되는 시리즈. 1편은 '一张 RTX 5090，5 个月从 2 万涨到 5 万，可按跑大模型的能力排，它只能排第十'으로 시작해 10~6위를, 2편은 '上期排第六的 H100…到了前五名，它连上场的资格都没有'으로 시작해 5~1위를 다룬다. 아웃트로의 '今年前五' 표: 1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT.",
    "k": [["10개", "전체 순위 1~10위 (2부작)"], ["22 TB/s", "Rubin — 5090의 12배"], ["288 GB", "Rubin · B300 · MI355X 공통 显存"], ["16,000+", "H100 — Meta Llama 3.1 학습 규모"]],
-   "note": "수치는 두 영상의 화면 카드·아웃트로 출처 목록과 ffprobe·rea-video 측정값 기준입니다.",
+   "note": "수치는 두 영상의 화면 카드·아웃트로 출처 목록과 ffprobe·샷 분석 측정값 기준입니다.",
    "cover": ["f01.jpg", "00:04", "1편 오프닝 — RTX 5090과 5개월 가격 추이 카드(¥50,000)"]},
  "s2": {"h": "순위 기준",
    "p": "영상은 스스로 '기관 순위가 아니라 내 방식(我自己的排法 · 不是机构榜单)'이라고 밝힌다. 기준은 두 편 모두 같다. ① 显存多大 — 700억 파라미터 모델이 양자화 후 약 70 GB를 차지하니, 그걸 담을 수 있는가. ② 显存多快 — 초당 데이터 이동량이 답변 생성 속도(吐字快不快)를 좌우한다. ③ 算力 — 모델 학습과 동시 사용자 처리를 받치는다.",
@@ -129,7 +129,7 @@ T = {
      "제품 소개 — 금색 분해도 + 01/02 라벨·리더 라인 + 상단 '第 N 名' 헤더",
      "수치 카드 — 950DT vs H100 비교표 · 1024张 초노드 도트 · H200 显存 bar · 字节/腾讯 카드 · MI355X '硬件/软件' 카드 · B300 '算力 1.5倍' bar · Rubin 타임라인·구매 카드",
      "아웃트로 — 2편 '今年前五' 표와 '明年的第一名，还会是英伟达吗？' 질문, 资料出处 목록"],
-   "p2": "rea-video는 1편을 12개 샷(평균 21.8초), 2편을 13개 샷(평균 16.6초)으로 잘랐고 대부분 정지 카메라 + 디졸브다. 2편은 해상도가 1080×1920으로 올라간다. 두 편 아웃트로 모두 '画面里的显卡是 AI 生成的示意图，不是实拍'이라고 적어 화면 속 제품 그래픽이 AI 생성 모식도임을 밝힌다.",
+   "p2": "자동 샷 분석은 1편을 12개 샷(평균 21.8초), 2편을 13개 샷(평균 16.6초)으로 잘랐고 대부분 정지 카메라 + 디졸브다. 2편은 해상도가 1080×1920으로 올라간다. 두 편 아웃트로 모두 '画面里的显卡是 AI 生成的示意图，不是实拍'이라고 적어 화면 속 제품 그래픽이 AI 생성 모식도임을 밝힌다.",
    "strip": [
      ["f08.jpg", "02:00", "1편 9위 DGX Spark — 273 GB vs 1.8 TB 비교 카드"],
      ["f10.jpg", "02:40", "1편 8위 RTX PRO 6000 — $8,000 → $16,000 카드"],
@@ -150,7 +150,7 @@ T = {
      "공개 자료 의존 — 昇腾 950DT는 '按华为公布的数字'이고 올해 4분기 출시 예정, 昇腾 910C 가격은 华为未公开",
      "2편의 조건부 숫자 — B300 算力 1.5倍는 '按英伟达公布的数字', Rubin 22 TB/s는 '英伟达初步数据', Rubin 타임라인(1月投产→8月出货→10月云上线)은 Thunder Compute 인용",
      "주관·미확인 주장 — MI355X '短板在软件'는 '我自己的看法', H200 '美国批了出口 · 字节·腾讯 ≈1万张'은 Tom's Hardware 인용",
-     "자동 분석의 한계 — rea-video의 제작 방식 비율은 픽셀 통계 기반 추정(VLM 미사용, 1편 0.761 · 2편 0.724)이라 제작자가 밝힌 'AI 생성 모식도'와 분류 체계가 다름"],
+     "자동 분석의 한계 — 자동 분석의 제작 방식 비율은 픽셀 통계 기반 추정(VLM 미사용, 1편 0.761 · 2편 0.724)이라 제작자가 밝힌 'AI 생성 모식도'와 분류 체계가 다름"],
    },
  "s7": {"h": "1편 스펙 · 분해",
    "rows": [
@@ -163,7 +163,7 @@ T = {
      ["원본 링크", "weixin.qq.com/sph/A7OK0neKUF"],
      ["해석기 표기", "'1080p'(공유링크 해석기 라벨) — 실제 파일은 720×1280"],
    ],
-   "p2": "rea-video decompose(--no-stems --no-asr --no-ocr --no-packaging): 12개 샷(평균 21.8초), 제작 혼합 — 코드/템플릿 렌더 97%(11샷, 252.4초) + 3D 렌더 3%(1샷, 9.0초), confidence 0.761. 음성 57%(여성 성향 약 267 Hz), 음악 있음 약 132.5 BPM, 효과음 후보 34개(미확정).",
+   "p2": "샷 분해(--no-stems --no-asr --no-ocr --no-packaging): 12개 샷(평균 21.8초), 제작 혼합 — 코드/템플릿 렌더 97%(11샷, 252.4초) + 3D 렌더 3%(1샷, 9.0초), confidence 0.761. 음성 57%(여성 성향 약 267 Hz), 음악 있음 약 132.5 BPM, 효과음 후보 34개(미확정).",
    "chart": "mix",
    "th2": ["#", "구간", "길이", "추정 (confidence)"],
    "tr2": [
@@ -191,7 +191,7 @@ T = {
      ["원본 링크", "weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG (동일)"],
      ["해석기 표기", "'1080p' — 실제 파일 1080×1920"],
    ],
-   "p2": "rea-video decompose(--no-stems --no-asr --no-ocr --no-packaging): 13개 샷(평균 16.6초), 제작 혼합 — 코드/템플릿 렌더 82%(10샷, 177.5초) + 3D 렌더 15%(2샷, 32.3초) + 정지 이미지·줌 3%(1샷, 6.6초), confidence 0.724. 음성 55%(여성 성향 약 271 Hz), 음악 있음 약 132.5 BPM, 효과음 후보 41개(미확정).",
+   "p2": "샷 분해(--no-stems --no-asr --no-ocr --no-packaging): 13개 샷(평균 16.6초), 제작 혼합 — 코드/템플릿 렌더 82%(10샷, 177.5초) + 3D 렌더 15%(2샷, 32.3초) + 정지 이미지·줌 3%(1샷, 6.6초), confidence 0.724. 음성 55%(여성 성향 약 271 Hz), 음악 있음 약 132.5 BPM, 효과음 후보 41개(미확정).",
    "chart": "mix2",
    "th2": ["#", "구간", "길이", "추정"],
    "tr2": [
@@ -211,7 +211,7 @@ T = {
    ]},
  "s8": {"h": "출처",
    "p": "두 영상과 그래픽의 권리는 채널 治愈退休君에게 있다. 이 페이지는 수치와 화면을 인용한 해부 노트이며 원본 mp4를 호스팅하지 않는다. 권리자 요청 시 내린다.",
-   "p2": "분석: 视频号 공유 링크 해석(공개 API) · ffprobe · rea-video decompose · 영상 화면과 아웃트로 출처 목록. SVG 차트·제품 카드는 영상 화면의 수치를 벡터로 다시 그린 것(원본 픽셀 복사 아님).",
+   "p2": "분석: 视频号 공유 링크 해석(공개 API) · ffprobe · 샷 분해 · 영상 화면과 아웃트로 출처 목록. SVG 차트·제품 카드는 영상 화면의 수치를 벡터로 다시 그린 것(원본 픽셀 복사 아님).",
    "links": [["1편 — 显卡 TOP 10 · 上集 (10~6위)", VIDEO], ["2편 — 显卡 TOP 10 · 下集 (5~1위)", VIDEO2]],
    "ul_title": "두 영상 아웃트로에 적힌 资料出处",
    "ul": [
@@ -224,7 +224,7 @@ T = {
      "IntuitionLabs 2026-12-03 (价格、租用价)",
      "Thunder Compute 2026-12 (Rubin、昇腾还差参数)",
    ]},
- "footer": ["원본: 治愈退休君 · 微信视频号, 2026-12-15 / 12-16", "분석: ffmpeg · rea-video"],
+ "footer": ["원본: 治愈退休君 · 微信视频号, 2026-12-15 / 12-16", "분석: ffmpeg"],
  "srcnote": "원본 영상과 화면의 권리는 채널 治愈退休君에게 있습니다. 인용 목적의 해부 노트이며 원본 mp4는 배포하지 않습니다.",
 },
 "en": {
@@ -243,7 +243,7 @@ T = {
  "s1": {"h": "At a glance",
    "p": "Gold-lit 3D exploded hardware renders over a near-black stage, '第 N 名 + product name' top-left, large Chinese captions at the bottom, numeric cards in between. Part 1 opens with '一张 RTX 5090，5 个月从 2 万涨到 5 万，可按跑大模型的能力排，它只能排第十' and covers 10th–6th; part 2 opens with '上期排第六的 H100…到了前五名，它连上场的资格都没有' and covers 5th–1st. The outro's '今年前五' table: 1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT.",
    "k": [["10", "whole ranking, two parts"], ["22 TB/s", "Rubin — 12× the RTX 5090"], ["288 GB", "VRAM shared by Rubin · B300 · MI355X"], ["16,000+", "H100 GPUs — Meta's Llama 3.1 training run"]],
-   "note": "Figures come from the on-screen cards and outro source lists, plus ffprobe and rea-video measurements.",
+   "note": "Figures come from the on-screen cards and outro source lists, plus ffprobe and automated shot measurements.",
    "cover": ["f01.jpg", "00:04", "Part 1 opening — RTX 5090 and the five-month price chart (¥50,000)"]},
  "s2": {"h": "Ranking criteria",
    "p": "The video states outright that this is 'not an agency list, my own ranking' (我自己的排法 · 不是机构榜单). The same three axes apply to both parts: 01 how much VRAM (显存多大) — enough to hold a 70B-parameter model at roughly 70 GB after compression; 02 how fast the VRAM moves data (显存多快) — bytes per second drive tokens per second (吐字快不快); 03 compute (算力) — for training and serving many users at once.",
@@ -345,7 +345,7 @@ T = {
      "Product shot — gold exploded render with 01/02 labels, leader lines and the 第 N 名 header",
      "Numeric cards — 950DT vs H100 table · 1,024-unit supernode dot matrix · H200 VRAM bar · 字节/腾讯 card · MI355X hardware/software card · B300 compute 1.5× bar · Rubin timeline and purchase card",
      "Outro — part 2's '今年前五' table and '明年的第一名，还会是英伟达吗？' question, then the source list"],
-   "p2": "rea-video cuts part 1 into 12 shots (21.8 s average) and part 2 into 13 shots (16.6 s average), mostly static camera with dissolves; part 2 is 1080×1920. Both outtros state '画面里的显卡是 AI 生成的示意图，不是实拍' — the hardware graphics are AI-generated illustrations.",
+   "p2": "automated shot analysis cuts part 1 into 12 shots (21.8 s average) and part 2 into 13 shots (16.6 s average), mostly static camera with dissolves; part 2 is 1080×1920. Both outtros state '画面里的显卡是 AI 生成的示意图，不是实拍' — the hardware graphics are AI-generated illustrations.",
    "strip": [
      ["f08.jpg", "02:00", "Part 1, 9th DGX Spark — 273 GB vs 1.8 TB card"],
      ["f10.jpg", "02:40", "Part 1, 8th RTX PRO 6000 — $8,000 → $16,000 card"],
@@ -366,7 +366,7 @@ T = {
      "Public figures only — Ascend 950DT is '按华为公布的数字' and due Q4 this year; Ascend 910C price is 华为未公开",
      "Conditional numbers in part 2 — B300 1.5× compute is '按英伟达公布的数字', Rubin 22 TB/s is '英伟达初步数据', and the Rubin timeline (Jan production → Aug shipments → Oct cloud) cites Thunder Compute",
      "Opinion and unverified claims — MI355X '短板在软件' is '我自己的看法'; H200 '美国批了出口 · 字节·腾讯 ≈1万张' cites Tom's Hardware",
-     "Automated estimate limits — rea-video's production mix is inferred from pixel statistics (no VLM, confidence 0.761 / 0.724), which does not map one-to-one onto the creator's 'AI illustration' statement"],
+     "Automated estimate limits — the production mix is inferred from pixel statistics (no VLM, confidence 0.761 / 0.724), which does not map one-to-one onto the creator's 'AI illustration' statement"],
    },
  "s7": {"h": "Part 1 specs · decomposition",
    "rows": [
@@ -379,7 +379,7 @@ T = {
      ["Source link", "weixin.qq.com/sph/A7OK0neKUF"],
      ["Resolver label", "'1080p' on the share-link resolver — the actual file is 720×1280"],
    ],
-   "p2": "rea-video decompose (--no-stems --no-asr --no-ocr --no-packaging): 12 shots (21.8 s average), mixed production — code/template render 97% (11 shots, 252.4 s) + 3D render 3% (1 shot, 9.0 s), confidence 0.761. Voice 57% (female-leaning, ~267 Hz), music present at ~132.5 BPM, 34 unconfirmed SFX candidates.",
+   "p2": "shot decomposition (--no-stems --no-asr --no-ocr --no-packaging): 12 shots (21.8 s average), mixed production — code/template render 97% (11 shots, 252.4 s) + 3D render 3% (1 shot, 9.0 s), confidence 0.761. Voice 57% (female-leaning, ~267 Hz), music present at ~132.5 BPM, 34 unconfirmed SFX candidates.",
    "chart": "mix",
    "th2": ["#", "Span", "Length", "Estimate (confidence)"],
    "tr2": [
@@ -407,7 +407,7 @@ T = {
      ["Source link", "weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG (identical)"],
      ["Resolver label", "'1080p' — the actual file is 1080×1920"],
    ],
-   "p2": "rea-video decompose (--no-stems --no-asr --no-ocr --no-packaging): 13 shots (16.6 s average), mixed production — code/template render 82% (10 shots, 177.5 s) + 3D render 15% (2 shots, 32.3 s) + still image with pan/zoom 3% (1 shot, 6.6 s), confidence 0.724. Voice 55% (female-leaning, ~271 Hz), music present at ~132.5 BPM, 41 unconfirmed SFX candidates.",
+   "p2": "shot decomposition (--no-stems --no-asr --no-ocr --no-packaging): 13 shots (16.6 s average), mixed production — code/template render 82% (10 shots, 177.5 s) + 3D render 15% (2 shots, 32.3 s) + still image with pan/zoom 3% (1 shot, 6.6 s), confidence 0.724. Voice 55% (female-leaning, ~271 Hz), music present at ~132.5 BPM, 41 unconfirmed SFX candidates.",
    "chart": "mix2",
    "th2": ["#", "Span", "Length", "Estimate"],
    "tr2": [
@@ -427,7 +427,7 @@ T = {
    ]},
  "s8": {"h": "Source",
    "p": "Rights in both videos and their graphics belong to 治愈退休君. This page is a teardown quoting figures and frames and does not host either mp4. It will be removed on request.",
-   "p2": "Analysis: WeChat Channels share-link resolver (public API) · ffprobe · rea-video decompose · on-screen cards and outro source lists. SVG charts and product cards redraw the on-screen figures as vectors (not pixel copies).",
+   "p2": "Analysis: WeChat Channels share-link resolver (public API) · ffprobe · shot decomposition · on-screen cards and outro source lists. SVG charts and product cards redraw the on-screen figures as vectors (not pixel copies).",
    "links": [["Part 1 — 显卡 TOP 10 · 上集 (10th–6th)", VIDEO], ["Part 2 — 显卡 TOP 10 · 下集 (5th–1st)", VIDEO2]],
    "ul_title": "资料出处 listed in both videos' outros",
    "ul": [
@@ -440,7 +440,7 @@ T = {
      "IntuitionLabs 2026-12-03 (prices, rental rates)",
      "Thunder Compute 2026-12 (Rubin, Ascend parameters)",
    ]},
- "footer": ["Source: 治愈退休君 · WeChat Channels, 2026-12-15 / 12-16", "Analysis: ffmpeg · rea-video"],
+ "footer": ["Source: 治愈退休君 · WeChat Channels, 2026-12-15 / 12-16", "Analysis: ffmpeg"],
  "srcnote": "Rights in the videos and frames belong to the channel 治愈退休君. This teardown quotes them and does not host the mp4s.",
 },
 "zh": {
@@ -459,7 +459,7 @@ T = {
  "s1": {"h": "概览",
    "p": "黑底舞台上悬浮金色发光的 3D 分解图，左上角「第 N 名 + 产品名」，底部大号中文字幕，中间穿插数字卡片。上集开头「一张 RTX 5090，5 个月从 2 万涨到 5 万，可按跑大模型的能力排，它只能排第十」讲 10～6 名；下集开头「上期排第六的 H100…到了前五名，它连上场的资格都没有」讲 5～1 名。片尾「今年前五」表：1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT。",
    "k": [["10 款", "完整排名 1～10 名（两集）"], ["22 TB/s", "Rubin — 5090 的 12 倍"], ["288 GB", "Rubin · B300 · MI355X 共同显存"], ["16,000+", "H100 — Meta Llama 3.1 训练规模"]],
-   "note": "数字来自两集画面卡片、片尾来源列表、ffprobe 与 rea-video 测量。",
+   "note": "数字来自两集画面卡片、片尾来源列表、ffprobe 与自动镜头分析测量。",
    "cover": ["f01.jpg", "00:04", "上集开场 — RTX 5090 与五个月价格走势卡（¥50,000）"]},
  "s2": {"h": "排名标准",
    "p": "视频自己说明「我自己的排法 · 不是机构榜单」。两集标准相同：01 显存多大——700 亿参数模型压缩后约 70 GB，装不装得下；02 显存多快——每秒搬多少数据，决定吐字快不快；03 算力——训练模型、同时接很多人。",
@@ -561,7 +561,7 @@ T = {
      "产品段 — 金色分解图 + 01/02 标注与引线 + 左上「第 N 名」标题",
      "数字卡 — 950DT vs H100 对比表 · 1024 张超节点点阵 · H200 显存条形 · 字节/腾讯卡 · MI355X「硬件/软件」卡 · B300「算力 1.5 倍」条 · Rubin 时间线与购买卡",
      "片尾 — 下集「今年前五」表与「明年的第一名，还会是英伟达吗？」提问，随后是 资料出处 列表"],
-   "p2": "rea-video 把上集切成 12 个镜头（平均 21.8 秒），下集切成 13 个镜头（平均 16.6 秒），多为固定机位加叠化；下集分辨率升到 1080×1920。两集片尾都写着「画面里的显卡是 AI 生成的示意图，不是实拍」。",
+   "p2": "自动镜头分析把上集切成 12 个镜头（平均 21.8 秒），下集切成 13 个镜头（平均 16.6 秒），多为固定机位加叠化；下集分辨率升到 1080×1920。两集片尾都写着「画面里的显卡是 AI 生成的示意图，不是实拍」。",
    "strip": [
      ["f08.jpg", "02:00", "上集 第 9 名 DGX Spark — 273 GB vs 1.8 TB 对比卡"],
      ["f10.jpg", "02:40", "上集 第 8 名 RTX PRO 6000 — $8,000 → $16,000 卡片"],
@@ -582,7 +582,7 @@ T = {
      "依赖公开资料 — 昇腾 950DT「按华为公布的数字」且今年第四季度才上市，昇腾 910C 价格标为 华为未公开",
      "下集的条件性数字 — B300 算力 1.5 倍「按英伟达公布的数字」，Rubin 22 TB/s 为「英伟达初步数据」，Rubin 时间线（1 月投产→8 月出货→10 月云上线）引用 Thunder Compute",
      "主观与未核实 — MI355X「短板在软件」是「我自己的看法」，H200「美国批了出口 · 字节·腾讯 ≈1 万张」引用 Tom's Hardware",
-     "自动分析的边界 — rea-video 的制作方式比例基于像素统计（未用 VLM，上集 0.761 / 下集 0.724），其「3D/代码」标签与创作者自述的「AI 示意图」不是同一套口径"],
+     "自动分析的边界 — 自动分析的制作方式比例基于像素统计（未用 VLM，上集 0.761 / 下集 0.724），其「3D/代码」标签与创作者自述的「AI 示意图」不是同一套口径"],
    },
  "s7": {"h": "上集规格 · 分解",
    "rows": [
@@ -595,7 +595,7 @@ T = {
      ["原始链接", "weixin.qq.com/sph/A7OK0neKUF"],
      ["解析器标注", "「1080p」（分享链接解析器标签）— 实际文件为 720×1280"],
    ],
-   "p2": "rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：12 个镜头（平均 21.8 秒），混合制作 — 代码/模板渲染 97%（11 镜，252.4 秒）+ 3D 渲染 3%（1 镜，9.0 秒），confidence 0.761。人声占 57%（偏女声，约 267 Hz），有音乐，约 132.5 BPM，未确认音效候选 34 个。",
+   "p2": "镜头分解（--no-stems --no-asr --no-ocr --no-packaging）：12 个镜头（平均 21.8 秒），混合制作 — 代码/模板渲染 97%（11 镜，252.4 秒）+ 3D 渲染 3%（1 镜，9.0 秒），confidence 0.761。人声占 57%（偏女声，约 267 Hz），有音乐，约 132.5 BPM，未确认音效候选 34 个。",
    "chart": "mix",
    "th2": ["#", "区间", "长度", "推测（confidence）"],
    "tr2": [
@@ -623,7 +623,7 @@ T = {
      ["原始链接", "weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG（同一视频）"],
      ["解析器标注", "「1080p」— 实际文件 1080×1920"],
    ],
-   "p2": "rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：13 个镜头（平均 16.6 秒），混合制作 — 代码/模板渲染 82%（10 镜，177.5 秒）+ 3D 渲染 15%（2 镜，32.3 秒）+ 静态图推拉 3%（1 镜，6.6 秒），confidence 0.724。人声占 55%（偏女声，约 271 Hz），有音乐，约 132.5 BPM，未确认音效候选 41 个。",
+   "p2": "镜头分解（--no-stems --no-asr --no-ocr --no-packaging）：13 个镜头（平均 16.6 秒），混合制作 — 代码/模板渲染 82%（10 镜，177.5 秒）+ 3D 渲染 15%（2 镜，32.3 秒）+ 静态图推拉 3%（1 镜，6.6 秒），confidence 0.724。人声占 55%（偏女声，约 271 Hz），有音乐，约 132.5 BPM，未确认音效候选 41 个。",
    "chart": "mix2",
    "th2": ["#", "区间", "长度", "推测"],
    "tr2": [
@@ -643,7 +643,7 @@ T = {
    ]},
  "s8": {"h": "来源",
    "p": "两集视频与画面的权利归频道 治愈退休君所有。本页是引用数字与画面的拆解笔记，不托管原 mp4。权利方要求即下架。",
-   "p2": "分析工具：视频号分享链接解析（公开 API）· ffprobe · rea-video decompose · 画面卡片与片尾来源列表。SVG 图表与产品卡按画面数字重绘为矢量图（非像素复制）。",
+   "p2": "分析工具：视频号分享链接解析（公开 API）· ffprobe · 镜头分解 · 画面卡片与片尾来源列表。SVG 图表与产品卡按画面数字重绘为矢量图（非像素复制）。",
    "links": [["上集 — 显卡 TOP 10 · 上集（10～6 名）", VIDEO], ["下集 — 显卡 TOP 10 · 下集（5～1 名）", VIDEO2]],
    "ul_title": "两集片尾列出的 资料出处",
    "ul": [
@@ -656,7 +656,7 @@ T = {
      "IntuitionLabs 2026-12-03（价格、租用价）",
      "Thunder Compute 2026-12（Rubin、昇腾还差参数）",
    ]},
- "footer": ["原视频：治愈退休君 · 微信视频号, 2026-12-15 / 12-16", "分析：ffmpeg · rea-video"],
+ "footer": ["原视频：治愈退休君 · 微信视频号, 2026-12-15 / 12-16", "分析：ffmpeg"],
  "srcnote": "原视频与画面的权利归频道 治愈退休君所有。本页为引用性拆解笔记，不托管原 mp4。",
 },
 "ja": {
@@ -675,7 +675,7 @@ T = {
  "s1": {"h": "概要",
    "p": "黒に近い舞台に浮かぶ金色の 3D 分解図、左上の「第 N 名 + 製品名」、下部の大きな中国語字幕、間に数値カード。上編は「一张 RTX 5090，5 个月从 2 万涨到 5 万，可按跑大模型的能力排，它只能排第十」で始まり 10〜6 位、下編は「上期排第六的 H100…到了前五名，它连上场的资格都没有」で始まり 5〜1 位を扱う。エンディングの「今年前五」表：1 Rubin · 2 B300 · 3 MI355X · 4 H200 · 5 昇腾 950DT。",
    "k": [["10 製品", "全順位 1〜10 位（2 本）"], ["22 TB/s", "Rubin — 5090 の 12 倍"], ["288 GB", "Rubin · B300 · MI355X 共通の VRAM"], ["16,000+", "H100 — Meta Llama 3.1 学習規模"]],
-   "note": "数値は 2 本の画面カード・エンディングの出典リスト・ffprobe・rea-video の計測による。",
+   "note": "数値は 2 本の画面カード・エンディングの出典リスト・ffprobe・自動ショット分析の計測による。",
    "cover": ["f01.jpg", "00:04", "上編の冒頭 — RTX 5090 と 5 か月の価格チャート（¥50,000）"]},
  "s2": {"h": "順位の基準",
    "p": "動画は「機関のランキングではなく自分なりの並べ方（我自己的排法 · 不是机构榜单）」と明言する。基準は 2 本共通。01 显存多大 — 700 億パラメータのモデルは量子化後およそ 70 GB、それを載せられるか。02 显存多快 — 1 秒に運べるデータ量が回答生成の速さ（吐字快不快）を決める。03 算力 — 学習と同時接続を支える力。",
@@ -777,7 +777,7 @@ T = {
      "製品パート — 金色の分解図＋01/02 ラベルと引き出し線＋左上「第 N 名」",
      "数値カード — 950DT vs H100 比較表・1024 枚超ノードのドット・H200 VRAM バー・字節/騰訊カード・MI355X「ハード/ソフト」カード・B300「演算 1.5 倍」バー・Rubin タイムラインと購入カード",
      "エンディング — 下編「今年前五」表と「明年的第一名，还会是英伟达吗？」の問い、続いて 资料出处 リスト"],
-   "p2": "rea-video は上編を 12 ショット（平均 21.8 秒）、下編を 13 ショット（平均 16.6 秒）に分け、多くは固定カメラ＋ディゾルブ。下編は 1080×1920 になる。両方のエンディングに「画面里的显卡是 AI 生成的示意图，不是实拍」と記されている。",
+   "p2": "自動ショット分析は上編を 12 ショット（平均 21.8 秒）、下編を 13 ショット（平均 16.6 秒）に分け、多くは固定カメラ＋ディゾルブ。下編は 1080×1920 になる。両方のエンディングに「画面里的显卡是 AI 生成的示意图，不是实拍」と記されている。",
    "strip": [
      ["f08.jpg", "02:00", "上編 9 位 DGX Spark — 273 GB vs 1.8 TB カード"],
      ["f10.jpg", "02:40", "上編 8 位 RTX PRO 6000 — $8,000 → $16,000 カード"],
@@ -798,7 +798,7 @@ T = {
      "公開資料に依拠 — 昇腾 950DT は「按华为公布的数字」で今年第 4 四半期発売、昇腾 910C は 华为未公开",
      "下編の条件付き数値 — B300 演算 1.5 倍は「按英伟达公布的数字」、Rubin 22 TB/s は「英伟达初步数据」、Rubin のタイムライン（1 月投产→8 月出荷→10 月クラウド）は Thunder Compute 引用",
      "主観・未確認 — MI355X「短板在软件」は「我自己的看法」、H200「美国批了出口 · 字节·腾讯 ≈1万张」は Tom's Hardware 引用",
-     "自動分析の限界 — rea-video の制作手法比は画素統計ベース（VLM 未使用、上編 0.761 / 下編 0.724）で、制作者の言う「AI 模式図」とは分類の枠組みが異なる"],
+     "自動分析の限界 — 自動分析の制作手法比は画素統計ベース（VLM 未使用、上編 0.761 / 下編 0.724）で、制作者の言う「AI 模式図」とは分類の枠組みが異なる"],
    },
  "s7": {"h": "上編 仕様 · 分解",
    "rows": [
@@ -811,7 +811,7 @@ T = {
      ["元リンク", "weixin.qq.com/sph/A7OK0neKUF"],
      ["リゾルバ表記", "「1080p」（共有リンク解析のラベル）— 実ファイルは 720×1280"],
    ],
-   "p2": "rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：12 ショット（平均 21.8 秒）、混合制作 — コード/テンプレート 97%（11 ショット、252.4 秒）＋3D レンダー 3%（1 ショット、9.0 秒）、confidence 0.761。音声 57%（女性寄り約 267 Hz）、音楽あり約 132.5 BPM、未確認の効果音候補 34 件。",
+   "p2": "ショット分解（--no-stems --no-asr --no-ocr --no-packaging）：12 ショット（平均 21.8 秒）、混合制作 — コード/テンプレート 97%（11 ショット、252.4 秒）＋3D レンダー 3%（1 ショット、9.0 秒）、confidence 0.761。音声 57%（女性寄り約 267 Hz）、音楽あり約 132.5 BPM、未確認の効果音候補 34 件。",
    "chart": "mix",
    "th2": ["#", "区間", "長さ", "推定（confidence）"],
    "tr2": [
@@ -839,7 +839,7 @@ T = {
      ["元リンク", "weixin.qq.com/sph/AHCsiZntwd · AzyfG8JwNG（同一動画）"],
      ["リゾルバ表記", "「1080p」— 実ファイル 1080×1920"],
    ],
-   "p2": "rea-video decompose（--no-stems --no-asr --no-ocr --no-packaging）：13 ショット（平均 16.6 秒）、混合制作 — コード/テンプレート 82%（10 ショット、177.5 秒）＋3D レンダー 15%（2 ショット、32.3 秒）＋静止画ズーム 3%（1 ショット、6.6 秒）、confidence 0.724。音声 55%（女性寄り約 271 Hz）、音楽あり約 132.5 BPM、未確認の効果音候補 41 件。",
+   "p2": "ショット分解（--no-stems --no-asr --no-ocr --no-packaging）：13 ショット（平均 16.6 秒）、混合制作 — コード/テンプレート 82%（10 ショット、177.5 秒）＋3D レンダー 15%（2 ショット、32.3 秒）＋静止画ズーム 3%（1 ショット、6.6 秒）、confidence 0.724。音声 55%（女性寄り約 271 Hz）、音楽あり約 132.5 BPM、未確認の効果音候補 41 件。",
    "chart": "mix2",
    "th2": ["#", "区間", "長さ", "推定"],
    "tr2": [
@@ -859,7 +859,7 @@ T = {
    ]},
  "s8": {"h": "出典",
    "p": "2 本の動画と画面の権利はチャンネル 治愈退休君 に帰属します。本ページは数値と画面を引用した解剖ノートで、元 mp4 はホストしません。権利者の要請があれば削除します。",
-   "p2": "分析：WeChat 動画の共有リンク解析（公開 API）· ffprobe · rea-video decompose · 画面カードとエンディングの出典リスト。SVG グラフと製品カードは画面の数値をベクターで描き直したもの。",
+   "p2": "分析：WeChat 動画の共有リンク解析（公開 API）· ffprobe · ショット分解 · 画面カードとエンディングの出典リスト。SVG グラフと製品カードは画面の数値をベクターで描き直したもの。",
    "links": [["上編 — 显卡 TOP 10 · 上集（10〜6 位）", VIDEO], ["下編 — 显卡 TOP 10 · 下集（5〜1 位）", VIDEO2]],
    "ul_title": "2 本のエンディングに記された 资料出处",
    "ul": [
@@ -872,7 +872,7 @@ T = {
      "IntuitionLabs 2026-12-03（価格、レンタル料）",
      "Thunder Compute 2026-12（Rubin、昇騰のパラメータ）",
    ]},
- "footer": ["元動画：治愈退休君 · WeChat 動画, 2026-12-15 / 12-16", "分析：ffmpeg · rea-video"],
+ "footer": ["元動画：治愈退休君 · WeChat 動画, 2026-12-15 / 12-16", "分析：ffmpeg"],
  "srcnote": "元動画と画面の権利はチャンネル 治愈退休君 にあります。引用目的の解剖ノートで、元 mp4 は配布しません。",
 },
 }

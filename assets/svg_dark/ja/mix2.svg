@@ -3,7 +3,7 @@
 <rect x="1" y="1" width="1598" height="898" rx="10" fill="none" stroke="#34464c"/>
 <text x="72" y="64" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="17" letter-spacing="2.6" fill="#79d1c5">GPU TOP 10 · WEIXIN CHANNELS</text>
 <text x="72" y="146" font-family="Georgia,'Batang','Songti SC','SimSun',serif" font-size="52" font-weight="500" letter-spacing="-1.4" fill="#e8eeea">下編の制作手法推定</text>
-<text x="72" y="190" font-family="system-ui,'Hiragino Sans','Yu Gothic',sans-serif" font-size="21" fill="#aabcbf">rea-video decompose · 13 ショット · 216.4 秒</text>
+<text x="72" y="190" font-family="system-ui,'Hiragino Sans','Yu Gothic',sans-serif" font-size="21" fill="#aabcbf">ショット分解 · 13 ショット · 216.4 秒</text>
 <line x1="72" y1="214" x2="1528" y2="214" stroke="#34464c"/>
 <text x="72" y="280" font-family="system-ui,'Hiragino Sans','Yu Gothic',sans-serif" font-size="23" font-weight="600" fill="#e8eeea">コード / テンプレート（10 ショット）</text>
 <rect x="72" y="298" width="1116" height="32" fill="#24363e"/>
